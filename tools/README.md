@@ -1,6 +1,6 @@
 # n0hup // RELAY network tools
 
-Static, buildless tools at https://n0hup.nl/tools/. English UI; shared RELAY palette and typography. No dependencies, API keys, paid infrastructure, tracking or persistent result storage. Requests run only after submission. Clipboard export is explicit. API values are rendered as text, never HTML.
+Static, buildless tools at https://n0hup.nl/tools/. English UI; shared RELAY palette and typography. No browser dependencies, API keys, additional paid infrastructure, tracking or persistent result storage. RELAY/Yandex DNS use a bounded HTTPS API on the existing RELAY VPS. Requests run only after submission. Clipboard export is explicit. API values are rendered as text, never HTML.
 
 ## Repository and deployment
 
@@ -18,13 +18,13 @@ Static, buildless tools at https://n0hup.nl/tools/. English UI; shared RELAY pal
 | Tool | Provider | Limits |
 | --- | --- | --- |
 | GeoIP | `https://ipinfo.io/json` | Unauthenticated, rate-limited; availability/fields may change. City is approximate. Reports only the request's address family, not a dual-stack test. |
-| DNS | Cloudflare JSON DoH or Google Public DNS JSON DoH | Explicit user selection; no silent provider fallback. Cannot identify the system resolver or prove DNS leaks. Supports IDNs, underscore names and reverse PTR names. |
+| DNS | RELAY server resolver (default), Yandex Basic via RELAY (second), then Cloudflare/Google direct JSON DoH | Explicit user selection; no silent provider fallback. Cannot identify the system resolver or prove DNS leaks. Supports IDNs, underscore names and reverse PTR names. |
 | RDAP | `https://rdap.org/domain/…` then registry | ccTLD coverage, redaction and CORS vary. Direct-query link remains available. Failures do not establish domain availability. |
 | ASN | RIPEstat AS Overview | RIS routing visibility is not reachability; transit-only ASNs may appear unannounced. |
 | Subnet | Local arithmetic | IPv4 only, /0–/32; /31 point-to-point, /32 host. |
 | WebRTC | Google STUN | No media permissions. Eight-second limit, closes peer connection. Hidden/mDNS addresses and partial results are explicitly explained. |
 
-External providers receive the visitor IP and requested resource. No diagnostics run on page load. HTTP APIs time out after 15 seconds, show errors/rate limits and re-enable the form. Full arbitrary HTTP response headers and genuine DNS leak tests are not implemented; the directory explains the static-browser limitations.
+For RELAY/Yandex DNS, RELAY receives the visitor IP and query, while the upstream resolver sees the VPS as the client. Other lookup providers receive the visitor IP and requested resource. No diagnostics run on page load. HTTP APIs time out after 15 seconds, show errors/rate limits and re-enable the form. Full arbitrary HTTP response headers and genuine DNS leak tests are not implemented; the directory explains the static-browser limitations.
 
 Provider documentation: [Google JSON DoH](https://developers.google.com/speed/public-dns/docs/doh/json), [Cloudflare JSON DoH](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/), [RIPEstat AS Overview](https://stat.ripe.net/docs/data-api/api-endpoints/as-overview), [RDAP.org](https://about.rdap.org/), [IPinfo](https://ipinfo.io/developers).
 
@@ -37,3 +37,9 @@ Checked before publication on 2026-12-02:
 - Real browser success: GeoIP, ASN AS3333, RDAP example.com, subnet 192.0.2.10/24, clipboard export, WebRTC ICE gathering with host/mDNS and server-reflexive candidates.
 - Narrow/mobile layout at 390px: no horizontal overflow. Existing homepage translation still loads; the new tools content intentionally stays English.
 - Google and Cloudflare DNS requests timed out on the test connection; timeout handling worked. Network-dependent functionality can vary by resolver, network and provider limits.
+
+## RELAY DNS update — 2026-12-02
+
+The endpoint is `https://bbs.n0hup.nl/api/dns`, with fixed `relay` and `yandex` resolver choices. RELAY uses the VPS system resolver; Yandex uses Basic DNS from the same VPS. Queries reflect the server location, not the visitor device. Browser-to-RELAY uses HTTPS; VPS queries use ordinary DNS over TCP. The UI reports the selected resolver, vantage point and query duration. No silent fallback.
+
+HTTPS certificate validation, allowed-origin CORS and real A-record responses for both modes were verified externally. The six server tests pass. Nginx and relay-dns are active; relay-dns and the certificate renewal timer are enabled.

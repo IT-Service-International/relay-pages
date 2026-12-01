@@ -60,11 +60,20 @@ if(form) {
         show({'Public IP':d.ip,'Protocol':d.ip.includes(':')?'IPv6':'IPv4','City (approximate)':d.city,'Region':d.region,'Country':d.country,'Network / ASN':d.org,'Timezone':d.timezone,'Coordinates (approximate)':d.loc,'Source':'IPinfo — unauthenticated endpoint, subject to limits'},d);
       }
       if(kind==='dns') {
-        const name=domain(input,true),data=new FormData(form),type=data.get('type'),cloudflare=data.get('resolver')==='cloudflare';
-        const url=cloudflare?'https://cloudflare-dns.com/dns-query?':'https://dns.google/resolve?';
-        const params=cloudflare?{name,type}:{name,type,edns_client_subnet:'0.0.0.0/0'};
-        const d=await json(url+new URLSearchParams(params),cloudflare?{Accept:'application/dns-json'}:{});
-        show({'Query':name,'Type':type,'Resolver':cloudflare?'Cloudflare (DoH)':'Google Public DNS (DoH)',...dnsSummary(d)},d);
+        const name=domain(input,true),data=new FormData(form),type=data.get('type'),resolver=data.get('resolver');
+        let d,label;
+        if(resolver==='relay'||resolver==='yandex') {
+          d=await json('https://bbs.n0hup.nl/api/dns?'+new URLSearchParams({name,type,resolver}));
+          label=resolver==='relay'?'RELAY server resolver':'Yandex Basic — queried from RELAY';
+        } else {
+          const cloudflare=resolver==='cloudflare';
+          const url=cloudflare?'https://cloudflare-dns.com/dns-query?':'https://dns.google/resolve?';
+          const params=cloudflare?{name,type}:{name,type,edns_client_subnet:'0.0.0.0/0'};
+          d=await json(url+new URLSearchParams(params),cloudflare?{Accept:'application/dns-json'}:{});
+          label=cloudflare?'Cloudflare (DoH from browser)':'Google Public DNS (DoH from browser)';
+        }
+        const context=d.vantage?{'Query location':d.vantage,'Resolver query time (ms)':d.elapsed_ms,'Transport':d.transport}:{};
+        show({'Query':name,'Type':type,'Resolver':label,...context,...dnsSummary(d)},d);
       }
       if(kind==='asn') {
         const resource=asn(input),d=await json('https://stat.ripe.net/data/as-overview/data.json?resource='+resource);
