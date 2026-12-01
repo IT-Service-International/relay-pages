@@ -32,5 +32,12 @@
 
 2026-11-14 | RELEASE| RELAY 2.0.0 — seven languages across 38 pages; browser-language detection, saved preference and a compact language menu.
 
+2026-12-02 | RELEASE| RELAY 2.1.0 — SIGNAL PATHS; network tools, DNS, BBS and IPv6 release documented.
+2026-12-02 | TOOLS  | GeoIP, DNS, RDAP, ASN, IPv4 subnet calculator and WebRTC diagnostics at /tools/.
+2026-12-02 | DNS    | RELAY default; Yandex Basic second via RELAY HTTPS API; Cloudflare and Google optional. Server-side results are not visitor DNS leak tests.
+2026-12-02 | BBS    | bbs.n0hup.nl: SSH 2223; FidoNet 2:280/2090; BinkP 24554. Connection guide published.
+2026-12-02 | IPV6   | BBS SSH and BinkP support both address families; primary SSH command leaves selection to the client. Codeberg Pages HTTPS also supports IPv6.
+2026-12-02 | NOTES  | /notes/signal-paths.html and terminal-readable signal-paths.txt added; archive index and version synchronized.
+
 # STATUS: OPERATIONAL
 # EOF

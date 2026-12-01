@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a110c">
+<title>Signal Paths / Release 2.1.0 // RELAY</title>
+<link rel="canonical" href="https://n0hup.nl/notes/signal-paths.html">
+<meta property="og:site_name" content="RELAY">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Signal Paths / Release 2.1.0 // RELAY">
+<meta property="og:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+<meta property="og:url" content="https://n0hup.nl/notes/signal-paths.html">
+<meta property="og:image" content="https://n0hup.nl/assets/og-relay.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RELAY_ — Connection lost. Mission continues.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Signal Paths / Release 2.1.0 // RELAY">
+<meta name="twitter:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+<meta name="twitter:image" content="https://n0hup.nl/assets/og-relay.png">
+<meta name="description"
+ content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0a110c;
+  --fg: #a4c9a9;
+  --green: #8cf5a4;
+  --muted: #73927a;
+  --border: #274831;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 15px/1.8 "Courier New", monospace;
+  max-width: 800px;
+  margin: auto;
+  padding: 48px 24px;
+}
+h1, h2 { color: var(--green); }
+h1 { font-size: clamp(2rem, 7vw, 3.5rem); }
+h2 { font-size: 1.1rem; }
+a { color: var(--green); }
+header, article, footer {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 24px;
+  margin-bottom: 30px;
+}
+.prompt { color: var(--green); }
+.muted, time { color: var(--muted); }
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+pre {
+  overflow-x: auto;
+  padding: 16px;
+  background: #050b07;
+  border: 1px solid var(--border);
+}
+  /* RELAY blinking cursor */
+
+.cursor {
+  display: inline-block;
+  color: var(--green);
+  animation: blink 1s steps(1, end) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}
+</style>
+  <link rel="stylesheet" href="../assets/relay.css">
+<style>
+/* RELAY shared top menu (inlined from assets/relay-nav.css so the page does not depend on that file) */
+/* RELAY / n0hup — shared top menu.
+   Same look on every page of the site.
+   Loaded after the page's own stylesheet, so it wins over relay.css and inline styles. */
+html { overflow-x: hidden; }
+
+body > nav.top {
+  position: sticky; top: 0; z-index: 50;
+  box-sizing: border-box;
+  width: 100vw;
+  margin: 0 0 0 calc(50% - 50vw);   /* full width even inside a max-width body */
+  display: flex; flex-wrap: wrap; gap: .2rem 1.2rem;
+  padding: .7rem 1.25rem;
+  background: #0a110c;
+  border-bottom: 1px solid #1f3a26;
+  font: .85rem/1.65 ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  letter-spacing: normal; text-align: left;
+}
+body > nav.top a {
+  margin: 0; padding: 0; font: inherit;
+  color: #7fae8a; text-decoration: none;
+}
+body > nav.top a:hover,
+body > nav.top a[aria-current="page"] { color: #4dff7a; text-decoration: none; }
+body > nav.top a:focus-visible { outline: 2px solid #4dff7a; outline-offset: 3px; }
+
+/* Pages built on relay.css (or similar inline styles) have top padding on the body element;
+   remove it so the menu sits flush with the top of the window, like operator.html. */
+body.nav-flush { padding-top: 0 !important; }
+body.nav-flush > nav.top { margin-bottom: 2rem; }
+
+@media print { body > nav.top { display: none; } }
+</style>
+<link rel="stylesheet" href="../assets/i18n.css?v=full4"/>
+<script defer src="../assets/i18n.js?v=full4"></script>
+</head>
+<body class="nav-flush relay-interior">
+<nav class="top" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;:&quot;teb814be3ca3b&quot;}">
+  <a href="../index.html"><span data-i18n="t36e65c39f83b">HOME</span></a>
+  <a href="../services.html"><span data-i18n="t019c527ea981">SERVICES</span></a>
+  <a href="../tailored.html"><span data-i18n="tca2f4dff4123">TAILORED</span></a>
+  <a href="../ad-health-check.html"><span data-i18n="te5023186ce0e">AD CHECK €500</span></a>
+  <a href="../team.html"><span data-i18n="tf404d4ef5343">TEAM</span></a>
+  <a href="../operator.html"><span data-i18n="tb4da21734593">OPERATOR</span></a>
+  <a href="../engagement.html"><span data-i18n="t866398370269">ENGAGEMENT</span></a>
+  <a href="../toolkit.html"><span data-i18n="te44c5e40a1f5">TOOLKIT</span></a>
+  <a href="../manifesto.html"><span data-i18n="t5807cd87a3b0">MANIFESTO</span></a>
+  <a href="../notes/" aria-current="page"><span data-i18n="t7bfab6c61f77">NOTES</span></a>
+  <a href="../logs/relay.log"><span data-i18n="t77e86824b1bc">LOG</span></a>
+  <a href="https://codeberg.org/n0hup"><span data-i18n-fixed lang="en" dir="ltr">CODEBERG</span></a>
+<details class="relay-language-menu" hidden data-language-menu>
+<summary dir="ltr">EN ▾</summary>
+<div class="relay-language" hidden data-language-controls role="group" aria-label="Language">
+<button type="button" data-language="en" lang="en" dir="ltr" aria-label="English" aria-pressed="false">English</button>
+<button type="button" data-language="ru" lang="ru" dir="ltr" aria-label="Русский" aria-pressed="false">Русский</button>
+<button type="button" data-language="de" lang="de" dir="ltr" aria-label="Deutsch" aria-pressed="false">Deutsch</button>
+<button type="button" data-language="nl" lang="nl" dir="ltr" aria-label="Nederlands" aria-pressed="false">Nederlands</button>
+<button type="button" data-language="be" lang="be" dir="ltr" aria-label="Беларуская" aria-pressed="false">Беларуская</button>
+<button type="button" data-language="az" lang="az" dir="ltr" aria-label="Azərbaycanca" aria-pressed="false">Azərbaycanca</button>
+<button type="button" data-language="ar" lang="ar" dir="ltr" aria-label="العربية" aria-pressed="false">العربية</button>
+<p class="relay-language-status" data-language-status role="status" aria-live="polite"></p>
+</div>
+</details>
+</nav>
+
+<header><p class="prompt">n0hup@relay:~/notes$ cat signal-paths.txt</p><a href="./">[ TECHNICAL NOTES ]</a></header>
+<main>
+<article lang="en" dir="ltr" data-i18n-fixed>
+<h1>SIGNAL PATHS<span class="cursor">_</span></h1>
+<p class="muted"><time datetime="2026-12-02">2026-12-02</time> / RELEASE 2.1.0 / n0hup // RELAY</p>
+<p>Inspect the route. Query the record. Keep another channel open.</p>
+<p>RELAY now has a public network workbench and a documented route into the BBS. This release note brings the tools, DNS service and IPv6 work into the operator log.</p>
+<h2>01 / NETWORK WORKBENCH</h2>
+<p><a href="../tools/">TOOLS</a> brings together <a href="../tools/geoip/">GeoIP</a>, <a href="../tools/dns/">DNS lookup</a>, <a href="../tools/rdap/">RDAP</a>, <a href="../tools/asn/">ASN lookup</a>, an <a href="../tools/subnet/">IPv4 subnet calculator</a> and <a href="../tools/webrtc/">WebRTC diagnostics</a>. Lookups start when you submit a request. The subnet calculator runs locally; network lookups contact the named providers.</p>
+<h2>02 / DNS FROM A KNOWN LOCATION</h2>
+<p>RELAY is the default resolver option. Yandex Basic is second. Both queries travel over HTTPS to the RELAY server, which queries its system resolver or Yandex respectively. Cloudflare and Google remain optional direct DNS-over-HTTPS choices. Resolver selection is explicit; there is no silent fallback.</p>
+<p>The result describes what the selected resolver sees. RELAY and Yandex results come from the server location, not from your device or your ISP resolver. The server-to-resolver leg uses ordinary DNS over TCP.</p>
+<h2>03 / A TERMINAL CHANNEL</h2>
+<p><a href="https://bbs.n0hup.nl/">BBS / FidoNet</a> now has a connection guide. Open a terminal and connect:</p>
+<pre dir="ltr" translate="no"><code>ssh -tt -p 2223 guest@bbs.n0hup.nl</code></pre>
+<p>The SSH client chooses an available address family. The gateway opens the BBS, not a Unix shell. Check the host-key fingerprint before accepting a new key, then follow the BBS prompts.</p>
+<p>FidoNet node: <strong>2:280/2090</strong>. BinkP: <strong>bbs.n0hup.nl:24554</strong>. BinkP is for mailer-to-mailer transfers; arrange a link or point connection with the sysop first.</p>
+<h2>04 / TWO ADDRESS FAMILIES</h2>
+<p>The BBS SSH gateway and BinkP listener support IPv4 and IPv6. The main connection command leaves address-family selection to the client. For an explicit check, use <code>ssh -4</code> or <code>ssh -6</code> with the same port and user.</p>
+<p>The main site on Codeberg Pages also serves HTTPS over IPv6. Your own network still needs a working IPv6 address and route to use it. An AAAA record alone does not prove end-to-end connectivity.</p>
+<h2>05 / KNOW THE LIMITS</h2>
+<p>A browser cannot directly identify your system DNS resolver. This workbench does not claim to prove DNS leaks. WebRTC reports the candidates the browser exposes; privacy settings and mDNS can hide addresses, and incomplete results do not prove the absence of a leak.</p>
+<p>Arbitrary HTTP response-header inspection is not provided: browsers restrict cross-origin access and which headers scripts can read. GeoIP is approximate. RDAP coverage and public API availability vary. These limits belong beside the result.</p>
+<p><a href="../tools/">[ OPEN TOOLS ]</a> · <a href="https://bbs.n0hup.nl/">[ CONNECT TO BBS ]</a> · <a href="../logs/relay.log">[ READ LOG ]</a></p>
+<p class="prompt">Connection lost. Mission continues.</p>
+</article>
+</main>
+<footer>
+  <p class="prompt">
+  n0hup@relay:~/notes$ <span class="cursor">_</span>
+</p>
+  <p class="muted"><span data-i18n="t1b11bc09fd95">RELAY / RLY-01 · EST. 2026</span></p>
+  <a href="../index.html"><span data-i18n="tfbbe683be353">[ RETURN HOME ]</span></a>
+</footer>
+</body>
+</html>

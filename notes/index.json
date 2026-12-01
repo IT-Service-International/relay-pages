@@ -1,6 +1,11 @@
 {
-  "version": "1.7",
+  "version": "2.1.0",
   "notes": [
+    {
+      "name": "signal-paths.txt",
+      "title": "Signal Paths / Release 2.1.0",
+      "url": "signal-paths.html"
+    },
     {
       "name": "unix.txt",
       "title": "Unix Process Persistence"

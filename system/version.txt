@@ -1,8 +1,10 @@
 RELAY OPERATING ENVIRONMENT
-Version: 2.0.0
-Codename: GIT-BACKED ARCHIVE
+Version: 2.1.0
+Codename: SIGNAL PATHS
 Node: RLY-01
 Platform: Codeberg Pages
 Shell: relay-sh
 Mode: Browser Simulation
 Status: OPERATIONAL
+Release date: 2026-12-02
+Release notes: https://n0hup.nl/notes/signal-paths.html
