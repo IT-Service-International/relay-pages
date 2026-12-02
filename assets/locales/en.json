@@ -1922,6 +1922,24 @@
     "signal_paths_23": "[ READ THE RELEASE NOTE ]",
     "signal_paths_24": "RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.",
     "signal_paths_25": "Signal Paths / Release 2.1.0 // RELAY",
-    "signal_paths_26": "Release 2.1.0 · Translation update 2.1.1 · 2026-12-02"
+    "signal_paths_26": "Release 2.1.0 · Translation update 2.1.1 · 2026-12-02",
+    "desktop_nav": "DESKTOP",
+    "desktop_intro": "Tools for a quiet, readable desktop. Free to use, with no accounts or subscriptions.",
+    "desktop_themes": "01 / EDITOR & TERMINAL THEMES",
+    "desktop_zed": "Light and dark palettes with a restrained green accent, designed for focused editing.",
+    "desktop_ghostty": "Two terminal palettes, including a dark CRT-inspired green theme.",
+    "desktop_vscode": "A light slate-blue theme for Visual Studio Code, supplied as a local theme-only extension.",
+    "desktop_download": "[ DOWNLOAD ZIP ]",
+    "desktop_bundle": "[ ALL THREE THEMES ]",
+    "desktop_install": "Each archive includes English installation instructions. No existing configuration files are replaced.",
+    "desktop_signals": "02 / NATIVE MACOS SCREEN SAVER",
+    "desktop_signals_desc": "Four rotating scenes: animated signal paths, simulated terminal, local system status and a five-minute lexicon. 500 terms with definitions and four translations; shuffled without repetition.",
+    "desktop_signals_limit": "Experimental source release, tested on macOS 27.2.1 with two displays. Local build requires Xcode tools. Apple does not document the screen saver extension interface for third parties; future compatibility is not guaranteed. No notarized installer is available.",
+    "desktop_source": "[ DOWNLOAD SOURCE ]",
+    "desktop_integrity": "03 / DOWNLOAD INTEGRITY",
+    "desktop_notice": "Downloads are hosted on GitHub. The products were developed with AI assistance under human direction, are free to use and are provided as-is. No telemetry or external requests are made by the themes or screen saver.",
+    "desktop_note_title": "Desktop / Release 2.2.0",
+    "desktop_note_intro": "RELAY 2.2.0 introduces a free desktop collection: Zed and Ghostty light and dark themes, RELAY SLATE for VS Code, and the experimental SIGNALS source release.",
+    "desktop_open": "[ OPEN RELAY DESKTOP ]"
   }
 }

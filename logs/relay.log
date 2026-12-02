@@ -41,5 +41,9 @@
 
 2026-12-02 | RELEASE| RELAY 2.1.1 — SIGNAL PATHS note, Notes card and page metadata follow the shared language selector in EN/RU/DE/NL/BE/AZ/AR; command literals preserved; translation cache refreshed.
 
+2026-12-02 | RELEASE| RELAY 2.2.0 — DESKTOP; free theme collection (Zed, Ghostty, VS Code) and experimental RELAY SIGNALS v1.2.1 source release.
+2026-12-02 | DESKTOP| Download catalogue at /desktop/; GitHub-hosted archives with SHA-256, English setup instructions and explicit macOS compatibility limits.
+2026-12-02 | NOTES  | Desktop release note, seven-language catalogue, Notes index and site version synchronized.
+
 # STATUS: OPERATIONAL
 # EOF

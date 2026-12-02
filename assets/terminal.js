@@ -407,6 +407,8 @@
 
         
         if (
+          argument === "notes/desktop.txt" ||
+          argument === "/notes/desktop.txt" ||
           argument === "notes/unix.txt" ||
           argument === "notes/signals.txt" ||
           argument === "/notes/unix.txt" ||

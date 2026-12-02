@@ -1,0 +1,9 @@
+RELAY DESKTOP / RELEASE 2.2.0
+2026-12-02
+
+RELAY 2.2.0 introduces a free desktop collection: Zed and Ghostty light and dark themes, RELAY SLATE for VS Code, and the experimental SIGNALS source release.
+Four rotating scenes: animated signal paths, simulated terminal, local system status and a five-minute lexicon. 500 terms with definitions and four translations; shuffled without repetition.
+Experimental source release, tested on macOS 27.2.1 with two displays. Local build requires Xcode tools. Apple does not document the screen saver extension interface for third parties; future compatibility is not guaranteed. No notarized installer is available.
+Downloads are hosted on GitHub. The products were developed with AI assistance under human direction, are free to use and are provided as-is. No telemetry or external requests are made by the themes or screen saver.
+
+https://n0hup.nl/desktop/

@@ -1922,6 +1922,24 @@
     "signal_paths_23": "[ VERSIONSNOTIZ LESEN ]",
     "signal_paths_24": "RELAY 2.1.0: Netzwerkwerkzeuge, DNS-Resolver, BBS und IPv6. Echte Diagnose, klare Grenzen.",
     "signal_paths_25": "Signalwege / Version 2.1.0 // RELAY",
-    "signal_paths_26": "Version 2.1.0 · Übersetzungsupdate 2.1.1 · 2026-12-02"
+    "signal_paths_26": "Version 2.1.0 · Übersetzungsupdate 2.1.1 · 2026-12-02",
+    "desktop_nav": "DESKTOP",
+    "desktop_intro": "Werkzeuge für einen ruhigen, gut lesbaren Desktop. Kostenlos, ohne Konten oder Abos.",
+    "desktop_themes": "01 / EDITOR- UND TERMINALTHEMEN",
+    "desktop_zed": "Helle und dunkle Farbpaletten mit dezentem Grünakzent für konzentriertes Arbeiten.",
+    "desktop_ghostty": "Zwei Terminalpaletten, darunter ein dunkles, von CRT inspiriertes Grün.",
+    "desktop_vscode": "Ein helles schieferblaues Design für Visual Studio Code als lokale reine Theme-Erweiterung.",
+    "desktop_download": "[ ZIP HERUNTERLADEN ]",
+    "desktop_bundle": "[ ALLE DREI THEMEN ]",
+    "desktop_install": "Jedes Archiv enthält eine englische Installationsanleitung. Bestehende Konfigurationsdateien bleiben unverändert.",
+    "desktop_signals": "02 / NATIVER MACOS-BILDSCHIRMSCHONER",
+    "desktop_signals_desc": "Vier wechselnde Szenen: animierte Signalwege, simuliertes Terminal, lokaler Systemstatus und ein fünfminütiges Lexikon. 500 Begriffe mit Definitionen und vier Übersetzungen; zufällig ohne Wiederholung.",
+    "desktop_signals_limit": "Experimentelle Quellcode-Version, getestet auf macOS 27.2.1 mit zwei Bildschirmen. Lokaler Build erfordert Xcode-Werkzeuge. Apple dokumentiert die Schnittstelle nicht für Drittanbieter; künftige Kompatibilität ist nicht garantiert. Kein notarisierter Installer verfügbar.",
+    "desktop_source": "[ QUELLCODE HERUNTERLADEN ]",
+    "desktop_integrity": "03 / DOWNLOAD-INTEGRITÄT",
+    "desktop_notice": "Downloads liegen auf GitHub. Die Produkte wurden mit KI-Unterstützung unter menschlicher Leitung entwickelt, sind kostenlos und werden ohne Gewähr bereitgestellt. Themen und Bildschirmschoner senden keine Telemetrie oder externen Anfragen.",
+    "desktop_note_title": "Desktop / Version 2.2.0",
+    "desktop_note_intro": "RELAY 2.2.0 führt eine kostenlose Desktop-Sammlung ein: helle und dunkle Themen für Zed und Ghostty, RELAY SLATE für VS Code und den experimentellen SIGNALS-Quellcode.",
+    "desktop_open": "[ RELAY DESKTOP ÖFFNEN ]"
   }
 }

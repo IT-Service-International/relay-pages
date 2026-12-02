@@ -1922,6 +1922,24 @@
     "signal_paths_23": "[ BURAXILIŞ QEYDİNİ OXU ]",
     "signal_paths_24": "RELAY 2.1.0: şəbəkə alətləri, DNS rezolverləri, BBS və IPv6. Real diaqnostika, aydın məhdudiyyətlər.",
     "signal_paths_25": "Siqnal yolları / Buraxılış 2.1.0 // RELAY",
-    "signal_paths_26": "Buraxılış 2.1.0 · Tərcümə yeniləməsi 2.1.1 · 2026-12-02"
+    "signal_paths_26": "Buraxılış 2.1.0 · Tərcümə yeniləməsi 2.1.1 · 2026-12-02",
+    "desktop_nav": "İŞ MÜHİTİ",
+    "desktop_intro": "Sakit və oxunaqlı iş mühiti üçün alətlər. Ödənişsiz, hesab və abunə olmadan.",
+    "desktop_themes": "01 / REDAKTOR VƏ TERMİNAL MÖVZULARI",
+    "desktop_zed": "Diqqətli redaktə üçün təmkinli yaşıl vurğulu açıq və tünd palitralar.",
+    "desktop_ghostty": "İki terminal palitrası, o cümlədən CRT üslubunda tünd yaşıl mövzu.",
+    "desktop_vscode": "Visual Studio Code üçün lokal mövzu genişləndirməsi şəklində açıq boz-mavi tema.",
+    "desktop_download": "[ ZIP YÜKLƏ ]",
+    "desktop_bundle": "[ HƏR ÜÇ MÖVZU ]",
+    "desktop_install": "Hər arxivdə ingiliscə quraşdırma təlimatı var. Mövcud konfiqurasiya faylları əvəz edilmir.",
+    "desktop_signals": "02 / MACOS EKRAN QORUYUCUSU",
+    "desktop_signals_desc": "Dörd dəyişən səhnə: animasiyalı siqnal yolları, simulyasiya edilmiş terminal, lokal sistem vəziyyəti və beş dəqiqəlik lüğət. Tərifləri və dörd tərcüməsi olan 500 termin; təkrarsız təsadüfi sıra.",
+    "desktop_signals_limit": "macOS 27.2.1-də iki ekranla sınaqdan keçirilmiş eksperimental mənbə buraxılışı. Lokal yığım üçün Xcode alətləri tələb olunur. Apple interfeysi üçüncü tərəflər üçün sənədləşdirmir; gələcək uyğunluğa zəmanət yoxdur. Notarizasiya edilmiş quraşdırıcı mövcud deyil.",
+    "desktop_source": "[ MƏNBƏ KODUNU YÜKLƏ ]",
+    "desktop_integrity": "03 / YÜKLƏMƏ BÜTÖVLÜYÜ",
+    "desktop_notice": "Yükləmələr GitHub-da yerləşir. Məhsullar insan rəhbərliyi altında süni intellekt dəstəyi ilə hazırlanıb, ödənişsiz və olduğu kimi təqdim edilir. Mövzular və ekran qoruyucusu telemetriya və xarici sorğular göndərmir.",
+    "desktop_note_title": "Desktop / Buraxılış 2.2.0",
+    "desktop_note_intro": "RELAY 2.2.0 ödənişsiz iş mühiti kolleksiyasını təqdim edir: Zed və Ghostty üçün açıq və tünd mövzular, VS Code üçün RELAY SLATE və eksperimental SIGNALS mənbə kodu.",
+    "desktop_open": "[ RELAY DESKTOP AÇ ]"
   }
 }

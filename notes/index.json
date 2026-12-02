@@ -1,6 +1,11 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "notes": [
+    {
+      "name": "desktop.txt",
+      "title": "Desktop / Release 2.2.0",
+      "url": "desktop.html"
+    },
     {
       "name": "signal-paths.txt",
       "title": "Signal Paths / Release 2.1.0",

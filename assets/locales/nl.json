@@ -1922,6 +1922,24 @@
     "signal_paths_23": "[ RELEASEBESCHRIJVING LEZEN ]",
     "signal_paths_24": "RELAY 2.1.0: netwerktools, DNS-resolvers, BBS en IPv6. Echte diagnostiek, duidelijke beperkingen.",
     "signal_paths_25": "Signaalpaden / Release 2.1.0 // RELAY",
-    "signal_paths_26": "Release 2.1.0 · Vertaalupdate 2.1.1 · 2026-12-02"
+    "signal_paths_26": "Release 2.1.0 · Vertaalupdate 2.1.1 · 2026-12-02",
+    "desktop_nav": "DESKTOP",
+    "desktop_intro": "Hulpmiddelen voor een rustige, leesbare desktop. Gratis, zonder accounts of abonnementen.",
+    "desktop_themes": "01 / EDITOR- EN TERMINALTHEMA'S",
+    "desktop_zed": "Lichte en donkere paletten met een bescheiden groen accent voor geconcentreerd bewerken.",
+    "desktop_ghostty": "Twee terminalpaletten, waaronder een donker groen CRT-thema.",
+    "desktop_vscode": "Een licht leigrijsblauw thema voor Visual Studio Code als lokale thema-extensie.",
+    "desktop_download": "[ ZIP DOWNLOADEN ]",
+    "desktop_bundle": "[ ALLE DRIE THEMA'S ]",
+    "desktop_install": "Elk archief bevat een Engelse installatiehandleiding. Bestaande configuratiebestanden worden niet vervangen.",
+    "desktop_signals": "02 / NATIVE MACOS-SCHERMBEVEILIGING",
+    "desktop_signals_desc": "Vier wisselende scènes: geanimeerde signaalpaden, gesimuleerde terminal, lokale systeemstatus en een lexicon van vijf minuten. 500 termen met definities en vier vertalingen; willekeurig zonder herhaling.",
+    "desktop_signals_limit": "Experimentele broncodeversie, getest op macOS 27.2.1 met twee schermen. Lokaal bouwen vereist Xcode-tools. Apple documenteert de interface niet voor derden; toekomstige compatibiliteit is niet gegarandeerd. Geen genotariseerde installer beschikbaar.",
+    "desktop_source": "[ BRONCODE DOWNLOADEN ]",
+    "desktop_integrity": "03 / DOWNLOADINTEGRITEIT",
+    "desktop_notice": "Downloads staan op GitHub. De producten zijn met AI-ondersteuning onder menselijke leiding ontwikkeld, gratis en zonder garantie. Thema's en schermbeveiliging versturen geen telemetrie of externe verzoeken.",
+    "desktop_note_title": "Desktop / Uitgave 2.2.0",
+    "desktop_note_intro": "RELAY 2.2.0 introduceert een gratis desktopcollectie: lichte en donkere thema's voor Zed en Ghostty, RELAY SLATE voor VS Code en de experimentele SIGNALS-broncode.",
+    "desktop_open": "[ RELAY DESKTOP OPENEN ]"
   }
 }
