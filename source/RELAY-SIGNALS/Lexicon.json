@@ -1,0 +1,4002 @@
+[
+  [
+    "resilience",
+    "The ability to recover and keep operating after disruption.",
+    "Resilienz",
+    "Veerkracht",
+    "Dayanıqlılıq",
+    "Устойчивость"
+  ],
+  [
+    "continuity",
+    "Keeping a service or process available over time.",
+    "Kontinuität",
+    "Continuïteit",
+    "Davamlılıq",
+    "Непрерывность"
+  ],
+  [
+    "signal",
+    "Information carried through a physical or digital medium.",
+    "Signal",
+    "Signaal",
+    "Siqnal",
+    "Сигнал"
+  ],
+  [
+    "route",
+    "A path through a network from a source to a destination.",
+    "Route",
+    "Route",
+    "Marşrut",
+    "Маршрут"
+  ],
+  [
+    "latency",
+    "The time between a request and the corresponding response.",
+    "Latenz",
+    "Latentie",
+    "Gecikmə",
+    "Задержка"
+  ],
+  [
+    "integrity",
+    "The condition of remaining complete and unaltered.",
+    "Integrität",
+    "Integriteit",
+    "Bütövlük",
+    "Целостность"
+  ],
+  [
+    "redundancy",
+    "Extra capacity or components that provide an alternative path.",
+    "Redundanz",
+    "Redundantie",
+    "Ehtiyatlılıq",
+    "Избыточность"
+  ],
+  [
+    "observability",
+    "Understanding a system from the signals it produces.",
+    "Beobachtbarkeit",
+    "Observeerbaarheid",
+    "Müşahidəolunma",
+    "Наблюдаемость"
+  ],
+  [
+    "protocol",
+    "An agreed set of rules for communication.",
+    "Protokoll",
+    "Protocol",
+    "Protokol",
+    "Протокол"
+  ],
+  [
+    "precision",
+    "The quality of being exact and consistent.",
+    "Präzision",
+    "Precisie",
+    "Dəqiqlik",
+    "Точность"
+  ],
+  [
+    "archive",
+    "A preserved collection of records for future reference.",
+    "Archiv",
+    "Archief",
+    "Arxiv",
+    "Архив"
+  ],
+  [
+    "trust",
+    "Confidence based on reliable evidence and behavior.",
+    "Vertrauen",
+    "Vertrouwen",
+    "Etibar",
+    "Доверие"
+  ],
+  [
+    "curiosity",
+    "A desire to understand and discover something new.",
+    "Neugier",
+    "Nieuwsgierigheid",
+    "Maraq",
+    "Любознательность"
+  ],
+  [
+    "clarity",
+    "The quality of being easy to understand.",
+    "Klarheit",
+    "Helderheid",
+    "Aydınlıq",
+    "Ясность"
+  ],
+  [
+    "horizon",
+    "The limit of what can be seen or anticipated.",
+    "Horizont",
+    "Horizon",
+    "Üfüq",
+    "Горизонт"
+  ],
+  [
+    "persist",
+    "To continue despite interruption or difficulty.",
+    "Fortbestehen",
+    "Volhouden",
+    "Davam etmək",
+    "Продолжать"
+  ],
+  [
+    "handover",
+    "The transfer of responsibility, knowledge or control.",
+    "Übergabe",
+    "Overdracht",
+    "Təhvilvermə",
+    "Передача"
+  ],
+  [
+    "recovery",
+    "The process of returning to a usable condition.",
+    "Wiederherstellung",
+    "Herstel",
+    "Bərpa",
+    "Восстановление"
+  ],
+  [
+    "entropy",
+    "A measure of uncertainty or disorder in a system.",
+    "Entropie",
+    "Entropie",
+    "Entropiya",
+    "Энтропия"
+  ],
+  [
+    "autonomy",
+    "The ability to act independently within defined limits.",
+    "Autonomie",
+    "Autonomie",
+    "Müstəqillik",
+    "Автономность"
+  ],
+  [
+    "kernel",
+    "Core of an operating system managing hardware and processes.",
+    "Kernel",
+    "Kernel",
+    "Nüvə",
+    "Ядро"
+  ],
+  [
+    "shell",
+    "Interface for issuing commands to an operating system.",
+    "Shell",
+    "Shell",
+    "Əmr örtüyü",
+    "Оболочка"
+  ],
+  [
+    "terminal",
+    "Text interface for interacting with a computer.",
+    "Terminal",
+    "Terminal",
+    "Terminal",
+    "Терминал"
+  ],
+  [
+    "process",
+    "A running instance of a program.",
+    "Prozess",
+    "Proces",
+    "Proses",
+    "Процесс"
+  ],
+  [
+    "thread",
+    "An execution path within a process.",
+    "Thread",
+    "Thread",
+    "İcra axını",
+    "Поток"
+  ],
+  [
+    "scheduler",
+    "Component deciding when tasks receive execution time.",
+    "Scheduler",
+    "Taakplanner",
+    "Planlaşdırıcı",
+    "Планировщик"
+  ],
+  [
+    "filesystem",
+    "Structure organizing files on storage.",
+    "Dateisystem",
+    "Bestandssysteem",
+    "Fayl sistemi",
+    "Файловая система"
+  ],
+  [
+    "directory",
+    "A container for named files and other directories.",
+    "Verzeichnis",
+    "Map",
+    "Kataloq",
+    "Каталог"
+  ],
+  [
+    "inode",
+    "Filesystem metadata structure identifying a file.",
+    "Inode",
+    "Inode",
+    "İnod",
+    "Индексный дескриптор"
+  ],
+  [
+    "permission",
+    "Authorization to perform a defined operation.",
+    "Berechtigung",
+    "Machtiging",
+    "İcazə",
+    "Разрешение"
+  ],
+  [
+    "ownership",
+    "Association of a resource with its responsible identity.",
+    "Besitz",
+    "Eigenaarschap",
+    "Sahiblik",
+    "Владение"
+  ],
+  [
+    "daemon",
+    "A background service process.",
+    "Daemon",
+    "Daemon",
+    "Fon prosesi",
+    "Демон"
+  ],
+  [
+    "service",
+    "A program providing a defined capability.",
+    "Dienst",
+    "Dienst",
+    "Xidmət",
+    "Служба"
+  ],
+  [
+    "socket",
+    "An endpoint for interprocess or network communication.",
+    "Socket",
+    "Socket",
+    "Soket",
+    "Сокет"
+  ],
+  [
+    "pipe",
+    "A channel connecting the output and input of processes.",
+    "Pipe",
+    "Pijp",
+    "Boru",
+    "Канал"
+  ],
+  [
+    "buffer",
+    "Temporary storage smoothing differences in data flow.",
+    "Puffer",
+    "Buffer",
+    "Bufer",
+    "Буфер"
+  ],
+  [
+    "cache",
+    "Storage retaining data for faster reuse.",
+    "Cache",
+    "Cache",
+    "Keş",
+    "Кэш"
+  ],
+  [
+    "memory",
+    "Storage directly used by running programs.",
+    "Speicher",
+    "Geheugen",
+    "Yaddaş",
+    "Память"
+  ],
+  [
+    "stack",
+    "A last-in-first-out collection or execution structure.",
+    "Stapel",
+    "Stapel",
+    "Stek",
+    "Стек"
+  ],
+  [
+    "heap",
+    "Memory area used for dynamic allocations.",
+    "Heap",
+    "Heap",
+    "Heap",
+    "Куча"
+  ],
+  [
+    "pointer",
+    "A value referring to a memory location.",
+    "Zeiger",
+    "Wijzer",
+    "Göstərici",
+    "Указатель"
+  ],
+  [
+    "reference",
+    "A value identifying or referring to another object.",
+    "Referenz",
+    "Referentie",
+    "İstinad",
+    "Ссылка"
+  ],
+  [
+    "variable",
+    "A named storage location or binding.",
+    "Variable",
+    "Variabele",
+    "Dəyişən",
+    "Переменная"
+  ],
+  [
+    "constant",
+    "A value intended not to change.",
+    "Konstante",
+    "Constante",
+    "Sabit",
+    "Константа"
+  ],
+  [
+    "function",
+    "Reusable code performing a defined operation.",
+    "Funktion",
+    "Functie",
+    "Funksiya",
+    "Функция"
+  ],
+  [
+    "module",
+    "A distinct reusable unit of software.",
+    "Modul",
+    "Module",
+    "Modul",
+    "Модуль"
+  ],
+  [
+    "library",
+    "Reusable collection of software components.",
+    "Bibliothek",
+    "Bibliotheek",
+    "Kitabxana",
+    "Библиотека"
+  ],
+  [
+    "compiler",
+    "Tool translating source code into another executable form.",
+    "Compiler",
+    "Compiler",
+    "Kompilyator",
+    "Компилятор"
+  ],
+  [
+    "interpreter",
+    "Tool executing or evaluating instructions directly.",
+    "Interpreter",
+    "Interpreter",
+    "İnterpretator",
+    "Интерпретатор"
+  ],
+  [
+    "runtime",
+    "Environment in which a program executes.",
+    "Laufzeitumgebung",
+    "Uitvoeromgeving",
+    "İcra mühiti",
+    "Среда выполнения"
+  ],
+  [
+    "binary",
+    "Data represented in a machine-oriented form.",
+    "Binärdatei",
+    "Binair bestand",
+    "İkili fayl",
+    "Двоичный файл"
+  ],
+  [
+    "source",
+    "Human-readable instructions from which software is built.",
+    "Quellcode",
+    "Broncode",
+    "Mənbə kodu",
+    "Исходный код"
+  ],
+  [
+    "assembly",
+    "Low-level representation of machine instructions.",
+    "Assemblersprache",
+    "Assembleertaal",
+    "Assembler dili",
+    "Ассемблер"
+  ],
+  [
+    "register",
+    "Small fast storage location inside a processor.",
+    "Register",
+    "Register",
+    "Registr",
+    "Регистр"
+  ],
+  [
+    "instruction",
+    "An operation a processor or interpreter can execute.",
+    "Anweisung",
+    "Instructie",
+    "Təlimat",
+    "Инструкция"
+  ],
+  [
+    "interrupt",
+    "A signal requesting processor attention.",
+    "Interrupt",
+    "Interrupt",
+    "Kəsilmə",
+    "Прерывание"
+  ],
+  [
+    "exception",
+    "An unusual condition interrupting ordinary execution.",
+    "Ausnahme",
+    "Uitzondering",
+    "İstisna",
+    "Исключение"
+  ],
+  [
+    "transaction",
+    "A group of operations treated as one logical unit.",
+    "Transaktion",
+    "Transactie",
+    "Tranzaksiya",
+    "Транзакция"
+  ],
+  [
+    "atomicity",
+    "Property of completing an operation entirely or not at all.",
+    "Atomarität",
+    "Atomiciteit",
+    "Atomarlıq",
+    "Атомарность"
+  ],
+  [
+    "concurrency",
+    "Progress of multiple tasks within overlapping periods.",
+    "Nebenläufigkeit",
+    "Gelijktijdigheid",
+    "Paralel icra",
+    "Конкурентность"
+  ],
+  [
+    "parallelism",
+    "Execution of multiple operations at the same time.",
+    "Parallelität",
+    "Parallellisme",
+    "Paralellik",
+    "Параллелизм"
+  ],
+  [
+    "mutex",
+    "Mechanism allowing exclusive access to a shared resource.",
+    "Mutex",
+    "Mutex",
+    "Müteqabil istisna",
+    "Мьютекс"
+  ],
+  [
+    "semaphore",
+    "Counter used to coordinate access among tasks.",
+    "Semaphor",
+    "Semafoor",
+    "Semafor",
+    "Семафор"
+  ],
+  [
+    "deadlock",
+    "A state where tasks wait indefinitely for one another.",
+    "Deadlock",
+    "Deadlock",
+    "Qarşılıqlı bloklanma",
+    "Взаимная блокировка"
+  ],
+  [
+    "queue",
+    "Collection holding items for later processing.",
+    "Warteschlange",
+    "Wachtrij",
+    "Növbə",
+    "Очередь"
+  ],
+  [
+    "algorithm",
+    "A finite sequence of steps solving a problem.",
+    "Algorithmus",
+    "Algoritme",
+    "Alqoritm",
+    "Алгоритм"
+  ],
+  [
+    "recursion",
+    "A method defined partly in terms of itself.",
+    "Rekursion",
+    "Recursie",
+    "Rekursiya",
+    "Рекурсия"
+  ],
+  [
+    "iteration",
+    "Repeated execution of a step or sequence.",
+    "Iteration",
+    "Iteratie",
+    "İterasiya",
+    "Итерация"
+  ],
+  [
+    "index",
+    "A structure enabling faster lookup of data.",
+    "Index",
+    "Index",
+    "İndeks",
+    "Индекс"
+  ],
+  [
+    "database",
+    "An organized collection of persistent information.",
+    "Datenbank",
+    "Databank",
+    "Verilənlər bazası",
+    "База данных"
+  ],
+  [
+    "schema",
+    "Definition of the structure of stored data.",
+    "Schema",
+    "Schema",
+    "Sxem",
+    "Схема"
+  ],
+  [
+    "query",
+    "Request for information from a data source.",
+    "Abfrage",
+    "Query",
+    "Sorğu",
+    "Запрос"
+  ],
+  [
+    "record",
+    "A collection of related data fields.",
+    "Datensatz",
+    "Record",
+    "Qeyd",
+    "Запись"
+  ],
+  [
+    "field",
+    "A distinct element of a data record.",
+    "Feld",
+    "Veld",
+    "Sahə",
+    "Поле"
+  ],
+  [
+    "serialization",
+    "Converting structured values into a storable representation.",
+    "Serialisierung",
+    "Serialisatie",
+    "Seriallaşdırma",
+    "Сериализация"
+  ],
+  [
+    "encoding",
+    "Representing information in a defined format.",
+    "Kodierung",
+    "Codering",
+    "Kodlaşdırma",
+    "Кодирование"
+  ],
+  [
+    "decoding",
+    "Recovering information from an encoded representation.",
+    "Dekodierung",
+    "Decodering",
+    "Dekodlaşdırma",
+    "Декодирование"
+  ],
+  [
+    "compression",
+    "Reducing the size of a data representation.",
+    "Kompression",
+    "Compressie",
+    "Sıxılma",
+    "Сжатие"
+  ],
+  [
+    "checksum",
+    "Calculated value used to detect accidental data changes.",
+    "Prüfsumme",
+    "Controlesom",
+    "Yoxlama cəmi",
+    "Контрольная сумма"
+  ],
+  [
+    "hash",
+    "A fixed-size value derived from input data.",
+    "Hashwert",
+    "Hashwaarde",
+    "Heş",
+    "Хеш"
+  ],
+  [
+    "snapshot",
+    "A representation of state at a particular moment.",
+    "Momentaufnahme",
+    "Momentopname",
+    "Ani surət",
+    "Снимок"
+  ],
+  [
+    "backup",
+    "A copy retained for restoration.",
+    "Sicherung",
+    "Back-up",
+    "Ehtiyat nüsxə",
+    "Резервная копия"
+  ],
+  [
+    "restore",
+    "Return saved data or state to usable form.",
+    "Wiederherstellen",
+    "Herstellen",
+    "Bərpa etmək",
+    "Восстановить"
+  ],
+  [
+    "journal",
+    "Sequential record of changes or events.",
+    "Journal",
+    "Logboek",
+    "Jurnal",
+    "Журнал"
+  ],
+  [
+    "log",
+    "A timestamped or ordered record of events.",
+    "Protokoll",
+    "Logboek",
+    "Jurnal",
+    "Лог"
+  ],
+  [
+    "debugger",
+    "Tool for inspecting program behavior during execution.",
+    "Debugger",
+    "Debugger",
+    "Sazlayıcı",
+    "Отладчик"
+  ],
+  [
+    "breakpoint",
+    "A location where execution pauses for inspection.",
+    "Haltepunkt",
+    "Breekpunt",
+    "Dayanma nöqtəsi",
+    "Точка останова"
+  ],
+  [
+    "trace",
+    "A record of execution steps or events.",
+    "Ablaufverfolgung",
+    "Tracering",
+    "İzləmə",
+    "Трассировка"
+  ],
+  [
+    "profiling",
+    "Measurement of resource use and execution behavior.",
+    "Profiling",
+    "Profilering",
+    "Profilləmə",
+    "Профилирование"
+  ],
+  [
+    "benchmark",
+    "A standardized performance measurement.",
+    "Benchmark",
+    "Benchmark",
+    "Müqayisə testi",
+    "Бенчмарк"
+  ],
+  [
+    "throughput",
+    "Amount of work completed per unit of time.",
+    "Durchsatz",
+    "Doorvoer",
+    "Məhsuldarlıq",
+    "Пропускная способность"
+  ],
+  [
+    "optimization",
+    "Improving a system against a defined objective.",
+    "Optimierung",
+    "Optimalisatie",
+    "Optimallaşdırma",
+    "Оптимизация"
+  ],
+  [
+    "abstraction",
+    "Representing essential details while hiding complexity.",
+    "Abstraktion",
+    "Abstractie",
+    "Abstraksiya",
+    "Абстракция"
+  ],
+  [
+    "interface",
+    "A defined boundary for interaction between components.",
+    "Schnittstelle",
+    "Interface",
+    "İnterfeys",
+    "Интерфейс"
+  ],
+  [
+    "implementation",
+    "Concrete realization of a specification.",
+    "Implementierung",
+    "Implementatie",
+    "Reallaşdırma",
+    "Реализация"
+  ],
+  [
+    "repository",
+    "A managed store of source code or artifacts.",
+    "Repository",
+    "Repository",
+    "Repozitoriya",
+    "Репозиторий"
+  ],
+  [
+    "commit",
+    "A recorded set of changes in version control.",
+    "Commit",
+    "Commit",
+    "Kommit",
+    "Коммит"
+  ],
+  [
+    "branch",
+    "An independent line of development.",
+    "Zweig",
+    "Tak",
+    "Budaq",
+    "Ветка"
+  ],
+  [
+    "merge",
+    "Combining changes from separate development lines.",
+    "Zusammenführung",
+    "Samenvoeging",
+    "Birləşdirmə",
+    "Слияние"
+  ],
+  [
+    "revision",
+    "A recorded version or modification.",
+    "Revision",
+    "Revisie",
+    "Redaktə",
+    "Редакция"
+  ],
+  [
+    "release",
+    "A version made available for use.",
+    "Veröffentlichung",
+    "Uitgave",
+    "Buraxılış",
+    "Релиз"
+  ],
+  [
+    "build",
+    "The process or result of assembling software.",
+    "Build",
+    "Build",
+    "Qurma",
+    "Сборка"
+  ],
+  [
+    "package",
+    "A distributable collection of software and resources.",
+    "Paket",
+    "Pakket",
+    "Paket",
+    "Пакет"
+  ],
+  [
+    "dependency",
+    "A component required by another component.",
+    "Abhängigkeit",
+    "Afhankelijkheid",
+    "Asılılıq",
+    "Зависимость"
+  ],
+  [
+    "manifest",
+    "Declared inventory or configuration of a package.",
+    "Manifest",
+    "Manifest",
+    "Manifest",
+    "Манифест"
+  ],
+  [
+    "configuration",
+    "Settings determining how software operates.",
+    "Konfiguration",
+    "Configuratie",
+    "Konfiqurasiya",
+    "Конфигурация"
+  ],
+  [
+    "environment",
+    "Conditions and resources available to a program.",
+    "Umgebung",
+    "Omgeving",
+    "Mühit",
+    "Окружение"
+  ],
+  [
+    "container",
+    "Isolated application environment sharing a host kernel.",
+    "Container",
+    "Container",
+    "Konteyner",
+    "Контейнер"
+  ],
+  [
+    "virtualization",
+    "Providing virtual representations of computing resources.",
+    "Virtualisierung",
+    "Virtualisatie",
+    "Virtuallaşdırma",
+    "Виртуализация"
+  ],
+  [
+    "hypervisor",
+    "Software supporting and managing virtual machines.",
+    "Hypervisor",
+    "Hypervisor",
+    "Hipervizor",
+    "Гипервизор"
+  ],
+  [
+    "firmware",
+    "Software embedded in a hardware device.",
+    "Firmware",
+    "Firmware",
+    "Mikroproqram",
+    "Прошивка"
+  ],
+  [
+    "bootloader",
+    "Program that loads an operating system at startup.",
+    "Bootloader",
+    "Bootloader",
+    "Yükləyici",
+    "Загрузчик"
+  ],
+  [
+    "driver",
+    "Software enabling communication with a hardware device.",
+    "Treiber",
+    "Stuurprogramma",
+    "Drayver",
+    "Драйвер"
+  ],
+  [
+    "mount",
+    "Make a filesystem accessible at a defined location.",
+    "Einhängen",
+    "Aankoppelen",
+    "Qoşmaq",
+    "Монтирование"
+  ],
+  [
+    "partition",
+    "A defined subdivision of a storage device.",
+    "Partition",
+    "Partitie",
+    "Bölmə",
+    "Раздел"
+  ],
+  [
+    "volume",
+    "A logically managed unit of storage.",
+    "Volume",
+    "Volume",
+    "Həcm",
+    "Том"
+  ],
+  [
+    "symlink",
+    "A file referencing another filesystem path.",
+    "Symbolischer Link",
+    "Symbolische koppeling",
+    "Simvolik keçid",
+    "Символическая ссылка"
+  ],
+  [
+    "packet",
+    "A formatted unit of data transmitted across a network.",
+    "Paket",
+    "Pakket",
+    "Paket",
+    "Пакет"
+  ],
+  [
+    "frame",
+    "A data unit at the link layer.",
+    "Rahmen",
+    "Frame",
+    "Kadr",
+    "Кадр"
+  ],
+  [
+    "datagram",
+    "A self-contained network message.",
+    "Datagramm",
+    "Datagram",
+    "Dataqram",
+    "Датаграмма"
+  ],
+  [
+    "segment",
+    "A transport-layer subdivision of data.",
+    "Segment",
+    "Segment",
+    "Seqment",
+    "Сегмент"
+  ],
+  [
+    "address",
+    "An identifier for a network endpoint.",
+    "Adresse",
+    "Adres",
+    "Ünvan",
+    "Адрес"
+  ],
+  [
+    "subnet",
+    "A logical subdivision of an IP network.",
+    "Subnetz",
+    "Subnet",
+    "Alt şəbəkə",
+    "Подсеть"
+  ],
+  [
+    "prefix",
+    "The leading bits identifying a network address block.",
+    "Präfix",
+    "Prefix",
+    "Prefiks",
+    "Префикс"
+  ],
+  [
+    "gateway",
+    "A device connecting networks or protocols.",
+    "Gateway",
+    "Gateway",
+    "Şlüz",
+    "Шлюз"
+  ],
+  [
+    "router",
+    "A device forwarding packets between networks.",
+    "Router",
+    "Router",
+    "Marşrutlaşdırıcı",
+    "Маршрутизатор"
+  ],
+  [
+    "switch",
+    "A device forwarding frames within a local network.",
+    "Switch",
+    "Switch",
+    "Kommutator",
+    "Коммутатор"
+  ],
+  [
+    "bridge",
+    "A device connecting link-layer network segments.",
+    "Brücke",
+    "Bridge",
+    "Körpü",
+    "Мост"
+  ],
+  [
+    "hub",
+    "A central connection point in a network.",
+    "Hub",
+    "Hub",
+    "Qovşaq",
+    "Концентратор"
+  ],
+  [
+    "topology",
+    "The arrangement of connections in a network.",
+    "Topologie",
+    "Topologie",
+    "Topologiya",
+    "Топология"
+  ],
+  [
+    "node",
+    "A participant or connection point in a network.",
+    "Knoten",
+    "Knooppunt",
+    "Qovşaq",
+    "Узел"
+  ],
+  [
+    "peer",
+    "A participant operating at a comparable network level.",
+    "Peer",
+    "Peer",
+    "Tərəfdaş qovşaq",
+    "Равноправный узел"
+  ],
+  [
+    "endpoint",
+    "A defined point where communication terminates.",
+    "Endpunkt",
+    "Eindpunt",
+    "Son nöqtə",
+    "Конечная точка"
+  ],
+  [
+    "uplink",
+    "A connection toward an upstream network.",
+    "Uplink",
+    "Uplink",
+    "Yuxarı bağlantı",
+    "Восходящий канал"
+  ],
+  [
+    "downlink",
+    "A connection from an upstream network toward a receiver.",
+    "Downlink",
+    "Downlink",
+    "Aşağı bağlantı",
+    "Нисходящий канал"
+  ],
+  [
+    "backbone",
+    "A high-capacity core network connecting smaller networks.",
+    "Backbone",
+    "Backbone",
+    "Magistral",
+    "Магистраль"
+  ],
+  [
+    "bandwidth",
+    "Capacity of a communication channel per unit of time.",
+    "Bandbreite",
+    "Bandbreedte",
+    "Bant genişliyi",
+    "Полоса пропускания"
+  ],
+  [
+    "jitter",
+    "Variation in packet arrival or transmission timing.",
+    "Jitter",
+    "Jitter",
+    "Gecikmə dəyişkənliyi",
+    "Джиттер"
+  ],
+  [
+    "loss",
+    "Failure of transmitted data to reach its destination.",
+    "Verlust",
+    "Verlies",
+    "İtki",
+    "Потеря"
+  ],
+  [
+    "congestion",
+    "Network demand exceeding available capacity.",
+    "Überlastung",
+    "Congestie",
+    "Yüklənmə",
+    "Перегрузка"
+  ],
+  [
+    "retransmission",
+    "Sending data again after unsuccessful delivery.",
+    "Neuübertragung",
+    "Hertransmissie",
+    "Təkrar ötürmə",
+    "Повторная передача"
+  ],
+  [
+    "acknowledgment",
+    "A message confirming receipt of data.",
+    "Bestätigung",
+    "Bevestiging",
+    "Təsdiq",
+    "Подтверждение"
+  ],
+  [
+    "handshake",
+    "Initial exchange establishing communication parameters.",
+    "Handshake",
+    "Handshake",
+    "İlkin razılaşma",
+    "Рукопожатие"
+  ],
+  [
+    "session",
+    "A period of related communication between parties.",
+    "Sitzung",
+    "Sessie",
+    "Seans",
+    "Сеанс"
+  ],
+  [
+    "connection",
+    "An established communication relationship.",
+    "Verbindung",
+    "Verbinding",
+    "Bağlantı",
+    "Соединение"
+  ],
+  [
+    "transport",
+    "Layer responsible for end-to-end data delivery.",
+    "Transport",
+    "Transport",
+    "Nəqliyyat qatı",
+    "Транспорт"
+  ],
+  [
+    "routing",
+    "Selecting paths for network traffic.",
+    "Routing",
+    "Routering",
+    "Marşrutlaşdırma",
+    "Маршрутизация"
+  ],
+  [
+    "forwarding",
+    "Moving received traffic toward its next destination.",
+    "Weiterleitung",
+    "Doorsturen",
+    "Yönləndirmə",
+    "Пересылка"
+  ],
+  [
+    "broadcast",
+    "Transmission to all recipients in a broadcast domain.",
+    "Broadcast",
+    "Broadcast",
+    "Yayımlama",
+    "Широковещание"
+  ],
+  [
+    "multicast",
+    "Transmission to a selected group of recipients.",
+    "Multicast",
+    "Multicast",
+    "Qrup yayımı",
+    "Многоадресная рассылка"
+  ],
+  [
+    "unicast",
+    "Transmission to one specific recipient.",
+    "Unicast",
+    "Unicast",
+    "Tək ünvanlı ötürmə",
+    "Одноадресная передача"
+  ],
+  [
+    "anycast",
+    "Delivery to one of several endpoints sharing an address.",
+    "Anycast",
+    "Anycast",
+    "Anycast",
+    "Эникаст"
+  ],
+  [
+    "resolver",
+    "Component translating names into DNS records.",
+    "Resolver",
+    "Resolver",
+    "Ad həlledicisi",
+    "Резолвер"
+  ],
+  [
+    "domain",
+    "A named branch of the Internet naming hierarchy.",
+    "Domäne",
+    "Domein",
+    "Domen",
+    "Домен"
+  ],
+  [
+    "hostname",
+    "A name identifying a host in a network.",
+    "Hostname",
+    "Hostnaam",
+    "Host adı",
+    "Имя хоста"
+  ],
+  [
+    "nameserver",
+    "Server providing information from DNS zones.",
+    "Nameserver",
+    "Naamserver",
+    "Ad serveri",
+    "Сервер имён"
+  ],
+  [
+    "delegation",
+    "Assignment of authority over a DNS subdomain.",
+    "Delegation",
+    "Delegatie",
+    "Səlahiyyət ötürülməsi",
+    "Делегирование"
+  ],
+  [
+    "zone",
+    "A DNS namespace under designated administrative authority.",
+    "Zone",
+    "Zone",
+    "Zona",
+    "Зона"
+  ],
+  [
+    "ttl",
+    "Time or hop limit attached to a network value.",
+    "Gültigkeitsdauer",
+    "Geldigheidsduur",
+    "Yaşama müddəti",
+    "Время жизни"
+  ],
+  [
+    "mx",
+    "DNS record naming a mail exchange server.",
+    "MX-Eintrag",
+    "MX-record",
+    "MX qeydi",
+    "MX-запись"
+  ],
+  [
+    "cname",
+    "DNS record defining an alias for another name.",
+    "CNAME-Eintrag",
+    "CNAME-record",
+    "CNAME qeydi",
+    "CNAME-запись"
+  ],
+  [
+    "ipv4",
+    "Fourth version of the Internet Protocol using 32-bit addresses.",
+    "IPv4",
+    "IPv4",
+    "IPv4",
+    "IPv4"
+  ],
+  [
+    "ipv6",
+    "Internet Protocol version using 128-bit addresses.",
+    "IPv6",
+    "IPv6",
+    "IPv6",
+    "IPv6"
+  ],
+  [
+    "dual stack",
+    "Operation with both IPv4 and IPv6 available.",
+    "Dual Stack",
+    "Dual stack",
+    "İkili stek",
+    "Двойной стек"
+  ],
+  [
+    "cidr",
+    "Notation and method for allocating IP address prefixes.",
+    "CIDR",
+    "CIDR",
+    "CIDR",
+    "CIDR"
+  ],
+  [
+    "autoconfiguration",
+    "Automatic selection of network settings by a device.",
+    "Autokonfiguration",
+    "Autoconfiguratie",
+    "Avtokonfiqurasiya",
+    "Автоконфигурация"
+  ],
+  [
+    "neighbor discovery",
+    "IPv6 mechanisms for finding neighboring devices and routers.",
+    "Nachbarerkennung",
+    "Buurdetectie",
+    "Qonşu aşkarlanması",
+    "Обнаружение соседей"
+  ],
+  [
+    "dhcp",
+    "Protocol for automatically providing network configuration.",
+    "DHCP",
+    "DHCP",
+    "DHCP",
+    "DHCP"
+  ],
+  [
+    "arp",
+    "IPv4 mechanism mapping local IP addresses to link addresses.",
+    "ARP",
+    "ARP",
+    "ARP",
+    "ARP"
+  ],
+  [
+    "icmp",
+    "Protocol carrying network control and diagnostic messages.",
+    "ICMP",
+    "ICMP",
+    "ICMP",
+    "ICMP"
+  ],
+  [
+    "tcp",
+    "Transport protocol providing a reliable ordered byte stream.",
+    "TCP",
+    "TCP",
+    "TCP",
+    "TCP"
+  ],
+  [
+    "udp",
+    "Transport protocol delivering independent datagrams.",
+    "UDP",
+    "UDP",
+    "UDP",
+    "UDP"
+  ],
+  [
+    "quic",
+    "Encrypted transport protocol built over UDP.",
+    "QUIC",
+    "QUIC",
+    "QUIC",
+    "QUIC"
+  ],
+  [
+    "http",
+    "Protocol for exchanging web resources and messages.",
+    "HTTP",
+    "HTTP",
+    "HTTP",
+    "HTTP"
+  ],
+  [
+    "https",
+    "HTTP communication protected by TLS.",
+    "HTTPS",
+    "HTTPS",
+    "HTTPS",
+    "HTTPS"
+  ],
+  [
+    "dns",
+    "Distributed system mapping names to resource records.",
+    "DNS",
+    "DNS",
+    "DNS",
+    "DNS"
+  ],
+  [
+    "smtp",
+    "Protocol for transferring electronic mail.",
+    "SMTP",
+    "SMTP",
+    "SMTP",
+    "SMTP"
+  ],
+  [
+    "imap",
+    "Protocol for accessing mail stored on a server.",
+    "IMAP",
+    "IMAP",
+    "IMAP",
+    "IMAP"
+  ],
+  [
+    "pop3",
+    "Protocol for retrieving email from a mailbox.",
+    "POP3",
+    "POP3",
+    "POP3",
+    "POP3"
+  ],
+  [
+    "ssh",
+    "Protocol for secure remote access and communication.",
+    "SSH",
+    "SSH",
+    "SSH",
+    "SSH"
+  ],
+  [
+    "sftp",
+    "File transfer protocol operating over SSH.",
+    "SFTP",
+    "SFTP",
+    "SFTP",
+    "SFTP"
+  ],
+  [
+    "ntp",
+    "Protocol synchronizing clocks over networks.",
+    "NTP",
+    "NTP",
+    "NTP",
+    "NTP"
+  ],
+  [
+    "sip",
+    "Protocol for initiating and managing communication sessions.",
+    "SIP",
+    "SIP",
+    "SIP",
+    "SIP"
+  ],
+  [
+    "rtp",
+    "Protocol transporting real-time multimedia data.",
+    "RTP",
+    "RTP",
+    "RTP",
+    "RTP"
+  ],
+  [
+    "voip",
+    "Voice communication carried over IP networks.",
+    "VoIP",
+    "VoIP",
+    "VoIP",
+    "VoIP"
+  ],
+  [
+    "webrtc",
+    "Technologies for real-time browser communication.",
+    "WebRTC",
+    "WebRTC",
+    "WebRTC",
+    "WebRTC"
+  ],
+  [
+    "ethernet",
+    "Family of standards for local wired networks.",
+    "Ethernet",
+    "Ethernet",
+    "Ethernet",
+    "Ethernet"
+  ],
+  [
+    "wi-fi",
+    "Wireless local networking technology.",
+    "WLAN",
+    "Wifi",
+    "Wi-Fi",
+    "Wi-Fi"
+  ],
+  [
+    "vlan",
+    "Logical segmentation of a shared local network.",
+    "VLAN",
+    "VLAN",
+    "VLAN",
+    "VLAN"
+  ],
+  [
+    "tunnel",
+    "Logical channel carrying traffic through another network.",
+    "Tunnel",
+    "Tunnel",
+    "Tunel",
+    "Туннель"
+  ],
+  [
+    "vpn",
+    "Virtual private network connecting separated endpoints.",
+    "VPN",
+    "VPN",
+    "VPN",
+    "VPN"
+  ],
+  [
+    "proxy",
+    "Intermediary forwarding requests between parties.",
+    "Proxy",
+    "Proxy",
+    "Proksi",
+    "Прокси"
+  ],
+  [
+    "load balancer",
+    "Component distributing requests among available servers.",
+    "Lastverteiler",
+    "Loadbalancer",
+    "Yük tarazlayıcısı",
+    "Балансировщик нагрузки"
+  ],
+  [
+    "peering",
+    "Direct exchange of traffic between networks.",
+    "Peering",
+    "Peering",
+    "Şəbəkə tərəfdaşlığı",
+    "Пиринг"
+  ],
+  [
+    "transit",
+    "Network service providing access to other networks.",
+    "Transit",
+    "Transit",
+    "Tranzit",
+    "Транзит"
+  ],
+  [
+    "as number",
+    "Identifier assigned to an autonomous routing system.",
+    "AS-Nummer",
+    "AS-nummer",
+    "AS nömrəsi",
+    "Номер автономной системы"
+  ],
+  [
+    "bgp",
+    "Protocol exchanging routing information between autonomous systems.",
+    "BGP",
+    "BGP",
+    "BGP",
+    "BGP"
+  ],
+  [
+    "ospf",
+    "Link-state routing protocol used within an autonomous system.",
+    "OSPF",
+    "OSPF",
+    "OSPF",
+    "OSPF"
+  ],
+  [
+    "rdap",
+    "Protocol for structured access to registration information.",
+    "RDAP",
+    "RDAP",
+    "RDAP",
+    "RDAP"
+  ],
+  [
+    "whois",
+    "Protocol for requesting domain or network registration data.",
+    "WHOIS",
+    "WHOIS",
+    "WHOIS",
+    "WHOIS"
+  ],
+  [
+    "geolocation",
+    "Estimating the geographic location associated with a resource.",
+    "Geolokalisierung",
+    "Geolocatie",
+    "Coğrafi mövqe",
+    "Геолокация"
+  ],
+  [
+    "mtu",
+    "Largest packet size accepted on a link without fragmentation.",
+    "MTU",
+    "MTU",
+    "MTU",
+    "MTU"
+  ],
+  [
+    "fragmentation",
+    "Dividing data into smaller units for transmission.",
+    "Fragmentierung",
+    "Fragmentatie",
+    "Fraqmentasiya",
+    "Фрагментация"
+  ],
+  [
+    "encapsulation",
+    "Wrapping data with protocol-specific information.",
+    "Kapselung",
+    "Inkapseling",
+    "İnkapsulyasiya",
+    "Инкапсуляция"
+  ],
+  [
+    "header",
+    "Control information placed before a data payload.",
+    "Header",
+    "Header",
+    "Başlıq",
+    "Заголовок"
+  ],
+  [
+    "payload",
+    "Data carried by a message beyond its control information.",
+    "Nutzlast",
+    "Payload",
+    "Faydalı yük",
+    "Полезная нагрузка"
+  ],
+  [
+    "port",
+    "Numerical identifier for a transport-layer service endpoint.",
+    "Port",
+    "Poort",
+    "Port",
+    "Порт"
+  ],
+  [
+    "flow",
+    "Sequence of related network packets.",
+    "Datenfluss",
+    "Datastroom",
+    "Axın",
+    "Поток данных"
+  ],
+  [
+    "duplex",
+    "Communication in both directions between endpoints.",
+    "Duplex",
+    "Duplex",
+    "Dupleks",
+    "Дуплекс"
+  ],
+  [
+    "fiber",
+    "Optical medium transmitting data as light.",
+    "Glasfaser",
+    "Glasvezel",
+    "Optik lif",
+    "Оптоволокно"
+  ],
+  [
+    "copper",
+    "Metal conductor used in electrical communication links.",
+    "Kupfer",
+    "Koper",
+    "Mis",
+    "Медь"
+  ],
+  [
+    "modem",
+    "Device converting information into signals for transmission.",
+    "Modem",
+    "Modem",
+    "Modem",
+    "Модем"
+  ],
+  [
+    "carrier",
+    "A signal or provider carrying communication traffic.",
+    "Träger",
+    "Draaggolf",
+    "Daşıyıcı",
+    "Несущая"
+  ],
+  [
+    "exchange",
+    "Facility where communication networks interconnect.",
+    "Austauschpunkt",
+    "Uitwisselpunt",
+    "Mübadilə nöqtəsi",
+    "Точка обмена"
+  ],
+  [
+    "reachability",
+    "Ability to communicate with a destination.",
+    "Erreichbarkeit",
+    "Bereikbaarheid",
+    "Əlçatanlıq",
+    "Достижимость"
+  ],
+  [
+    "authentication",
+    "Verification of an identity or asserted origin.",
+    "Authentifizierung",
+    "Authenticatie",
+    "Autentifikasiya",
+    "Аутентификация"
+  ],
+  [
+    "authorization",
+    "Determination of permitted actions for an identity.",
+    "Autorisierung",
+    "Autorisatie",
+    "Avtorizasiya",
+    "Авторизация"
+  ],
+  [
+    "identity",
+    "Attributes distinguishing a person, device or service.",
+    "Identität",
+    "Identiteit",
+    "Kimlik",
+    "Идентичность"
+  ],
+  [
+    "credential",
+    "Evidence used to establish an identity or authority.",
+    "Anmeldedaten",
+    "Referenties",
+    "Etimadnamə",
+    "Учётные данные"
+  ],
+  [
+    "passphrase",
+    "A sequence of words used as an authentication secret.",
+    "Passphrase",
+    "Wachtzin",
+    "Parol ifadəsi",
+    "Парольная фраза"
+  ],
+  [
+    "certificate",
+    "A signed statement binding a public key to an identity.",
+    "Zertifikat",
+    "Certificaat",
+    "Sertifikat",
+    "Сертификат"
+  ],
+  [
+    "signature",
+    "Cryptographic proof of data origin and integrity.",
+    "Signatur",
+    "Handtekening",
+    "İmza",
+    "Подпись"
+  ],
+  [
+    "encryption",
+    "Transformation of data to restrict unauthorized reading.",
+    "Verschlüsselung",
+    "Versleuteling",
+    "Şifrələmə",
+    "Шифрование"
+  ],
+  [
+    "decryption",
+    "Reconstruction of original data from encrypted data.",
+    "Entschlüsselung",
+    "Ontsleuteling",
+    "Deşifrələmə",
+    "Расшифрование"
+  ],
+  [
+    "cipher",
+    "An algorithm for encrypting or decrypting information.",
+    "Chiffre",
+    "Cijferalgoritme",
+    "Şifr",
+    "Шифр"
+  ],
+  [
+    "public key",
+    "A cryptographic key intended for public distribution.",
+    "Öffentlicher Schlüssel",
+    "Publieke sleutel",
+    "Açıq açar",
+    "Открытый ключ"
+  ],
+  [
+    "private key",
+    "A cryptographic key kept secret by its owner.",
+    "Privater Schlüssel",
+    "Privésleutel",
+    "Gizli açar",
+    "Закрытый ключ"
+  ],
+  [
+    "key exchange",
+    "A method for parties to establish shared cryptographic keys.",
+    "Schlüsselaustausch",
+    "Sleuteluitwisseling",
+    "Açar mübadiləsi",
+    "Обмен ключами"
+  ],
+  [
+    "revocation",
+    "Withdrawal of previously granted validity or permission.",
+    "Widerruf",
+    "Intrekking",
+    "Ləğvetmə",
+    "Отзыв"
+  ],
+  [
+    "validation",
+    "Checking whether a value meets defined requirements.",
+    "Validierung",
+    "Validatie",
+    "Təsdiqləmə",
+    "Валидация"
+  ],
+  [
+    "verification",
+    "Checking whether a claim or result is correct.",
+    "Verifikation",
+    "Verificatie",
+    "Yoxlama",
+    "Верификация"
+  ],
+  [
+    "confidentiality",
+    "Protecting information from unauthorized disclosure.",
+    "Vertraulichkeit",
+    "Vertrouwelijkheid",
+    "Məxfilik",
+    "Конфиденциальность"
+  ],
+  [
+    "availability",
+    "Readiness of a service or resource for use.",
+    "Verfügbarkeit",
+    "Beschikbaarheid",
+    "Əlçatanlıq",
+    "Доступность"
+  ],
+  [
+    "accountability",
+    "Ability to associate actions with responsible entities.",
+    "Rechenschaftspflicht",
+    "Verantwoordingsplicht",
+    "Hesabatlılıq",
+    "Подотчётность"
+  ],
+  [
+    "audit",
+    "Systematic examination of records, controls or processes.",
+    "Audit",
+    "Audit",
+    "Audit",
+    "Аудит"
+  ],
+  [
+    "evidence",
+    "Information supporting or contradicting a claim.",
+    "Nachweis",
+    "Bewijs",
+    "Sübut",
+    "Доказательство"
+  ],
+  [
+    "policy",
+    "A defined set of governing requirements or rules.",
+    "Richtlinie",
+    "Beleid",
+    "Siyasət",
+    "Политика"
+  ],
+  [
+    "control",
+    "A measure managing or reducing a defined risk.",
+    "Kontrolle",
+    "Beheersmaatregel",
+    "Nəzarət",
+    "Контроль"
+  ],
+  [
+    "risk",
+    "Potential effect of uncertainty on an objective.",
+    "Risiko",
+    "Risico",
+    "Risk",
+    "Риск"
+  ],
+  [
+    "threat",
+    "A potential source of harm to a system or asset.",
+    "Bedrohung",
+    "Dreiging",
+    "Təhdid",
+    "Угроза"
+  ],
+  [
+    "vulnerability",
+    "A weakness that may expose an asset to harm.",
+    "Schwachstelle",
+    "Kwetsbaarheid",
+    "Zəiflik",
+    "Уязвимость"
+  ],
+  [
+    "patch",
+    "A software change correcting a defect or weakness.",
+    "Patch",
+    "Patch",
+    "Yamaq",
+    "Исправление"
+  ],
+  [
+    "hardening",
+    "Reducing unnecessary exposure in a system's configuration.",
+    "Härtung",
+    "Hardening",
+    "Möhkəmləndirmə",
+    "Укрепление защиты"
+  ],
+  [
+    "isolation",
+    "Separation of components to limit unwanted interaction.",
+    "Isolation",
+    "Isolatie",
+    "Təcrid",
+    "Изоляция"
+  ],
+  [
+    "sandbox",
+    "A restricted environment limiting program access.",
+    "Sandbox",
+    "Sandbox",
+    "Təcrid olunmuş mühit",
+    "Песочница"
+  ],
+  [
+    "firewall",
+    "A control filtering network traffic according to rules.",
+    "Firewall",
+    "Firewall",
+    "Şəbəkə ekranı",
+    "Межсетевой экран"
+  ],
+  [
+    "allowlist",
+    "A list of explicitly approved items or actions.",
+    "Positivliste",
+    "Toelatingslijst",
+    "İcazə siyahısı",
+    "Разрешающий список"
+  ],
+  [
+    "least privilege",
+    "Granting only the access necessary for a task.",
+    "Minimalberechtigung",
+    "Minimale rechten",
+    "Minimum səlahiyyət",
+    "Минимальные привилегии"
+  ],
+  [
+    "segregation",
+    "Separation of responsibilities or resources.",
+    "Trennung",
+    "Scheiding",
+    "Ayrılma",
+    "Разделение"
+  ],
+  [
+    "monitoring",
+    "Continuous or regular observation of system conditions.",
+    "Überwachung",
+    "Monitoring",
+    "Monitorinq",
+    "Мониторинг"
+  ],
+  [
+    "telemetry",
+    "Measurements collected from a remote or running system.",
+    "Telemetrie",
+    "Telemetrie",
+    "Telemetriya",
+    "Телеметрия"
+  ],
+  [
+    "metric",
+    "A quantitative measure of a defined property.",
+    "Metrik",
+    "Metriek",
+    "Metrika",
+    "Метрика"
+  ],
+  [
+    "threshold",
+    "A boundary at which a condition changes or triggers action.",
+    "Schwelle",
+    "Drempel",
+    "Hədd",
+    "Порог"
+  ],
+  [
+    "alert",
+    "Notification that a condition requires attention.",
+    "Alarm",
+    "Waarschuwing",
+    "Xəbərdarlıq",
+    "Оповещение"
+  ],
+  [
+    "incident",
+    "An event disrupting or threatening normal operations.",
+    "Vorfall",
+    "Incident",
+    "İnsident",
+    "Инцидент"
+  ],
+  [
+    "triage",
+    "Prioritization of issues by urgency and impact.",
+    "Priorisierung",
+    "Triage",
+    "Prioritetləşdirmə",
+    "Триаж"
+  ],
+  [
+    "containment",
+    "Limiting the spread or impact of an incident.",
+    "Eindämmung",
+    "Indamming",
+    "Məhdudlaşdırma",
+    "Локализация"
+  ],
+  [
+    "remediation",
+    "Actions correcting a problem or reducing its impact.",
+    "Behebung",
+    "Herstelmaatregel",
+    "Aradan qaldırma",
+    "Устранение"
+  ],
+  [
+    "mitigation",
+    "Reduction of the likelihood or impact of harm.",
+    "Minderung",
+    "Mitigatie",
+    "Azaltma",
+    "Снижение риска"
+  ],
+  [
+    "detection",
+    "Recognition that a condition or event has occurred.",
+    "Erkennung",
+    "Detectie",
+    "Aşkarlama",
+    "Обнаружение"
+  ],
+  [
+    "diagnosis",
+    "Identification of the cause or nature of a problem.",
+    "Diagnose",
+    "Diagnose",
+    "Diaqnostika",
+    "Диагностика"
+  ],
+  [
+    "baseline",
+    "A reference state used for comparison.",
+    "Ausgangsbasis",
+    "Referentiewaarde",
+    "Baza səviyyəsi",
+    "Базовый уровень"
+  ],
+  [
+    "anomaly",
+    "A departure from an expected pattern.",
+    "Anomalie",
+    "Afwijking",
+    "Anomaliya",
+    "Аномалия"
+  ],
+  [
+    "correlation",
+    "Association between two or more observed variables.",
+    "Korrelation",
+    "Correlatie",
+    "Korrelyasiya",
+    "Корреляция"
+  ],
+  [
+    "failover",
+    "Transfer of service to an alternate component after failure.",
+    "Failover",
+    "Failover",
+    "Ehtiyat sistemə keçid",
+    "Переключение при отказе"
+  ],
+  [
+    "fallback",
+    "An alternative used when a preferred option is unavailable.",
+    "Rückfalloption",
+    "Terugvaloptie",
+    "Alternativ seçim",
+    "Резервный вариант"
+  ],
+  [
+    "replication",
+    "Maintaining copies of data or state across locations.",
+    "Replikation",
+    "Replicatie",
+    "Replikasiya",
+    "Репликация"
+  ],
+  [
+    "quorum",
+    "Minimum participation necessary for a valid collective decision.",
+    "Quorum",
+    "Quorum",
+    "Kvorum",
+    "Кворум"
+  ],
+  [
+    "consensus",
+    "Agreement among multiple participants on a shared state.",
+    "Konsens",
+    "Consensus",
+    "Konsensus",
+    "Консенсус"
+  ],
+  [
+    "durability",
+    "Persistence of committed data despite failures.",
+    "Dauerhaftigkeit",
+    "Duurzaamheid",
+    "Qalıcılıq",
+    "Долговечность"
+  ],
+  [
+    "reliability",
+    "Probability of performing a required function over time.",
+    "Zuverlässigkeit",
+    "Betrouwbaarheid",
+    "Etibarlılıq",
+    "Надёжность"
+  ],
+  [
+    "maintainability",
+    "Ease of restoring or modifying a system.",
+    "Wartbarkeit",
+    "Onderhoudbaarheid",
+    "Texniki xidmətə yararlılıq",
+    "Ремонтопригодность"
+  ],
+  [
+    "recoverability",
+    "Ability to restore service or data after disruption.",
+    "Wiederherstellbarkeit",
+    "Herstelbaarheid",
+    "Bərpaolunma",
+    "Восстанавливаемость"
+  ],
+  [
+    "redundant path",
+    "An alternate route available if another path fails.",
+    "Redundanter Pfad",
+    "Redundant pad",
+    "Ehtiyat marşrut",
+    "Резервный путь"
+  ],
+  [
+    "health check",
+    "An assessment of whether a component is functioning.",
+    "Zustandsprüfung",
+    "Gezondheidscontrole",
+    "Vəziyyət yoxlaması",
+    "Проверка состояния"
+  ],
+  [
+    "heartbeat",
+    "Periodic signal indicating that a component is alive.",
+    "Herzschlag",
+    "Hartslag",
+    "Dövri siqnal",
+    "Сигнал доступности"
+  ],
+  [
+    "watchdog",
+    "A monitor detecting failure or unresponsive operation.",
+    "Wächter",
+    "Watchdog",
+    "Nəzarətçi",
+    "Сторожевой таймер"
+  ],
+  [
+    "timeout",
+    "A limit on how long an operation may wait.",
+    "Zeitüberschreitung",
+    "Time-out",
+    "Vaxt həddi",
+    "Тайм-аут"
+  ],
+  [
+    "retry",
+    "Another attempt at an operation that did not succeed.",
+    "Wiederholungsversuch",
+    "Nieuwe poging",
+    "Təkrar cəhd",
+    "Повторная попытка"
+  ],
+  [
+    "backoff",
+    "Increasing the delay before subsequent attempts.",
+    "Wartezeitsteigerung",
+    "Backoff",
+    "Gözləmə artımı",
+    "Увеличение интервала"
+  ],
+  [
+    "idempotence",
+    "Property of producing the same effect when repeated.",
+    "Idempotenz",
+    "Idempotentie",
+    "İdempotentlik",
+    "Идемпотентность"
+  ],
+  [
+    "rollback",
+    "Returning a change to its previous known state.",
+    "Rollback",
+    "Terugdraaiing",
+    "Geri qaytarma",
+    "Откат"
+  ],
+  [
+    "checkpoint",
+    "A saved state from which work can resume.",
+    "Kontrollpunkt",
+    "Controlepunt",
+    "Nəzarət nöqtəsi",
+    "Контрольная точка"
+  ],
+  [
+    "retention",
+    "Period during which information is preserved.",
+    "Aufbewahrung",
+    "Bewaartermijn",
+    "Saxlanma müddəti",
+    "Хранение"
+  ],
+  [
+    "provenance",
+    "Documented origin and history of an item.",
+    "Herkunft",
+    "Herkomst",
+    "Mənşə",
+    "Происхождение"
+  ],
+  [
+    "residual risk",
+    "Risk remaining after controls have been applied.",
+    "Restrisiko",
+    "Restrisico",
+    "Qalıq risk",
+    "Остаточный риск"
+  ],
+  [
+    "cosmos",
+    "The universe considered as an ordered whole.",
+    "Kosmos",
+    "Kosmos",
+    "Kosmos",
+    "Космос"
+  ],
+  [
+    "universe",
+    "All physical space, time, matter and energy.",
+    "Universum",
+    "Heelal",
+    "Kainat",
+    "Вселенная"
+  ],
+  [
+    "galaxy",
+    "A vast system of stars, gas and dark matter.",
+    "Galaxie",
+    "Sterrenstelsel",
+    "Qalaktika",
+    "Галактика"
+  ],
+  [
+    "nebula",
+    "A cloud of gas or dust in interstellar space.",
+    "Nebel",
+    "Nevel",
+    "Dumanlıq",
+    "Туманность"
+  ],
+  [
+    "star",
+    "A luminous celestial body powered by nuclear reactions.",
+    "Stern",
+    "Ster",
+    "Ulduz",
+    "Звезда"
+  ],
+  [
+    "planet",
+    "A large celestial body orbiting a star.",
+    "Planet",
+    "Planeet",
+    "Planet",
+    "Планета"
+  ],
+  [
+    "satellite",
+    "An object orbiting another celestial body.",
+    "Satellit",
+    "Satelliet",
+    "Peyk",
+    "Спутник"
+  ],
+  [
+    "orbit",
+    "The curved path of one body around another.",
+    "Umlaufbahn",
+    "Baan",
+    "Orbit",
+    "Орбита"
+  ],
+  [
+    "trajectory",
+    "The path followed by a moving object.",
+    "Flugbahn",
+    "Traject",
+    "Trayektoriya",
+    "Траектория"
+  ],
+  [
+    "gravity",
+    "Attraction associated with mass and energy.",
+    "Gravitation",
+    "Zwaartekracht",
+    "Cazibə qüvvəsi",
+    "Гравитация"
+  ],
+  [
+    "acceleration",
+    "Rate of change of velocity over time.",
+    "Beschleunigung",
+    "Versnelling",
+    "Təcil",
+    "Ускорение"
+  ],
+  [
+    "velocity",
+    "Speed of motion in a specified direction.",
+    "Geschwindigkeit",
+    "Snelheid",
+    "Sürət",
+    "Скорость"
+  ],
+  [
+    "momentum",
+    "Product of mass and velocity in classical mechanics.",
+    "Impuls",
+    "Impuls",
+    "İmpuls",
+    "Импульс"
+  ],
+  [
+    "inertia",
+    "Resistance of a body to changes in its motion.",
+    "Trägheit",
+    "Traagheid",
+    "Ətalət",
+    "Инерция"
+  ],
+  [
+    "mass",
+    "A measure of a body's inertia.",
+    "Masse",
+    "Massa",
+    "Kütlə",
+    "Масса"
+  ],
+  [
+    "energy",
+    "Capacity to perform work or produce change.",
+    "Energie",
+    "Energie",
+    "Enerji",
+    "Энергия"
+  ],
+  [
+    "power",
+    "Rate at which energy is transferred or work is done.",
+    "Leistung",
+    "Vermogen",
+    "Güc",
+    "Мощность"
+  ],
+  [
+    "force",
+    "An interaction that can change an object's motion.",
+    "Kraft",
+    "Kracht",
+    "Qüvvə",
+    "Сила"
+  ],
+  [
+    "pressure",
+    "Force applied per unit area.",
+    "Druck",
+    "Druk",
+    "Təzyiq",
+    "Давление"
+  ],
+  [
+    "density",
+    "Mass per unit volume.",
+    "Dichte",
+    "Dichtheid",
+    "Sıxlıq",
+    "Плотность"
+  ],
+  [
+    "temperature",
+    "A measure of thermal condition.",
+    "Temperatur",
+    "Temperatuur",
+    "Temperatur",
+    "Температура"
+  ],
+  [
+    "equilibrium",
+    "A state in which opposing influences balance.",
+    "Gleichgewicht",
+    "Evenwicht",
+    "Tarazlıq",
+    "Равновесие"
+  ],
+  [
+    "oscillation",
+    "Regular variation around a central state.",
+    "Schwingung",
+    "Oscillatie",
+    "Rəqs",
+    "Колебание"
+  ],
+  [
+    "wave",
+    "A traveling disturbance carrying energy.",
+    "Welle",
+    "Golf",
+    "Dalğa",
+    "Волна"
+  ],
+  [
+    "frequency",
+    "Number of cycles occurring per unit of time.",
+    "Frequenz",
+    "Frequentie",
+    "Tezlik",
+    "Частота"
+  ],
+  [
+    "wavelength",
+    "Distance between equivalent points on successive waves.",
+    "Wellenlänge",
+    "Golflengte",
+    "Dalğa uzunluğu",
+    "Длина волны"
+  ],
+  [
+    "amplitude",
+    "Magnitude of a wave's displacement from equilibrium.",
+    "Amplitude",
+    "Amplitude",
+    "Amplitud",
+    "Амплитуда"
+  ],
+  [
+    "phase",
+    "Position of a repeating process within its cycle.",
+    "Phase",
+    "Fase",
+    "Faza",
+    "Фаза"
+  ],
+  [
+    "spectrum",
+    "Distribution of a quantity over frequencies or wavelengths.",
+    "Spektrum",
+    "Spectrum",
+    "Spektr",
+    "Спектр"
+  ],
+  [
+    "resonance",
+    "Enhanced response near a system's natural frequency.",
+    "Resonanz",
+    "Resonantie",
+    "Rezonans",
+    "Резонанс"
+  ],
+  [
+    "interference",
+    "Combination of waves that alters their resultant amplitude.",
+    "Interferenz",
+    "Interferentie",
+    "İnterferensiya",
+    "Интерференция"
+  ],
+  [
+    "diffraction",
+    "Spreading of waves around obstacles or openings.",
+    "Beugung",
+    "Diffractie",
+    "Difraksiya",
+    "Дифракция"
+  ],
+  [
+    "refraction",
+    "Bending of waves when their propagation speed changes.",
+    "Brechung",
+    "Breking",
+    "Sınma",
+    "Преломление"
+  ],
+  [
+    "reflection",
+    "Return of waves from a boundary.",
+    "Reflexion",
+    "Reflectie",
+    "Əksolunma",
+    "Отражение"
+  ],
+  [
+    "polarization",
+    "Orientation of oscillation in a transverse wave.",
+    "Polarisation",
+    "Polarisatie",
+    "Polyarizasiya",
+    "Поляризация"
+  ],
+  [
+    "photon",
+    "A quantum of electromagnetic radiation.",
+    "Photon",
+    "Foton",
+    "Foton",
+    "Фотон"
+  ],
+  [
+    "electron",
+    "A negatively charged elementary particle.",
+    "Elektron",
+    "Elektron",
+    "Elektron",
+    "Электрон"
+  ],
+  [
+    "proton",
+    "A positively charged particle in an atomic nucleus.",
+    "Proton",
+    "Proton",
+    "Proton",
+    "Протон"
+  ],
+  [
+    "neutron",
+    "An electrically neutral particle in an atomic nucleus.",
+    "Neutron",
+    "Neutron",
+    "Neytron",
+    "Нейтрон"
+  ],
+  [
+    "atom",
+    "Smallest unit preserving the chemical identity of an element.",
+    "Atom",
+    "Atoom",
+    "Atom",
+    "Атом"
+  ],
+  [
+    "molecule",
+    "A group of atoms bonded together.",
+    "Molekül",
+    "Molecuul",
+    "Molekul",
+    "Молекула"
+  ],
+  [
+    "plasma",
+    "Ionized matter containing free charged particles.",
+    "Plasma",
+    "Plasma",
+    "Plazma",
+    "Плазма"
+  ],
+  [
+    "vacuum",
+    "Space with very low particle density.",
+    "Vakuum",
+    "Vacuüm",
+    "Vakuum",
+    "Вакуум"
+  ],
+  [
+    "field strength",
+    "Magnitude of a physical field at a location.",
+    "Feldstärke",
+    "Veldsterkte",
+    "Sahə intensivliyi",
+    "Напряжённость поля"
+  ],
+  [
+    "magnetosphere",
+    "Region influenced by a celestial body's magnetic field.",
+    "Magnetosphäre",
+    "Magnetosfeer",
+    "Maqnitosfer",
+    "Магнитосфера"
+  ],
+  [
+    "ionosphere",
+    "Atmospheric region containing significant ionization.",
+    "Ionosphäre",
+    "Ionosfeer",
+    "İonosfer",
+    "Ионосфера"
+  ],
+  [
+    "atmosphere",
+    "Layer of gas surrounding a celestial body.",
+    "Atmosphäre",
+    "Atmosfeer",
+    "Atmosfer",
+    "Атмосфера"
+  ],
+  [
+    "aurora",
+    "Light emitted by atmospheric particles excited by charged particles.",
+    "Polarlicht",
+    "Poollicht",
+    "Qütb parıltısı",
+    "Полярное сияние"
+  ],
+  [
+    "eclipse",
+    "Obscuration of one celestial body by another.",
+    "Finsternis",
+    "Verduistering",
+    "Tutulma",
+    "Затмение"
+  ],
+  [
+    "solstice",
+    "Moment when the Sun reaches an extreme apparent declination.",
+    "Sonnenwende",
+    "Zonnewende",
+    "Gündönümü",
+    "Солнцестояние"
+  ],
+  [
+    "equinox",
+    "Moment when the Sun crosses the celestial equator.",
+    "Tagundnachtgleiche",
+    "Equinox",
+    "Bərabərlik günü",
+    "Равноденствие"
+  ],
+  [
+    "zenith",
+    "Point in the sky directly above an observer.",
+    "Zenit",
+    "Zenit",
+    "Zenit",
+    "Зенит"
+  ],
+  [
+    "nadir",
+    "Point opposite the zenith directly below the observer.",
+    "Nadir",
+    "Nadir",
+    "Nadir",
+    "Надир"
+  ],
+  [
+    "azimuth",
+    "Horizontal angular direction relative to a reference.",
+    "Azimut",
+    "Azimut",
+    "Azimut",
+    "Азимут"
+  ],
+  [
+    "elevation",
+    "Angle above a reference horizontal plane.",
+    "Höhenwinkel",
+    "Elevatie",
+    "Hündürlük bucağı",
+    "Угол места"
+  ],
+  [
+    "parallax",
+    "Apparent shift caused by observing from different positions.",
+    "Parallaxe",
+    "Parallax",
+    "Parallaks",
+    "Параллакс"
+  ],
+  [
+    "redshift",
+    "Shift of radiation toward longer wavelengths.",
+    "Rotverschiebung",
+    "Roodverschuiving",
+    "Qırmızı sürüşmə",
+    "Красное смещение"
+  ],
+  [
+    "blueshift",
+    "Shift of radiation toward shorter wavelengths.",
+    "Blauverschiebung",
+    "Blauwverschuiving",
+    "Mavi sürüşmə",
+    "Синее смещение"
+  ],
+  [
+    "relativity",
+    "Framework relating measurements of space, time and gravitation.",
+    "Relativität",
+    "Relativiteit",
+    "Nisbilik",
+    "Относительность"
+  ],
+  [
+    "spacetime",
+    "Combined structure of spatial and temporal dimensions.",
+    "Raumzeit",
+    "Ruimtetijd",
+    "Məkan-zaman",
+    "Пространство-время"
+  ],
+  [
+    "quantum",
+    "Discrete unit of a physical quantity in a quantum system.",
+    "Quant",
+    "Quantum",
+    "Kvant",
+    "Квант"
+  ],
+  [
+    "probability",
+    "Numerical measure of the likelihood of an event.",
+    "Wahrscheinlichkeit",
+    "Waarschijnlijkheid",
+    "Ehtimal",
+    "Вероятность"
+  ],
+  [
+    "uncertainty",
+    "Limited knowledge of a quantity or outcome.",
+    "Unsicherheit",
+    "Onzekerheid",
+    "Qeyri-müəyyənlik",
+    "Неопределённость"
+  ],
+  [
+    "measurement",
+    "Determining a quantity relative to a standard.",
+    "Messung",
+    "Meting",
+    "Ölçmə",
+    "Измерение"
+  ],
+  [
+    "calibration",
+    "Comparison of an instrument with a reference standard.",
+    "Kalibrierung",
+    "Kalibratie",
+    "Kalibrləmə",
+    "Калибровка"
+  ],
+  [
+    "hypothesis",
+    "A proposed explanation that can be tested.",
+    "Hypothese",
+    "Hypothese",
+    "Hipotez",
+    "Гипотеза"
+  ],
+  [
+    "experiment",
+    "A controlled procedure for testing an idea.",
+    "Experiment",
+    "Experiment",
+    "Təcrübə",
+    "Эксперимент"
+  ],
+  [
+    "observation",
+    "Systematic perception or recording of a phenomenon.",
+    "Beobachtung",
+    "Waarneming",
+    "Müşahidə",
+    "Наблюдение"
+  ],
+  [
+    "model",
+    "Simplified representation of a system or phenomenon.",
+    "Modell",
+    "Model",
+    "Model",
+    "Модель"
+  ],
+  [
+    "simulation",
+    "Imitation of a system's behavior using a model.",
+    "Simulation",
+    "Simulatie",
+    "Simulyasiya",
+    "Моделирование"
+  ],
+  [
+    "vector",
+    "A mathematical quantity with magnitude and direction.",
+    "Vektor",
+    "Vector",
+    "Vektor",
+    "Вектор"
+  ],
+  [
+    "scalar",
+    "A quantity represented by a single numerical value.",
+    "Skalar",
+    "Scalair",
+    "Skalyar",
+    "Скаляр"
+  ],
+  [
+    "matrix",
+    "Rectangular arrangement of mathematical elements.",
+    "Matrix",
+    "Matrix",
+    "Matris",
+    "Матрица"
+  ],
+  [
+    "wisdom",
+    "Ability to apply knowledge with sound judgment.",
+    "Weisheit",
+    "Wijsheid",
+    "Müdriklik",
+    "Мудрость"
+  ],
+  [
+    "knowledge",
+    "Understanding acquired through learning or experience.",
+    "Wissen",
+    "Kennis",
+    "Bilik",
+    "Знание"
+  ],
+  [
+    "reason",
+    "Capacity for drawing conclusions through thought.",
+    "Vernunft",
+    "Rede",
+    "Ağıl",
+    "Разум"
+  ],
+  [
+    "logic",
+    "Principles governing valid reasoning.",
+    "Logik",
+    "Logica",
+    "Məntiq",
+    "Логика"
+  ],
+  [
+    "truth",
+    "Agreement of a statement with reality or facts.",
+    "Wahrheit",
+    "Waarheid",
+    "Həqiqət",
+    "Истина"
+  ],
+  [
+    "honesty",
+    "Practice of being truthful and straightforward.",
+    "Ehrlichkeit",
+    "Eerlijkheid",
+    "Dürüstlük",
+    "Честность"
+  ],
+  [
+    "courage",
+    "Ability to act despite fear or difficulty.",
+    "Mut",
+    "Moed",
+    "Cəsarət",
+    "Мужество"
+  ],
+  [
+    "patience",
+    "Ability to endure delay or difficulty calmly.",
+    "Geduld",
+    "Geduld",
+    "Səbir",
+    "Терпение"
+  ],
+  [
+    "discipline",
+    "Consistent practice governed by chosen principles.",
+    "Disziplin",
+    "Discipline",
+    "İntizam",
+    "Дисциплина"
+  ],
+  [
+    "focus",
+    "Directed attention toward a particular objective.",
+    "Fokus",
+    "Focus",
+    "Diqqət",
+    "Сосредоточенность"
+  ],
+  [
+    "attention",
+    "Mental concentration on a stimulus or task.",
+    "Aufmerksamkeit",
+    "Aandacht",
+    "Diqqət",
+    "Внимание"
+  ],
+  [
+    "awareness",
+    "Conscious recognition of a situation or condition.",
+    "Bewusstsein",
+    "Bewustzijn",
+    "Fərqindəlik",
+    "Осознание"
+  ],
+  [
+    "perception",
+    "Interpretation of sensory information.",
+    "Wahrnehmung",
+    "Perceptie",
+    "Qavrayış",
+    "Восприятие"
+  ],
+  [
+    "intuition",
+    "Understanding arising without explicit reasoning.",
+    "Intuition",
+    "Intuïtie",
+    "İntuisiya",
+    "Интуиция"
+  ],
+  [
+    "insight",
+    "A clear understanding of an underlying relationship.",
+    "Einsicht",
+    "Inzicht",
+    "Dərk",
+    "Понимание"
+  ],
+  [
+    "imagination",
+    "Ability to form ideas beyond immediate experience.",
+    "Vorstellungskraft",
+    "Verbeelding",
+    "Təxəyyül",
+    "Воображение"
+  ],
+  [
+    "creativity",
+    "Ability to generate original and useful ideas.",
+    "Kreativität",
+    "Creativiteit",
+    "Yaradıcılıq",
+    "Творчество"
+  ],
+  [
+    "invention",
+    "Creation of a new device, method or idea.",
+    "Erfindung",
+    "Uitvinding",
+    "İxtira",
+    "Изобретение"
+  ],
+  [
+    "discovery",
+    "Finding something previously unknown.",
+    "Entdeckung",
+    "Ontdekking",
+    "Kəşf",
+    "Открытие"
+  ],
+  [
+    "exploration",
+    "Investigation of unfamiliar places or ideas.",
+    "Erkundung",
+    "Verkenning",
+    "Araşdırma",
+    "Исследование"
+  ],
+  [
+    "learning",
+    "Acquisition of knowledge or skills through experience.",
+    "Lernen",
+    "Leren",
+    "Öyrənmə",
+    "Обучение"
+  ],
+  [
+    "mastery",
+    "Advanced command of a skill or subject.",
+    "Meisterschaft",
+    "Meesterschap",
+    "Ustalıq",
+    "Мастерство"
+  ],
+  [
+    "craft",
+    "Skilled practice of making or shaping something.",
+    "Handwerk",
+    "Ambacht",
+    "Sənət",
+    "Ремесло"
+  ],
+  [
+    "practice",
+    "Repeated activity intended to develop ability.",
+    "Übung",
+    "Oefening",
+    "Məşq",
+    "Практика"
+  ],
+  [
+    "experience",
+    "Knowledge gained through direct participation.",
+    "Erfahrung",
+    "Ervaring",
+    "Təcrübə",
+    "Опыт"
+  ],
+  [
+    "understanding",
+    "Grasp of the meaning or relationships of something.",
+    "Verständnis",
+    "Begrip",
+    "Anlayış",
+    "Понимание"
+  ],
+  [
+    "judgment",
+    "Ability to evaluate options and make decisions.",
+    "Urteilsvermögen",
+    "Oordeelsvermogen",
+    "Mühakimə",
+    "Суждение"
+  ],
+  [
+    "discernment",
+    "Ability to distinguish meaningful differences.",
+    "Unterscheidungsvermögen",
+    "Onderscheidingsvermogen",
+    "Ayırdetmə",
+    "Проницательность"
+  ],
+  [
+    "humility",
+    "Recognition of one's own limitations.",
+    "Demut",
+    "Bescheidenheid",
+    "Təvazökarlıq",
+    "Смирение"
+  ],
+  [
+    "respect",
+    "Recognition of the dignity or value of others.",
+    "Respekt",
+    "Respect",
+    "Hörmət",
+    "Уважение"
+  ],
+  [
+    "dignity",
+    "Inherent worth deserving respect.",
+    "Würde",
+    "Waardigheid",
+    "Ləyaqət",
+    "Достоинство"
+  ],
+  [
+    "empathy",
+    "Ability to understand another person's feelings.",
+    "Empathie",
+    "Empathie",
+    "Empatiya",
+    "Эмпатия"
+  ],
+  [
+    "compassion",
+    "Concern for another's suffering and well-being.",
+    "Mitgefühl",
+    "Mededogen",
+    "Mərhəmət",
+    "Сострадание"
+  ],
+  [
+    "kindness",
+    "Disposition to act with care and consideration.",
+    "Freundlichkeit",
+    "Vriendelijkheid",
+    "Xeyirxahlıq",
+    "Доброта"
+  ],
+  [
+    "generosity",
+    "Willingness to share resources or assistance.",
+    "Großzügigkeit",
+    "Vrijgevigheid",
+    "Səxavət",
+    "Щедрость"
+  ],
+  [
+    "gratitude",
+    "Recognition and appreciation of received benefit.",
+    "Dankbarkeit",
+    "Dankbaarheid",
+    "Minnətdarlıq",
+    "Благодарность"
+  ],
+  [
+    "loyalty",
+    "Faithful commitment to a person or principle.",
+    "Loyalität",
+    "Loyaliteit",
+    "Sədaqət",
+    "Верность"
+  ],
+  [
+    "responsibility",
+    "Obligation to care for actions and their consequences.",
+    "Verantwortung",
+    "Verantwoordelijkheid",
+    "Məsuliyyət",
+    "Ответственность"
+  ],
+  [
+    "commitment",
+    "Dedication to a chosen duty or goal.",
+    "Verpflichtung",
+    "Toewijding",
+    "Öhdəlik",
+    "Приверженность"
+  ],
+  [
+    "reliance",
+    "Dependence on someone or something for support.",
+    "Verlass",
+    "Vertrouwen",
+    "Arxalanma",
+    "Опора"
+  ],
+  [
+    "cooperation",
+    "Working together toward a shared purpose.",
+    "Zusammenarbeit",
+    "Samenwerking",
+    "Əməkdaşlıq",
+    "Сотрудничество"
+  ],
+  [
+    "collaboration",
+    "Joint effort to create or accomplish something.",
+    "Kollaboration",
+    "Samenwerking",
+    "Birgə əməkdaşlıq",
+    "Совместная работа"
+  ],
+  [
+    "community",
+    "People connected by shared interests or circumstances.",
+    "Gemeinschaft",
+    "Gemeenschap",
+    "İcma",
+    "Сообщество"
+  ],
+  [
+    "solidarity",
+    "Mutual support arising from shared interests.",
+    "Solidarität",
+    "Solidariteit",
+    "Həmrəylik",
+    "Солидарность"
+  ],
+  [
+    "friendship",
+    "A relationship of mutual affection and trust.",
+    "Freundschaft",
+    "Vriendschap",
+    "Dostluq",
+    "Дружба"
+  ],
+  [
+    "dialogue",
+    "An exchange of ideas through conversation.",
+    "Dialog",
+    "Dialoog",
+    "Dialoq",
+    "Диалог"
+  ],
+  [
+    "listening",
+    "Attentive reception of what another communicates.",
+    "Zuhören",
+    "Luisteren",
+    "Dinləmə",
+    "Слушание"
+  ],
+  [
+    "perspective",
+    "A particular viewpoint or way of interpreting things.",
+    "Perspektive",
+    "Perspectief",
+    "Baxış bucağı",
+    "Перспектива"
+  ],
+  [
+    "balance",
+    "A stable relationship among competing elements.",
+    "Balance",
+    "Balans",
+    "Tarazlıq",
+    "Баланс"
+  ],
+  [
+    "harmony",
+    "Compatibility or agreement among elements.",
+    "Harmonie",
+    "Harmonie",
+    "Harmoniya",
+    "Гармония"
+  ],
+  [
+    "simplicity",
+    "Freedom from unnecessary complexity.",
+    "Einfachheit",
+    "Eenvoud",
+    "Sadəlik",
+    "Простота"
+  ],
+  [
+    "order",
+    "Arrangement according to a recognizable structure.",
+    "Ordnung",
+    "Orde",
+    "Nizam",
+    "Порядок"
+  ],
+  [
+    "purpose",
+    "The reason for which something is done.",
+    "Zweck",
+    "Doel",
+    "Məqsəd",
+    "Цель"
+  ],
+  [
+    "meaning",
+    "The significance or interpretation of something.",
+    "Bedeutung",
+    "Betekenis",
+    "Məna",
+    "Смысл"
+  ],
+  [
+    "mission",
+    "A defined purpose or responsibility to accomplish.",
+    "Mission",
+    "Missie",
+    "Missiya",
+    "Миссия"
+  ],
+  [
+    "vision",
+    "A conception of a desired future state.",
+    "Vision",
+    "Visie",
+    "Baxış",
+    "Видение"
+  ],
+  [
+    "foresight",
+    "Ability to anticipate future conditions or needs.",
+    "Voraussicht",
+    "Vooruitziendheid",
+    "Uzaqgörənlik",
+    "Дальновидность"
+  ],
+  [
+    "adaptability",
+    "Ability to adjust to changed circumstances.",
+    "Anpassungsfähigkeit",
+    "Aanpassingsvermogen",
+    "Uyğunlaşma",
+    "Адаптивность"
+  ],
+  [
+    "flexibility",
+    "Capacity to change without losing function.",
+    "Flexibilität",
+    "Flexibiliteit",
+    "Çeviklik",
+    "Гибкость"
+  ],
+  [
+    "perseverance",
+    "Steady effort despite obstacles or setbacks.",
+    "Ausdauer",
+    "Volharding",
+    "Əzmkarlıq",
+    "Настойчивость"
+  ],
+  [
+    "determination",
+    "Firm intention to achieve an objective.",
+    "Entschlossenheit",
+    "Vastberadenheid",
+    "Qətiyyət",
+    "Решимость"
+  ],
+  [
+    "independence",
+    "Ability to operate without undue reliance on others.",
+    "Unabhängigkeit",
+    "Onafhankelijkheid",
+    "Müstəqillik",
+    "Независимость"
+  ],
+  [
+    "freedom",
+    "Ability to act or choose within legitimate bounds.",
+    "Freiheit",
+    "Vrijheid",
+    "Azadlıq",
+    "Свобода"
+  ],
+  [
+    "justice",
+    "Fair treatment according to sound principles.",
+    "Gerechtigkeit",
+    "Rechtvaardigheid",
+    "Ədalət",
+    "Справедливость"
+  ],
+  [
+    "equity",
+    "Fairness that accounts for differing circumstances.",
+    "Chancengerechtigkeit",
+    "Billijkheid",
+    "Bərabərlik",
+    "Справедливость"
+  ],
+  [
+    "tolerance",
+    "Willingness to accept differences and disagreement.",
+    "Toleranz",
+    "Tolerantie",
+    "Dözümlülük",
+    "Терпимость"
+  ],
+  [
+    "contemplation",
+    "Deliberate consideration of experiences or ideas.",
+    "Nachdenken",
+    "Bezinning",
+    "Düşünmə",
+    "Размышление"
+  ],
+  [
+    "mindfulness",
+    "Attentive awareness of the present moment.",
+    "Achtsamkeit",
+    "Mindfulness",
+    "Şüurlu diqqət",
+    "Осознанность"
+  ],
+  [
+    "silence",
+    "Absence of audible sound or deliberate speech.",
+    "Stille",
+    "Stilte",
+    "Sükut",
+    "Тишина"
+  ],
+  [
+    "radio",
+    "Communication or detection using electromagnetic waves.",
+    "Funk",
+    "Radio",
+    "Radio",
+    "Радио"
+  ],
+  [
+    "antenna",
+    "Device converting electrical signals to or from electromagnetic waves.",
+    "Antenne",
+    "Antenne",
+    "Anten",
+    "Антенна"
+  ],
+  [
+    "transmitter",
+    "Device generating a signal for transmission.",
+    "Sender",
+    "Zender",
+    "Ötürücü",
+    "Передатчик"
+  ],
+  [
+    "receiver",
+    "Device capturing and interpreting incoming signals.",
+    "Empfänger",
+    "Ontvanger",
+    "Qəbuledici",
+    "Приёмник"
+  ],
+  [
+    "transceiver",
+    "Device combining a transmitter and receiver.",
+    "Transceiver",
+    "Zendontvanger",
+    "Ötürücü-qəbuledici",
+    "Трансивер"
+  ],
+  [
+    "repeater",
+    "Device receiving and retransmitting a signal to extend coverage.",
+    "Relaisstation",
+    "Repeater",
+    "Təkrarlayıcı",
+    "Ретранслятор"
+  ],
+  [
+    "relay",
+    "An intermediary passing a signal or message onward.",
+    "Relais",
+    "Relais",
+    "Rele",
+    "Ретрансляция"
+  ],
+  [
+    "beacon",
+    "A signal transmitted for identification, reference or navigation.",
+    "Bake",
+    "Baken",
+    "Mayak",
+    "Маяк"
+  ],
+  [
+    "callsign",
+    "A unique identifier used by a radio station.",
+    "Rufzeichen",
+    "Roepnaam",
+    "Çağırış işarəsi",
+    "Позывной"
+  ],
+  [
+    "station",
+    "A radio installation or operator's communication facility.",
+    "Funkstation",
+    "Radiostation",
+    "Radio stansiyası",
+    "Радиостанция"
+  ],
+  [
+    "operator",
+    "A person responsible for operating communication equipment.",
+    "Funker",
+    "Operator",
+    "Operator",
+    "Оператор"
+  ],
+  [
+    "shortwave",
+    "Radio frequencies commonly used for long-distance skywave communication.",
+    "Kurzwelle",
+    "Kortegolf",
+    "Qısa dalğa",
+    "Короткие волны"
+  ],
+  [
+    "longwave",
+    "Radio frequencies below the medium-wave broadcasting range.",
+    "Langwelle",
+    "Langegolf",
+    "Uzun dalğa",
+    "Длинные волны"
+  ],
+  [
+    "medium wave",
+    "Radio frequency range associated with AM broadcasting.",
+    "Mittelwelle",
+    "Middengolf",
+    "Orta dalğa",
+    "Средние волны"
+  ],
+  [
+    "vhf",
+    "Very high frequency radio band from 30 to 300 MHz.",
+    "UKW",
+    "VHF",
+    "VHF",
+    "УКВ"
+  ],
+  [
+    "uhf",
+    "Ultra high frequency radio band from 300 MHz to 3 GHz.",
+    "UHF",
+    "UHF",
+    "UHF",
+    "ДМВ"
+  ],
+  [
+    "hf",
+    "High frequency radio band from 3 to 30 MHz.",
+    "HF",
+    "HF",
+    "HF",
+    "КВ"
+  ],
+  [
+    "propagation",
+    "Travel of electromagnetic waves through a medium.",
+    "Ausbreitung",
+    "Voortplanting",
+    "Yayılma",
+    "Распространение"
+  ],
+  [
+    "skywave",
+    "Radio propagation through ionospheric refraction.",
+    "Raumwelle",
+    "Ruimtegolf",
+    "İonosfer dalğası",
+    "Пространственная волна"
+  ],
+  [
+    "groundwave",
+    "Radio propagation following the Earth's surface.",
+    "Bodenwelle",
+    "Grondgolf",
+    "Yerüstü dalğa",
+    "Поверхностная волна"
+  ],
+  [
+    "line of sight",
+    "Direct unobstructed path between transmitting and receiving points.",
+    "Sichtverbindung",
+    "Zichtlijn",
+    "Birbaşa görünüş",
+    "Прямая видимость"
+  ],
+  [
+    "modulation",
+    "Variation of a carrier to convey information.",
+    "Modulation",
+    "Modulatie",
+    "Modulyasiya",
+    "Модуляция"
+  ],
+  [
+    "demodulation",
+    "Extraction of information from a modulated carrier.",
+    "Demodulation",
+    "Demodulatie",
+    "Demodulyasiya",
+    "Демодуляция"
+  ],
+  [
+    "amplitude modulation",
+    "Conveying information by varying carrier amplitude.",
+    "Amplitudenmodulation",
+    "Amplitudemodulatie",
+    "Amplitud modulyasiyası",
+    "Амплитудная модуляция"
+  ],
+  [
+    "frequency modulation",
+    "Conveying information by varying carrier frequency.",
+    "Frequenzmodulation",
+    "Frequentiemodulatie",
+    "Tezlik modulyasiyası",
+    "Частотная модуляция"
+  ],
+  [
+    "sideband",
+    "Frequency components displaced from a carrier by modulation.",
+    "Seitenband",
+    "Zijband",
+    "Yan zolaq",
+    "Боковая полоса"
+  ],
+  [
+    "single sideband",
+    "A modulation method transmitting one sideband.",
+    "Einseitenband",
+    "Enkelzijband",
+    "Tək yan zolaq",
+    "Однополосная модуляция"
+  ],
+  [
+    "morse code",
+    "Encoding characters using sequences of short and long signals.",
+    "Morsecode",
+    "Morsecode",
+    "Morze əlifbası",
+    "Азбука Морзе"
+  ],
+  [
+    "telegraph",
+    "A system transmitting coded messages over distance.",
+    "Telegraf",
+    "Telegraaf",
+    "Teleqraf",
+    "Телеграф"
+  ],
+  [
+    "teleprinter",
+    "A device sending or printing text over communication links.",
+    "Fernschreiber",
+    "Verreschrijver",
+    "Teletayp",
+    "Телетайп"
+  ],
+  [
+    "baud",
+    "Number of transmitted symbols per second.",
+    "Baud",
+    "Baud",
+    "Bod",
+    "Бод"
+  ],
+  [
+    "bitrate",
+    "Number of data bits transmitted per second.",
+    "Bitrate",
+    "Bitsnelheid",
+    "Bit sürəti",
+    "Битрейт"
+  ],
+  [
+    "symbol",
+    "A distinct signaling state representing information.",
+    "Symbol",
+    "Symbool",
+    "Simvol",
+    "Символ"
+  ],
+  [
+    "noise",
+    "Unwanted random disturbance affecting a signal.",
+    "Rauschen",
+    "Ruis",
+    "Küy",
+    "Шум"
+  ],
+  [
+    "signal-to-noise",
+    "Ratio comparing desired signal power with noise power.",
+    "Signal-Rausch-Verhältnis",
+    "Signaal-ruisverhouding",
+    "Siqnal-küy nisbəti",
+    "Отношение сигнал-шум"
+  ],
+  [
+    "squelch",
+    "Receiver function suppressing audio below a signal threshold.",
+    "Rauschsperre",
+    "Squelch",
+    "Küyboğucu",
+    "Шумоподавитель"
+  ],
+  [
+    "sensitivity",
+    "Ability of a receiver to detect weak signals.",
+    "Empfindlichkeit",
+    "Gevoeligheid",
+    "Həssaslıq",
+    "Чувствительность"
+  ],
+  [
+    "selectivity",
+    "Ability of a receiver to distinguish nearby frequencies.",
+    "Selektivität",
+    "Selectiviteit",
+    "Seçicilik",
+    "Избирательность"
+  ],
+  [
+    "gain",
+    "Ratio expressing amplification or directional radiation advantage.",
+    "Verstärkung",
+    "Versterking",
+    "Gücləndirmə",
+    "Усиление"
+  ],
+  [
+    "attenuation",
+    "Reduction in signal strength during transmission.",
+    "Dämpfung",
+    "Verzwakking",
+    "Zəifləmə",
+    "Затухание"
+  ],
+  [
+    "impedance",
+    "Opposition to alternating electrical current.",
+    "Impedanz",
+    "Impedantie",
+    "İmpedans",
+    "Импеданс"
+  ],
+  [
+    "coaxial cable",
+    "Shielded cable with concentric inner and outer conductors.",
+    "Koaxialkabel",
+    "Coaxkabel",
+    "Koaksial kabel",
+    "Коаксиальный кабель"
+  ],
+  [
+    "dipole",
+    "A two-pole antenna commonly used in radio systems.",
+    "Dipol",
+    "Dipool",
+    "Dipol",
+    "Диполь"
+  ],
+  [
+    "loop antenna",
+    "A conductive loop used for transmitting or receiving radio waves.",
+    "Rahmenantenne",
+    "Raamantenne",
+    "Halqa antenası",
+    "Рамочная антенна"
+  ],
+  [
+    "feedline",
+    "Transmission line connecting radio equipment to an antenna.",
+    "Speiseleitung",
+    "Voedingslijn",
+    "Fider",
+    "Фидер"
+  ],
+  [
+    "tuning",
+    "Adjusting a circuit or receiver to a desired frequency.",
+    "Abstimmung",
+    "Afstemming",
+    "Kökləmə",
+    "Настройка частоты"
+  ],
+  [
+    "band plan",
+    "An allocation guide for uses within a radio frequency band.",
+    "Bandplan",
+    "Bandplan",
+    "Tezlik planı",
+    "Частотный план"
+  ],
+  [
+    "contact",
+    "A completed exchange between radio stations.",
+    "Funkkontakt",
+    "Radioverbinding",
+    "Radio əlaqəsi",
+    "Радиосвязь"
+  ],
+  [
+    "qso",
+    "A two-way amateur radio communication.",
+    "QSO",
+    "QSO",
+    "QSO",
+    "QSO"
+  ],
+  [
+    "qsl",
+    "Acknowledgment or confirmation of a radio contact.",
+    "QSL",
+    "QSL",
+    "QSL",
+    "QSL"
+  ],
+  [
+    "qth",
+    "Radio code referring to a station's location.",
+    "QTH",
+    "QTH",
+    "QTH",
+    "QTH"
+  ],
+  [
+    "qrm",
+    "Radio code referring to interference from other stations.",
+    "QRM",
+    "QRM",
+    "QRM",
+    "QRM"
+  ],
+  [
+    "qrn",
+    "Radio code referring to atmospheric interference.",
+    "QRN",
+    "QRN",
+    "QRN",
+    "QRN"
+  ],
+  [
+    "qrp",
+    "Radio code for reduced transmitting power.",
+    "QRP",
+    "QRP",
+    "QRP",
+    "QRP"
+  ],
+  [
+    "cq",
+    "General radio call inviting any station to respond.",
+    "CQ",
+    "CQ",
+    "CQ",
+    "CQ"
+  ],
+  [
+    "bbs",
+    "Bulletin board system providing messages, files and community access.",
+    "Mailbox",
+    "Bulletinboardsysteem",
+    "Elektron elan lövhəsi",
+    "Доска объявлений"
+  ],
+  [
+    "fidonet",
+    "Distributed network exchanging messages among independent nodes.",
+    "FidoNet",
+    "FidoNet",
+    "FidoNet",
+    "Фидонет"
+  ],
+  [
+    "binkp",
+    "Protocol for transferring Fidonet mail over TCP connections.",
+    "BinkP",
+    "BinkP",
+    "BinkP",
+    "BinkP"
+  ],
+  [
+    "sysop",
+    "Person responsible for administering a bulletin board system.",
+    "Sysop",
+    "Sysop",
+    "Sistem operatoru",
+    "Сисоп"
+  ],
+  [
+    "point",
+    "Fidonet address subordinate to a network node.",
+    "Point",
+    "Point",
+    "Point",
+    "Поинт"
+  ],
+  [
+    "nodelist",
+    "Directory of Fidonet nodes and their routing information.",
+    "Nodeliste",
+    "Nodelijst",
+    "Qovşaq siyahısı",
+    "Нодлист"
+  ],
+  [
+    "netmail",
+    "Directly addressed private messaging within Fidonet.",
+    "Netmail",
+    "Netmail",
+    "Netmail",
+    "Нетмейл"
+  ],
+  [
+    "echomail",
+    "Distributed public discussion messages in Fidonet areas.",
+    "Echomail",
+    "Echomail",
+    "Echomail",
+    "Эхопочта"
+  ],
+  [
+    "echo area",
+    "Named distributed conference for Fidonet discussion.",
+    "Echobereich",
+    "Echo-gebied",
+    "Exo konfrans",
+    "Эхоконференция"
+  ],
+  [
+    "mailer",
+    "Software exchanging messages with other mail systems.",
+    "Mailer",
+    "Mailer",
+    "Poçt proqramı",
+    "Мейлер"
+  ],
+  [
+    "mail bundle",
+    "A packaged collection of messages for transport.",
+    "Mailpaket",
+    "Mailbundel",
+    "Poçt paketi",
+    "Почтовый пакет"
+  ],
+  [
+    "store-and-forward",
+    "Holding messages temporarily before relaying them onward.",
+    "Speichern und Weiterleiten",
+    "Opslaan en doorsturen",
+    "Saxla və ötür",
+    "Хранение и пересылка"
+  ],
+  [
+    "message base",
+    "A repository of messages organized for retrieval.",
+    "Nachrichtenbestand",
+    "Berichtenbestand",
+    "Mesaj bazası",
+    "База сообщений"
+  ],
+  [
+    "bulletin",
+    "A short announcement posted for a community.",
+    "Mitteilung",
+    "Mededeling",
+    "Bülleten",
+    "Бюллетень"
+  ],
+  [
+    "ansi art",
+    "Text-based artwork using terminal character and color codes.",
+    "ANSI-Kunst",
+    "ANSI-kunst",
+    "ANSI sənəti",
+    "ANSI-графика"
+  ],
+  [
+    "ascii art",
+    "Images composed from printed text characters.",
+    "ASCII-Kunst",
+    "ASCII-kunst",
+    "ASCII sənəti",
+    "ASCII-графика"
+  ],
+  [
+    "door game",
+    "Interactive game launched from a bulletin board system.",
+    "Door-Spiel",
+    "Door-spel",
+    "BBS oyunu",
+    "Дор-игра"
+  ]
+]
