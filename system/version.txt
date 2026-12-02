@@ -1,5 +1,5 @@
 RELAY OPERATING ENVIRONMENT
-Version: 2.1.0
+Version: 2.1.1
 Codename: SIGNAL PATHS
 Node: RLY-01
 Platform: Codeberg Pages

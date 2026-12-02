@@ -66,3 +66,5 @@ Connection lost. Mission continues.
 Full note: https://n0hup.nl/notes/signal-paths.html
 Tools: https://n0hup.nl/tools/
 BBS: https://bbs.n0hup.nl/
+
+Translation update: 2.1.1 (2026-12-02). The HTML note follows the site language selector in EN/RU/DE/NL/BE/AZ/AR; this terminal archive remains English.

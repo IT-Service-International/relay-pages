@@ -4,23 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a110c">
-<title>Signal Paths / Release 2.1.0 // RELAY</title>
+<title data-i18n="signal_paths_25">Signal Paths / Release 2.1.0 // RELAY</title>
 <link rel="canonical" href="https://n0hup.nl/notes/signal-paths.html">
 <meta property="og:site_name" content="RELAY">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Signal Paths / Release 2.1.0 // RELAY">
-<meta property="og:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+<meta property="og:title" content="Signal Paths / Release 2.1.0 // RELAY" data-i18n-attrs="{&quot;content&quot;: &quot;signal_paths_25&quot;}">
+<meta property="og:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits." data-i18n-attrs="{&quot;content&quot;: &quot;signal_paths_24&quot;}">
 <meta property="og:url" content="https://n0hup.nl/notes/signal-paths.html">
 <meta property="og:image" content="https://n0hup.nl/assets/og-relay.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="RELAY_ — Connection lost. Mission continues.">
+<meta property="og:image:alt" content="RELAY_ — Connection lost. Mission continues." data-i18n-attrs="{&quot;content&quot;:&quot;tb79e5cb115e9&quot;}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Signal Paths / Release 2.1.0 // RELAY">
-<meta name="twitter:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+<meta name="twitter:title" content="Signal Paths / Release 2.1.0 // RELAY" data-i18n-attrs="{&quot;content&quot;: &quot;signal_paths_25&quot;}">
+<meta name="twitter:description" content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits." data-i18n-attrs="{&quot;content&quot;: &quot;signal_paths_24&quot;}">
 <meta name="twitter:image" content="https://n0hup.nl/assets/og-relay.png">
 <meta name="description"
- content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits.">
+ content="RELAY 2.1.0: network tools, DNS resolvers, BBS and IPv6. Real diagnostics, explicit limits." data-i18n-attrs="{&quot;content&quot;: &quot;signal_paths_24&quot;}">
 <style>
 :root {
   color-scheme: dark;
@@ -117,7 +117,7 @@ body.nav-flush > nav.top { margin-bottom: 2rem; }
 @media print { body > nav.top { display: none; } }
 </style>
 <link rel="stylesheet" href="../assets/i18n.css?v=full4"/>
-<script defer src="../assets/i18n.js?v=full4"></script>
+<script defer src="../assets/i18n.js?v=2.1.1"></script>
 </head>
 <body class="nav-flush relay-interior">
 <nav class="top" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;:&quot;teb814be3ca3b&quot;}">
@@ -148,31 +148,32 @@ body.nav-flush > nav.top { margin-bottom: 2rem; }
 </details>
 </nav>
 
-<header><p class="prompt">n0hup@relay:~/notes$ cat signal-paths.txt</p><a href="./">[ TECHNICAL NOTES ]</a></header>
+<header><p class="prompt">n0hup@relay:~/notes$ cat signal-paths.txt</p><a href="./" data-i18n="signal_paths_21">[ TECHNICAL NOTES ]</a></header>
 <main>
-<article lang="en" dir="ltr" data-i18n-fixed>
-<h1>SIGNAL PATHS<span class="cursor">_</span></h1>
-<p class="muted"><time datetime="2026-12-02">2026-12-02</time> / RELEASE 2.1.0 / n0hup // RELAY</p>
-<p>Inspect the route. Query the record. Keep another channel open.</p>
-<p>RELAY now has a public network workbench and a documented route into the BBS. This release note brings the tools, DNS service and IPv6 work into the operator log.</p>
-<h2>01 / NETWORK WORKBENCH</h2>
-<p><a href="../tools/">TOOLS</a> brings together <a href="../tools/geoip/">GeoIP</a>, <a href="../tools/dns/">DNS lookup</a>, <a href="../tools/rdap/">RDAP</a>, <a href="../tools/asn/">ASN lookup</a>, an <a href="../tools/subnet/">IPv4 subnet calculator</a> and <a href="../tools/webrtc/">WebRTC diagnostics</a>. Lookups start when you submit a request. The subnet calculator runs locally; network lookups contact the named providers.</p>
-<h2>02 / DNS FROM A KNOWN LOCATION</h2>
-<p>RELAY is the default resolver option. Yandex Basic is second. Both queries travel over HTTPS to the RELAY server, which queries its system resolver or Yandex respectively. Cloudflare and Google remain optional direct DNS-over-HTTPS choices. Resolver selection is explicit; there is no silent fallback.</p>
-<p>The result describes what the selected resolver sees. RELAY and Yandex results come from the server location, not from your device or your ISP resolver. The server-to-resolver leg uses ordinary DNS over TCP.</p>
-<h2>03 / A TERMINAL CHANNEL</h2>
-<p><a href="https://bbs.n0hup.nl/">BBS / FidoNet</a> now has a connection guide. Open a terminal and connect:</p>
+<article>
+<h1><span data-i18n="signal_paths_0">SIGNAL PATHS</span><span class="cursor">_</span></h1>
+<p data-i18n="signal_paths_26">Release 2.1.0 · Translation update 2.1.1 · 2026-12-02</p>
+<p data-i18n="signal_paths_1">Inspect the route. Query the record. Keep another channel open.</p>
+<p data-i18n="signal_paths_2">RELAY now has a public network workbench and a documented route into the BBS. This release note brings the tools, DNS service and IPv6 work into the operator log.</p>
+<h2 data-i18n="signal_paths_3">01 / NETWORK WORKBENCH</h2>
+<p data-i18n="signal_paths_4">The tools bring together GeoIP, DNS lookup, RDAP, ASN lookup, an IPv4 subnet calculator and WebRTC diagnostics. Lookups start when you submit a request. The subnet calculator runs locally; network lookups contact the named providers.</p>
+<nav aria-label="Tools"><a href="../tools/geoip/">GeoIP</a> <a href="../tools/dns/">DNS</a> <a href="../tools/rdap/">RDAP</a> <a href="../tools/asn/">ASN</a> <a href="../tools/subnet/">IPv4</a> <a href="../tools/webrtc/">WebRTC</a></nav>
+<h2 data-i18n="signal_paths_5">02 / DNS FROM A KNOWN LOCATION</h2>
+<p data-i18n="signal_paths_6">RELAY is the default resolver option. Yandex Basic is second. Both queries travel over HTTPS to the RELAY server, which queries its system resolver or Yandex respectively. Cloudflare and Google remain optional direct DNS-over-HTTPS choices. Resolver selection is explicit; there is no silent fallback.</p>
+<p data-i18n="signal_paths_7">The result describes what the selected resolver sees. RELAY and Yandex results come from the server location, not from your device or your ISP resolver. The server-to-resolver leg uses ordinary DNS over TCP.</p>
+<h2 data-i18n="signal_paths_8">03 / A TERMINAL CHANNEL</h2>
+<p data-i18n="signal_paths_9">BBS / FidoNet now has a connection guide. Open a terminal and connect:</p>
 <pre dir="ltr" translate="no"><code>ssh -tt -p 2223 guest@bbs.n0hup.nl</code></pre>
-<p>The SSH client chooses an available address family. The gateway opens the BBS, not a Unix shell. Check the host-key fingerprint before accepting a new key, then follow the BBS prompts.</p>
-<p>FidoNet node: <strong>2:280/2090</strong>. BinkP: <strong>bbs.n0hup.nl:24554</strong>. BinkP is for mailer-to-mailer transfers; arrange a link or point connection with the sysop first.</p>
-<h2>04 / TWO ADDRESS FAMILIES</h2>
-<p>The BBS SSH gateway and BinkP listener support IPv4 and IPv6. The main connection command leaves address-family selection to the client. For an explicit check, use <code>ssh -4</code> or <code>ssh -6</code> with the same port and user.</p>
-<p>The main site on Codeberg Pages also serves HTTPS over IPv6. Your own network still needs a working IPv6 address and route to use it. An AAAA record alone does not prove end-to-end connectivity.</p>
-<h2>05 / KNOW THE LIMITS</h2>
-<p>A browser cannot directly identify your system DNS resolver. This workbench does not claim to prove DNS leaks. WebRTC reports the candidates the browser exposes; privacy settings and mDNS can hide addresses, and incomplete results do not prove the absence of a leak.</p>
-<p>Arbitrary HTTP response-header inspection is not provided: browsers restrict cross-origin access and which headers scripts can read. GeoIP is approximate. RDAP coverage and public API availability vary. These limits belong beside the result.</p>
-<p><a href="../tools/">[ OPEN TOOLS ]</a> · <a href="https://bbs.n0hup.nl/">[ CONNECT TO BBS ]</a> · <a href="../logs/relay.log">[ READ LOG ]</a></p>
-<p class="prompt">Connection lost. Mission continues.</p>
+<p data-i18n="signal_paths_10">The SSH client chooses an available address family. The gateway opens the BBS, not a Unix shell. Check the host-key fingerprint before accepting a new key, then follow the BBS prompts.</p>
+<p data-i18n="signal_paths_11">FidoNet node: 2:280/2090. BinkP: bbs.n0hup.nl:24554. BinkP is for mailer-to-mailer transfers; arrange a link or point connection with the sysop first.</p>
+<h2 data-i18n="signal_paths_12">04 / TWO ADDRESS FAMILIES</h2>
+<p data-i18n="signal_paths_13">The BBS SSH gateway and BinkP listener support IPv4 and IPv6. The main connection command leaves address-family selection to the client. For an explicit check, use ssh -4 or ssh -6 with the same port and user.</p>
+<p data-i18n="signal_paths_14">The main site on Codeberg Pages also serves HTTPS over IPv6. Your own network still needs a working IPv6 address and route to use it. An AAAA record alone does not prove end-to-end connectivity.</p>
+<h2 data-i18n="signal_paths_15">05 / KNOW THE LIMITS</h2>
+<p data-i18n="signal_paths_16">A browser cannot directly identify your system DNS resolver. This workbench does not claim to prove DNS leaks. WebRTC reports the candidates the browser exposes; privacy settings and mDNS can hide addresses, and incomplete results do not prove the absence of a leak.</p>
+<p data-i18n="signal_paths_17">Arbitrary HTTP response-header inspection is not provided: browsers restrict cross-origin access and which headers scripts can read. GeoIP is approximate. RDAP coverage and public API availability vary. These limits belong beside the result.</p>
+<p><a href="../tools/" data-i18n="signal_paths_18">[ OPEN TOOLS ]</a> · <a href="https://bbs.n0hup.nl/" data-i18n="signal_paths_19">[ CONNECT TO BBS ]</a> · <a href="../logs/relay.log" data-i18n="signal_paths_20">[ READ LOG ]</a></p>
+<p><span data-i18n="t7f524f2021b4">Connection lost. Mission continues.</span></p>
 </article>
 </main>
 <footer>

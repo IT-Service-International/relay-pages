@@ -39,5 +39,7 @@
 2026-12-02 | IPV6   | BBS SSH and BinkP support both address families; primary SSH command leaves selection to the client. Codeberg Pages HTTPS also supports IPv6.
 2026-12-02 | NOTES  | /notes/signal-paths.html and terminal-readable signal-paths.txt added; archive index and version synchronized.
 
+2026-12-02 | RELEASE| RELAY 2.1.1 — SIGNAL PATHS note, Notes card and page metadata follow the shared language selector in EN/RU/DE/NL/BE/AZ/AR; command literals preserved; translation cache refreshed.
+
 # STATUS: OPERATIONAL
 # EOF
