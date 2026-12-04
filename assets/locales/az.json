@@ -3,6 +3,9 @@
   "status": "ai-translated-editorial-review-pending",
   "scope": "38 HTML pages, metadata, forms and terminal help; technical literals remain canonical",
   "messages": {
+    "pqcSshTitle": "Post-kvant kriptoqrafiyasına hazır SSH",
+    "pqcSshBody": "n0hup // RELAY uyğun SSH müştəriləri üçün ML-KEM-768 və X25519 əsasında hibrid post-kvant açar mübadiləsini ChaCha20-Poly1305 autentifikasiyalı şifrələmə ilə birlikdə dəstəkləyir.",
+    "pqcSshVerification": "4 dekabr 2026-cı ildə inzibati SSH (port 22) və ictimai BBS şlüzü (port 2223) üçün təsdiqlənib. Server autentifikasiyası hələ də klassik Ed25519 imzalarından istifadə edir.",
     "t5574d3c47bf5": "AD vəziyyətinin yoxlanılması, sabit qiymət // RELAY",
     "t2a5b4398ee3b": "€500-dən başlayan sabit qiymətli Active Directory vəziyyət yoxlaması. Yalnız oxuma, uzaqdan iş, 5 iş günü ərzində hesabat və nəticələrin müzakirəsi.",
     "tb79e5cb115e9": "RELAY_ — Bağlantı kəsildi. Missiya davam edir.",

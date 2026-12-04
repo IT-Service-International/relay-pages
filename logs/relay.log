@@ -45,5 +45,7 @@
 2026-12-02 | DESKTOP| Download catalogue at /desktop/; GitHub-hosted archives with SHA-256, English setup instructions and explicit macOS compatibility limits.
 2026-12-02 | NOTES  | Desktop release note, seven-language catalogue, Notes index and site version synchronized.
 
+2026-12-04 | RELEASE| RELAY 2.2.1 - Hybrid post-quantum SSH key exchange verified on ports 22 and 2223; readiness statement in seven languages.
+
 # STATUS: OPERATIONAL
 # EOF

@@ -3,6 +3,9 @@
   "status": "ai-translated-editorial-review-pending",
   "scope": "38 HTML pages, metadata, forms and terminal help; technical literals remain canonical",
   "messages": {
+    "pqcSshTitle": "Postquantenfähiges SSH",
+    "pqcSshBody": "n0hup // RELAY unterstützt einen hybriden Postquanten-Schlüsselaustausch mit ML-KEM-768 und X25519 in Kombination mit authentifizierter ChaCha20-Poly1305-Verschlüsselung für kompatible SSH-Clients.",
+    "pqcSshVerification": "Am 4. Dezember 2026 für administratives SSH (Port 22) und das öffentliche BBS-Gateway (Port 2223) bestätigt. Die Serverauthentifizierung verwendet weiterhin klassische Ed25519-Signaturen.",
     "t5574d3c47bf5": "AD-Zustandsprüfung zum Festpreis // RELAY",
     "t2a5b4398ee3b": "Active Directory-Zustandsprüfung zum Festpreis ab €500. Rein lesend, remote, Bericht und Auswertungsgespräch innerhalb von 5 Arbeitstagen.",
     "tb79e5cb115e9": "RELAY_ — Verbindung verloren. Mission geht weiter.",

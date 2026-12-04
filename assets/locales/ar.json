@@ -3,6 +3,9 @@
   "status": "ai-translated-editorial-review-pending",
   "scope": "38 HTML pages, metadata, forms and terminal help; technical literals remain canonical",
   "messages": {
+    "pqcSshTitle": "SSH جاهز للتشفير ما بعد الكمي",
+    "pqcSshBody": "يدعم n0hup // RELAY تبادل المفاتيح الهجين المقاوم للهجمات الكمية باستخدام ML-KEM-768 وX25519، مع التشفير الموثق ChaCha20-Poly1305 لعملاء SSH المتوافقين.",
+    "pqcSshVerification": "تم التحقق في 4 ديسمبر 2026 للاتصال الإداري عبر SSH (المنفذ 22) وبوابة BBS العامة (المنفذ 2223). لا تزال مصادقة الخادم تستخدم توقيعات Ed25519 التقليدية.",
     "t5574d3c47bf5": "فحص سلامة AD بسعر ثابت // RELAY",
     "t2a5b4398ee3b": "فحص سلامة Active Directory بسعر ثابت يبدأ من €500. وصول للقراءة فقط، وعن بُعد، مع تقرير ومكالمة مراجعة خلال 5 أيام عمل.",
     "tb79e5cb115e9": "RELAY_ — انقطع الاتصال. المهمة مستمرة.",

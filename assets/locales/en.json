@@ -3,6 +3,9 @@
   "status": "source",
   "scope": "38 HTML pages, metadata, forms and terminal help; technical literals remain canonical",
   "messages": {
+    "pqcSshTitle": "Post-Quantum Ready SSH",
+    "pqcSshBody": "n0hup // RELAY supports hybrid post-quantum key exchange using ML-KEM-768 and X25519, combined with ChaCha20-Poly1305 authenticated encryption for compatible SSH clients.",
+    "pqcSshVerification": "Verified on 4 December 2026 for administrative SSH (port 22) and the public BBS gateway (port 2223). Host authentication still uses classical Ed25519 signatures.",
     "t5574d3c47bf5": "AD Health Check, fixed price // RELAY",
     "t2a5b4398ee3b": "Fixed-price Active Directory health check from €500. Read-only, remote, report and review call in 5 business days.",
     "tb79e5cb115e9": "RELAY_ — Connection lost. Mission continues.",

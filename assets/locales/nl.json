@@ -3,6 +3,9 @@
   "status": "ai-translated-editorial-review-pending",
   "scope": "38 HTML pages, metadata, forms and terminal help; technical literals remain canonical",
   "messages": {
+    "pqcSshTitle": "Postkwantumgereed SSH",
+    "pqcSshBody": "n0hup // RELAY ondersteunt hybride postkwantumsleuteluitwisseling met ML-KEM-768 en X25519, gecombineerd met geauthenticeerde ChaCha20-Poly1305-versleuteling voor compatibele SSH-clients.",
+    "pqcSshVerification": "Geverifieerd op 4 december 2026 voor administratieve SSH (poort 22) en de openbare BBS-gateway (poort 2223). Serverauthenticatie gebruikt nog klassieke Ed25519-handtekeningen.",
     "t5574d3c47bf5": "AD-gezondheidscontrole tegen een vaste prijs // RELAY",
     "t2a5b4398ee3b": "Active Directory-gezondheidscontrole tegen een vaste prijs vanaf €500. Alleen-lezen, op afstand, rapport en bespreking binnen 5 werkdagen.",
     "tb79e5cb115e9": "RELAY_ — Verbinding verbroken. De missie gaat door.",
