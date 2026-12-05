@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--RELAYDOC.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--RELAYDOC.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--RELAYDOC.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--RELAYDOC.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--RELAYDOC.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc - локальный CLI для публикации Markdown. Он сохраняет
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">К содержанию</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--RELAYDOC.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--RELAYDOC.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--RELAYDOC.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--RELAYDOC.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--RELAYDOC.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc - локальный CLI для публикации Markdown. Он сохраняет
 значения профилей RSC и использует комплектный JetBrains Mono по пути к
 файлу. Шрифтовые ресурсы PDF проверяются до публикации.</p>
 <p>Из корня RSC:</p>
@@ -16,7 +16,7 @@
 выбирает Menlo. Генератор не перезаписывает существующие PDF. Preview
 использует Glow с постраничным просмотром; open открывает macOS Preview
 / стандартный PDF-просмотрщик или xdg-open в Linux.</p>
-<h2 id="запуск-из-любого-каталога">Запуск из любого каталога</h2>
+<h3 id="запуск-из-любого-каталога">Запуск из любого каталога</h3>
 <p>Программе необходимы соседние профили, шрифты, шаблоны и проверяющая
 утилита. Не копируйте только исполняемый файл. Храните полный
 дистрибутив RSC по стабильному пути. Добавьте bin в PATH, например в
@@ -24,7 +24,7 @@
 <pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
 <p>Подставьте фактический путь и перезапустите оболочку. Или используйте
 полный путь. Дистрибутив не изменяет системные файлы.</p>
-<h2 id="зависимости">Зависимости</h2>
+<h3 id="зависимости">Зависимости</h3>
 <p>macOS: Pandoc, TeX Live с XeLaTeX и texlua, Glow (только просмотр).
 Установите недостающие инструменты через Homebrew, например brew install
 pandoc glow; brew install –cask mactex (либо BasicTeX и необходимые
@@ -32,7 +32,7 @@ pandoc glow; brew install –cask mactex (либо BasicTeX и необходи�
 лицензированные основные шрифты или используйте совместимые локальные
 шрифты в проверенном профиле. Проверяйте через doctor; проверка
 инструментов не доказывает наличие шрифтов.</p>
-<h2 id="ограничения">Ограничения</h2>
+<h3 id="ограничения">Ограничения</h3>
 <p>Генератор использует пять базовых профилей. Расширенная библиотека
 предназначена для редакционных, интерфейсных, многоязычных и будущих
 профилей; наличие шрифта не меняет профиль автоматически. Сложные

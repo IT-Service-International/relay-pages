@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Установка relay-doc | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--INSTALL.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--INSTALL.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--INSTALL.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--INSTALL.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--INSTALL.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Установка relay-doc</h1><h2 id="требования">Требования</h2>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Установка relay-doc | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">К содержанию</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--INSTALL.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--INSTALL.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--INSTALL.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--INSTALL.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--INSTALL.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Установка relay-doc</h1><h3 id="требования">Требования</h3>
 <p>Python 3, Bash, Pandoc, XeLaTeX, texlua. Glow необязателен (просмотр
 Markdown). Установщик копирует проект локально, включая свободные
 шрифты, профили, документацию и лицензии. Он не загружает зависимости и
@@ -13,7 +13,7 @@ Markdown). Установщик копирует проект локально, 
 <p>Команды системных пакетов отделены от пользовательского установщика.
 Используйте лицензированные исходные офисные шрифты, если это требует
 политика документов.</p>
-<h2 id="установка">Установка</h2>
+<h3 id="установка">Установка</h3>
 <p>Клонируйте репозиторий через Git; для закрытого репозитория нужна
 авторизация GitHub.</p>
 <div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/IT-Service-International/relay-standards.git</span>
@@ -32,7 +32,7 @@ Sans, Liberation Serif и TeX Gyre Pagella. Это совместимость, �
 <p>Для постоянной настройки добавьте строку export в файл запуска
 оболочки (например ~/.zshrc или ~/.bashrc). Установщик не редактирует
 его.</p>
-<h2 id="обновление-статус-удаление">Обновление, статус, удаление</h2>
+<h3 id="обновление-статус-удаление">Обновление, статус, удаление</h3>
 <p>Из каталога клонированного репозитория:</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull <span class="at">--ff-only</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> update</span>

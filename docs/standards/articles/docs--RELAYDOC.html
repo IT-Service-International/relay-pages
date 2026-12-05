@@ -16,7 +16,7 @@ resources are checked before publication.</p>
 –fallback-mono for an explicit Menlo fallback. The renderer never
 overwrites existing PDFs. Preview uses Glow with a pager; open uses
 macOS Preview/default PDF viewer or xdg-open on Linux.</p>
-<h2 id="installation-from-anywhere">Installation from anywhere</h2>
+<h3 id="installation-from-anywhere">Installation from anywhere</h3>
 <p>The program needs its adjacent profiles, fonts, templates and
 verifier. Do not copy just the executable. Keep the complete RSC
 distribution at a stable path. Add its bin directory to PATH, for
@@ -25,14 +25,14 @@ example in ~/.zshrc:</p>
 <p>Adjust to the real installation location. Reload the shell.
 Alternatively use the full path. No system files are modified by this
 distribution.</p>
-<h2 id="dependencies">Dependencies</h2>
+<h3 id="dependencies">Dependencies</h3>
 <p>macOS: Pandoc, TeX Live with XeLaTeX and texlua, Glow (preview only).
 Install missing tools with Homebrew, e.g. brew install pandoc glow; brew
 install –cask mactex (or BasicTeX plus required LaTeX packages). Linux:
 equivalent distribution packages; install licensed body fonts or use
 compatible local fonts through a reviewed profile. Check with doctor; a
 tool check does not prove font availability.</p>
-<h2 id="boundaries">Boundaries</h2>
+<h3 id="boundaries">Boundaries</h3>
 <p>The current renderer uses the five baseline profiles. The broader
 font library is for editorial, interface, multilingual and future
 profile use; inclusion does not automatically change a profile. Complex
