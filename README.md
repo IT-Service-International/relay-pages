@@ -7,4 +7,8 @@ RELAY / n0hup — Personal Unix Homepage
 
 Every published update increments the site version in `system/version.txt` and synchronizes `notes/index.json`. Add a dated entry to `logs/relay.log`; update relevant Notes and sitemap dates. Preserve historical release numbers. Use patch increments for fixes/editorial updates, minor increments for new capabilities, and major increments for incompatible changes.
 
-Publish the existing Codeberg `pages` branch, without force-pushing. Verify the deployed files after pushing. Current release: **2.2.1 — DESKTOP**, 2026-12-04.
+Publish the existing Codeberg `pages` branch, without force-pushing. Verify the deployed files after pushing. Current release: **2.2.2 — DESKTOP**, 2026-12-05.
+
+## License
+
+All rights reserved. See [LICENSE](LICENSE). Separately licensed materials retain their own terms.
