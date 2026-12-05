@@ -1,6 +1,11 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.5",
   "notes": [
+    {
+      "name": "standards-2.2.5.html",
+      "title": "Standards / Release 2.2.5",
+      "url": "standards-2.2.5.html"
+    },
     {
       "name": "standards-2.2.4.html",
       "title": "Standards / Release 2.2.4",

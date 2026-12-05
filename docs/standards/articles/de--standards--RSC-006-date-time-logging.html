@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Datum, Zeit und Protokollierung | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Zum Inhalt</a><header><div class="header-inner"><a class="brand" href="../index-de.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Startseite</a><a href="../index-de.html">Katalog</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Version</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-de.html">Katalog</a> / standards/RSC-006-date-time-logging.md</p><p class="lang"><a lang="en" href="../articles/standards--RSC-006-date-time-logging.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--standards--RSC-006-date-time-logging.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--standards--RSC-006-date-time-logging.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/standards--RSC-006-date-time-logging.html">Nederlands (EN)</a> <a lang="be" href="../articles/standards--RSC-006-date-time-logging.html">Беларуская (EN)</a> <a lang="az" href="../articles/standards--RSC-006-date-time-logging.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/standards--RSC-006-date-time-logging.html">العربية (EN)</a></p><p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p><p><a class="button" href="../files/docs--pdf--localized--de--standards--RSC-006-date-time-logging.pdf">PDF (DE)</a></p><h1>Datum, Zeit und Protokollierung</h1><h2 id="zeitstempel">Zeitstempel</h2>
+<p>Maschinenprotokolle MÜSSEN (MUST) UTC-Zeitstempel nach RFC 3339
+verwenden, z. B. 2026-12-04T20:00:00Z. Lokale Anzeigen enthalten beim
+Darstellen eines Zeitpunkts den Offset. Dokumentdaten: YYYY-MM-DD. Keine
+Zeitzone aus einem reinen Datum ableiten.</p>
+<pre class="text"><code>2026-12-04T20:00:00Z [INFO] System started
+2026-12-04T20:00:01Z [OK] BBS online
+2026-12-04T20:00:02Z [WARN] Peer unavailable</code></pre>
+<p>Das öffentliche Release-Protokoll der Website bewahrt das historische
+Format YYYY-MM-DD | EVENT | MESSAGE. Betriebsprotokolle SOLLTEN (SHOULD)
+Dienst, Ereignis und handlungsrelevanten Kontext enthalten. Keine
+Geheimnisse protokollieren. Erweiterungen nach RFC 9557 DÜRFEN verwendet
+werden, sofern die Empfänger sie unterstützen.</p>
+<p>Referenzen: RFC 3339, RFC 9557.</p>
+<h3 id="änderungshistorie">Änderungshistorie</h3>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Datum</th>
+<th>Änderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>Erste Basisversion</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Konsolidierter Release-Kandidat</td>
+</tr>
+</tbody>
+</table>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Lizenzen</a></footer><script src="../search.js" defer></script></body></html>

@@ -1954,6 +1954,8 @@
     "toolkit_doc_title": "RelayDoc / Markdown-dan PDF-ə",
     "toolkit_doc_body": "Markdown-dan brend üslubunda PDF sənədləri yaradın. Beş sənəd profili, şriftlərin daxil edilməsinin yoxlanması, şrift kitabxanası və macOS/Linux quraşdırıcıları.",
     "standards_note_title": "Standartlar / Buraxılış 2.2.4",
-    "standards_note_intro": "Vahid naviqasiya, daha sadə ana səhifə, alətlər bölməsində RelayDoc və təkmilləşdirilmiş sənəd kataloqu. Bütün 27 sənəd rus dilində mövcuddur. Digər tərcümələr və lokallaşdırılmış PDF sənədləri hazırlanır."
+    "standards_note_intro": "Vahid naviqasiya, daha sadə ana səhifə, alətlər bölməsində RelayDoc və təkmilləşdirilmiş sənəd kataloqu. Bütün 27 sənəd rus dilində mövcuddur. Digər tərcümələr və lokallaşdırılmış PDF sənədləri hazırlanır.",
+    "standards_pdf_note_title": "Standartlar / Buraxılış 2.2.5",
+    "standards_pdf_note_intro": "27 ingilis və 27 rus dilində sənəd, həmçinin 16 alman standartı üçün PDF nəşrləri. Çatışmayan tərcümələr EN ilə işarələnib."
   }
 }

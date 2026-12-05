@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E-Mail und Nachrichten | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Zum Inhalt</a><header><div class="header-inner"><a class="brand" href="../index-de.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Startseite</a><a href="../index-de.html">Katalog</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Version</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-de.html">Katalog</a> / standards/RSC-002-email-messaging.md</p><p class="lang"><a lang="en" href="../articles/standards--RSC-002-email-messaging.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--standards--RSC-002-email-messaging.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--standards--RSC-002-email-messaging.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/standards--RSC-002-email-messaging.html">Nederlands (EN)</a> <a lang="be" href="../articles/standards--RSC-002-email-messaging.html">Беларуская (EN)</a> <a lang="az" href="../articles/standards--RSC-002-email-messaging.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/standards--RSC-002-email-messaging.html">العربية (EN)</a></p><p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p><p><a class="button" href="../files/docs--pdf--localized--de--standards--RSC-002-email-messaging.pdf">PDF (DE)</a></p><h1>E-Mail und Nachrichten</h1><h2 id="gestaltung">Gestaltung</h2>
+<p>Neue HTML-Nachrichten SOLLTEN (SHOULD) Arial 11 pt, #202124
+verwenden. Antworten und Weiterleitungen SOLLTEN Arial 11 pt, #34495E
+verwenden. Markenname in der Signatur: Courier New 10 pt, #526B57.</p>
+<p>Jede RELAY-E-Mail-Signatur MUSS nach einer Leerzeile mit zwei
+ASCII-Bindestrichen und genau einem Leerzeichen beginnen, gefolgt von
+einem Zeilenumbruch. Die nächste Zeile lautet im englischen Beispiel
+Best regards,. Das abschließende Leerzeichen im Klartext
+beibehalten.</p>
+<pre class="text"><code>Confirmed. Please proceed.
+
+--&#32;
+Best regards,
+[Operator name]
+n0hup // RELAY
+n0hup.nl
+Connection lost. Mission continues.</code></pre>
+<p>Antworten DÜRFEN (MAY) eine kompakte Signatur mit Operatorname und
+n0hup // RELAY verwenden. Aussagekräftige Betreffzeilen nutzen; bei
+formeller Korrespondenz From, Date, To und Subject erhalten. In
+technischen Diskussionen nur relevante Passagen mit &gt; zitieren,
+weitere Ebenen mit &gt;&gt; und &gt;&gt;&gt;. Vollständige
+Aufzeichnungen getrennt aufbewahren.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Outlook für Mac</th>
+<th>Empfehlung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CC anzeigen</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>BCC anzeigen</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Sich selbst automatisch hinzufügen</td>
+<td>Do not add</td>
+</tr>
+<tr>
+<td>Separates Verfassen-Fenster</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>Senden rückgängig machen</td>
+<td>10 Sekunden, soweit unterstützt</td>
+</tr>
+<tr>
+<td>Original einrücken</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Originalformat verwenden</td>
+<td>OFF, wenn geeignet</td>
+</tr>
+<tr>
+<td>Nur ausgewählten Text beantworten</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Original nach Senden schließen</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>Zuordnung</td>
+<td>From, Date, To, Subject</td>
+</tr>
+<tr>
+<td>Serienmail-Konto</td>
+<td>Vorgesehenes Konto prüfen; Eurodesign nur für Eurodesign-Arbeit</td>
+</tr>
+</tbody>
+</table>
+<p>Klartext SOLLTE 72 Zeichen pro Zeile anstreben; bei Format=Flowed
+SOLLTEN 78 Zeichen einschließlich Zitatzeichen und Leerzeichen nicht
+überschritten werden. HTML-Fließtext nicht manuell umbrechen. Festes
+Layout für Code und ASCII-Diagramme erhalten. Darstellung im hellen und
+dunklen Modus prüfen.</p>
+<p>Postfächer: relay@n0hup.nl (allgemein), engage@n0hup.nl
+(Kunden/Verträge), talent@n0hup.nl (Personalgewinnung).</p>
+<p>Automatische Betreffzeilen: [RELAY][CATEGORY] Description, Kategorien
+INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY oder REPORT.
+Message-ID, In-Reply-To und References in der Mailbibliothek
+erhalten.</p>
+<p>Referenzen: RFC 3676 und RFC 5322. Der Signaturtrenner ist eine
+etablierte Klartextkonvention; Leerzeile und Platzierung der Grußformel
+sind RELAY-spezifisch.</p>
+<h3 id="änderungshistorie">Änderungshistorie</h3>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Datum</th>
+<th>Änderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>Erste Basisversion</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Konsolidierter Release-Kandidat</td>
+</tr>
+</tbody>
+</table>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Lizenzen</a></footer><script src="../search.js" defer></script></body></html>
