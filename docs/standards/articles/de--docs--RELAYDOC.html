@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Zum Inhalt</a><header><div class="header-inner"><a class="brand" href="../index-de.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Startseite</a><a href="../index-de.html">Katalog</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Version</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-de.html">Katalog</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--RELAYDOC.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/docs--RELAYDOC.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--RELAYDOC.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--RELAYDOC.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--RELAYDOC.html">العربية (EN)</a></p><p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p><p><a class="button" href="../files/docs--pdf--localized--de--docs--RELAYDOC.pdf">PDF (DE)</a></p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc ist eine lokale CLI für Markdown-Publikationen. Sie erhält
+die RSC-Profilvorgaben und verwendet die enthaltene JetBrains Mono über
+Dateipfade. PDF-Schriftressourcen werden vor Veröffentlichung
+geprüft.</p>
+<p>Aus dem RSC-Stammverzeichnis:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>Der alte Aufruf ohne render bleibt unterstützt. –fallback-mono wählt
+ausdrücklich Menlo als Ersatz. Bestehende PDFs werden nie überschrieben.
+preview nutzt Glow mit Pager; open verwendet macOS
+Preview/Standard-PDF-Betrachter oder xdg-open unter Linux.</p>
+<h3 id="installation-für-beliebige-arbeitsverzeichnisse">Installation
+für beliebige Arbeitsverzeichnisse</h3>
+<p>Das Programm benötigt benachbarte Profile, Schriften, Vorlagen und
+Prüfprogramm. Nicht nur die ausführbare Datei kopieren. Die vollständige
+RSC-Distribution an einem stabilen Pfad halten. Deren bin-Verzeichnis zu
+PATH hinzufügen, etwa in ~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>An den tatsächlichen Installationsort anpassen. Shell neu laden oder
+vollständigen Pfad nutzen. Die Distribution ändert keine
+Systemdateien.</p>
+<h3 id="abhängigkeiten">Abhängigkeiten</h3>
+<p>macOS: Pandoc, TeX Live mit XeLaTeX und texlua, Glow (nur Vorschau).
+Fehlende Werkzeuge mit Homebrew installieren, z. B. brew install pandoc
+glow; brew install –cask mactex (oder BasicTeX mit erforderlichen
+LaTeX-Paketen). Linux: entsprechende Distributionspakete; lizenzierte
+Textschriften oder kompatible lokale Schriften über ein geprüftes Profil
+verwenden. Mit doctor prüfen; eine Werkzeugprüfung beweist keine
+Schriftverfügbarkeit.</p>
+<h3 id="grenzen">Grenzen</h3>
+<p>Der Renderer verwendet fünf Basisprofile. Die größere
+Schriftbibliothek dient redaktionellen, UI-, mehrsprachigen und
+zukünftigen Profilen; ihre Aufnahme ändert nicht automatisch ein Profil.
+Komplexe Schriftsysteme benötigen passende Spracheinstellungen und
+visuelle Prüfung. Die Schriftressourcenprüfung gilt für generierte PDFs
+und ist kein umfassender PDF/A-Validator. Externe PDFs bei Bedarf mit
+unabhängigen Werkzeugen wie pdffonts und qualifizierter Validierung
+prüfen.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/de--LICENSING.html">Lizenzen</a></footer><script src="../search.js" defer></script></body></html>

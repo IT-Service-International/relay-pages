@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY Leitfaden zur Schriftauswahl v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Zum Inhalt</a><header><div class="header-inner"><a class="brand" href="../index-de.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Startseite</a><a href="../index-de.html">Katalog</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Version</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-de.html">Katalog</a> / docs/TYPOGRAPHY-GUIDE.md</p><p class="lang"><a lang="en" href="../articles/docs--TYPOGRAPHY-GUIDE.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--TYPOGRAPHY-GUIDE.html">العربية (EN)</a></p><p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p><p><a class="button" href="../files/docs--pdf--localized--de--docs--TYPOGRAPHY-GUIDE.pdf">PDF (DE)</a></p><h1>RELAY Leitfaden zur Schriftauswahl v1.1</h1><h3 id="die-passende-schrift-wählen">Die passende Schrift wählen</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dokument oder Oberfläche</th>
+<th>Genehmigte Vorgabe</th>
+<th>Freie Alternative / Einsatz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kundenbericht, Angebot, Rechnung, Abnahme</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 oder IBM Plex Sans für zukünftiges portables
+Profil</td>
+</tr>
+<tr>
+<td>Technische Notiz, Verfahren, Runbook</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>Vertrag, NDA, Rechtshinweis</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 oder Noto Serif nach Prüfung</td>
+</tr>
+<tr>
+<td>Langer Artikel, Manifest</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4, IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI- und Terminalausgaben</td>
+<td>JetBrains Mono 10 pt PDF, 12–14 pt interaktiv</td>
+<td>IBM Plex Mono, Menlo</td>
+</tr>
+<tr>
+<td>Website, Anwendungsnavigation</td>
+<td>Bestehendes RELAY-Monospace-Design</td>
+<td>Inter für lesbare UI, IBM Plex Sans für technische Dashboards</td>
+</tr>
+<tr>
+<td>Dichte Tabelle oder Beschriftung</td>
+<td>Standard-Textschrift</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>Mathematik</td>
+<td>Kompatible TeX-Matheschrift</td>
+<td>IBM Plex Math mit passender Satzengine</td>
+</tr>
+<tr>
+<td>Mehrsprachig Latein/Griechisch/Kyrillisch</td>
+<td>Für das Schriftsystem geprüfte Schrift</td>
+<td>Noto Sans oder Noto Serif</td>
+</tr>
+<tr>
+<td>Arabisch und RTL</td>
+<td>Sprachbewusstes Layout erforderlich</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>E-Mail-Signatur</td>
+<td>Courier New 10 pt</td>
+<td>Konventionelle Klartextsignatur erhalten</td>
+</tr>
+<tr>
+<td>Lokale Terminal-Icons</td>
+<td>JetBrains Mono oder geprüfte Systemschrift</td>
+<td>Hack Nerd Font nur lokal bis zur Lizenzprüfung</td>
+</tr>
+</tbody>
+</table>
+<p>Alternativen sind Auswahlhilfe, keine implementierten automatischen
+CLI-Profile. Metriken, Zeilenumbrüche, Glyphenabdeckung, Dateigrößen und
+PDF-Einbettung vor Übernahme prüfen. Keine unzusammenhängenden Schriften
+als Dekoration mischen. Normal für Fließtext, fett für Hierarchie,
+kursiv für Hervorhebung, Monospace für Befehle. Typografie bei üblichen
+Druckgrößen lesbar halten.</p>
+<p>Systemfamilien bleiben externe Abhängigkeiten. Der Katalog
+fonts/README.md listet lokale Schriftfamilien, Quellen und
+Lizenzklassifikation; fonts/manifest.json erfasst jede Datei, genaue
+Version, SHA-256 und Einbettungsflags. Einzellizenzen und Prüfsummen
+liegen in den Familienverzeichnissen. Nur benötigte Schnitte
+installieren, um doppelte variable/statische Familien zu vermeiden.
+Original-Hack fehlt; die lokale Variante ist anders.</p>
+<p>Bei fehlgeschlagener Namenssuche in XeLaTeX explizite
+Schriftdateiauswahl verwenden. Für Arabisch oder andere komplexe
+Schriftsysteme tatsächliche Formung und Rechts-nach-links-Layout testen,
+nicht nur Glyphenpräsenz. Eingebettete Teilmengen erhalten normale
+Darstellung ohne Schriftinstallation beim Empfänger.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/de--LICENSING.html">Lizenzen</a></footer><script src="../search.js" defer></script></body></html>

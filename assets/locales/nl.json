@@ -1956,6 +1956,8 @@
     "standards_note_title": "Normen / Release 2.2.4",
     "standards_note_intro": "Uniforme navigatie, een rustigere startpagina, RelayDoc in de toolkit en verbeterde documentatienavigatie. Alle 27 documenten zijn beschikbaar in het Russisch. Andere taalversies en gelokaliseerde PDF’s worden nog voorbereid.",
     "standards_pdf_note_title": "Normen / Release 2.2.5",
-    "standards_pdf_note_intro": "PDF-versies van 27 Engelse en 27 Russische documenten en 16 Duitse normen. Ontbrekende vertalingen zijn gemarkeerd met EN."
+    "standards_pdf_note_intro": "PDF-versies van 27 Engelse en 27 Russische documenten en 16 Duitse normen. Ontbrekende vertalingen zijn gemarkeerd met EN.",
+    "standards_de_note_title": "Normen / Release 2.2.6",
+    "standards_de_note_intro": "De Engelse, Russische en Duitse catalogi bevatten elk 27 documenten, samen 81 PDF-versies. Vier taalversies ontbreken nog."
   }
 }

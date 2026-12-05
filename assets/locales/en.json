@@ -1956,6 +1956,8 @@
     "standards_note_title": "Standards / Release 2.2.4",
     "standards_note_intro": "Unified navigation, a quieter homepage, RelayDoc in Toolkit and improved documentation navigation. The Russian catalogue now contains all 27 translated documents. Other language editions and localized PDFs remain in progress.",
     "standards_pdf_note_title": "Standards / Release 2.2.5",
-    "standards_pdf_note_intro": "PDF editions for all 27 English and 27 Russian documents, plus all 16 German standards. Remaining translations are marked EN."
+    "standards_pdf_note_intro": "PDF editions for all 27 English and 27 Russian documents, plus all 16 German standards. Remaining translations are marked EN.",
+    "standards_de_note_title": "Standards / Release 2.2.6",
+    "standards_de_note_intro": "The complete English, Russian and German catalogues now contain 27 documents each, including 81 PDF editions. Four language editions remain pending."
   }
 }

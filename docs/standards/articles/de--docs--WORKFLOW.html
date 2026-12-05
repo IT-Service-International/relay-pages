@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY Dokumentenworkflow v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Zum Inhalt</a><header><div class="header-inner"><a class="brand" href="../index-de.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Startseite</a><a href="../index-de.html">Katalog</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Version</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-de.html">Katalog</a> / docs/WORKFLOW.md</p><p class="lang"><a lang="en" href="../articles/docs--WORKFLOW.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--WORKFLOW.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--WORKFLOW.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/docs--WORKFLOW.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--WORKFLOW.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--WORKFLOW.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--WORKFLOW.html">العربية (EN)</a></p><p class="muted">Übersetzung zur Orientierung; maßgeblich ist die englische Fassung.</p><p><a class="button" href="../files/docs--pdf--localized--de--docs--WORKFLOW.pdf">PDF (DE)</a></p><h1>RELAY Dokumentenworkflow v1.1</h1><ol type="1">
+<li>Dokumenttyp und Profil wählen (business, technical, legal,
+editorial, terminal).</li>
+<li>templates/document.md oder eine genehmigte interne Vorlage kopieren.
+Dokument-ID, Version, Status und Datum vergeben.</li>
+<li>UTF-8-Markdown mit vi/Vim oder Zed bearbeiten.</li>
+<li>Vorschau: relay-doc preview document.md (Glow muss installiert
+sein).</li>
+<li>Rendern: relay-doc render document.md –profile business –output
+document.pdf.</li>
+<li>Layout, Seitenumbrüche, Tabellen, Links, Glyphen und Signaturen
+prüfen. relay-doc check document.pdf ausführen.</li>
+<li>Inhalt prüfen, erforderliche Freigaben einholen und sicherstellen,
+dass keine Platzhalter oder vertraulichen Metadaten verbleiben.</li>
+<li>PDF veröffentlichen; Quelle, Anlagen, Version und genehmigte Ausgabe
+aufbewahren.</li>
+</ol>
+<h3 id="vim">Vim</h3>
+<p>Mit vi document.md öffnen. Im Befehlsmodus :syntax on, :set
+filetype=markdown, :set wrap und :set linebreak verwenden. Optionale
+Vim-Konfiguration in ~/.vimrc:</p>
+<pre class="vim"><code>syntax on
+filetype plugin indent on
+autocmd FileType markdown setlocal wrap linebreak
+nnoremap &lt;F5&gt; :w&lt;CR&gt;:execute &#39;!glow -p &#39; . shellescape(expand(&#39;%:p&#39;))&lt;CR&gt;</code></pre>
+<p>F5 speichert und zeigt Markdown in Glow an. Mit der eigenen
+Vim-Version testen. Browser-/PDF-Vorschau ist vom Terminalrendering
+getrennt. Installation: brew install glow.</p>
+<h3 id="freigabecheckliste">Freigabecheckliste</h3>
+<ul>
+<li>RSC-001 bis RSC-016 lesen; BRAND-BOOK.md prüfen.</li>
+<li>Fünf PDF-Profile und sämtliche Schriftprüfungen validieren.</li>
+<li>Originalhinweise, Prüfsummen und Namensnennung bewahren.</li>
+<li>internal/, lokale gepatchte Schriften und vertrauliche Daten
+ausschließen.</li>
+<li>Code- und Dokumentationslizenzen vor öffentlicher Veröffentlichung
+prüfen; Schriftlizenzen nicht auf Projektcode übertragen.</li>
+<li>Genehmigte Version erst nach Prüfung mit einem Tag versehen; nicht
+automatisch veröffentlichen.</li>
+</ul>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/de--LICENSING.html">Lizenzen</a></footer><script src="../search.js" defer></script></body></html>
