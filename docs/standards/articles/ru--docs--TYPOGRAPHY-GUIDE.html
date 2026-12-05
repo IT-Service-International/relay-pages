@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Руководство по выбору типографики RELAY v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/TYPOGRAPHY-GUIDE.md</p><p class="lang"><a lang="en" href="../articles/docs--TYPOGRAPHY-GUIDE.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--TYPOGRAPHY-GUIDE.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Руководство по выбору типографики RELAY v1.1</h1><h2 id="выбор-шрифта">Выбор шрифта</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Документ или среда</th>
+<th>Утверждённый вариант</th>
+<th>Свободная альтернатива / назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Отчёт клиенту, предложение, счёт, акт</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 или IBM Plex Sans для будущего переносимого
+профиля</td>
+</tr>
+<tr>
+<td>Техническая заметка, процедура, инструкция</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>Контракт, NDA, юридическое уведомление</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 или Noto Serif после проверки</td>
+</tr>
+<tr>
+<td>Длинная статья, манифест</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4, IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI и терминальный вывод</td>
+<td>JetBrains Mono 10 pt PDF, 12-14 pt интерактивно</td>
+<td>IBM Plex Mono, Menlo</td>
+</tr>
+<tr>
+<td>Сайт, навигация приложения</td>
+<td>Существующий моноширинный стиль RELAY</td>
+<td>Inter для читаемого UI, IBM Plex Sans для технических панелей</td>
+</tr>
+<tr>
+<td>Плотная таблица и подписи</td>
+<td>Основной шрифт</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>Математика</td>
+<td>Совместимый математический шрифт TeX</td>
+<td>IBM Plex Math с подходящим движком</td>
+</tr>
+<tr>
+<td>Латиница, греческий, кириллица</td>
+<td>Проверенный для письменности шрифт</td>
+<td>Noto Sans или Noto Serif</td>
+</tr>
+<tr>
+<td>Арабский и RTL</td>
+<td>Требуется языковой макет</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>Почтовая подпись</td>
+<td>Courier New 10 pt</td>
+<td>Сохраняйте традиционную текстовую подпись</td>
+</tr>
+<tr>
+<td>Локальные значки терминала</td>
+<td>JetBrains Mono или проверенный системный шрифт</td>
+<td>Hack Nerd Font только локально до аудита лицензии</td>
+</tr>
+</tbody>
+</table>
+<p>Альтернативы - руководство по выбору, а не реализованные
+автоматические профили CLI. Перед применением проверьте метрики,
+переносы, глифы, размер файла и встраивание. Не смешивайте несвязанные
+гарнитуры ради декора. Обычное начертание для текста, жирное для
+иерархии, курсив для акцента, моноширинное для команд. Поддерживайте
+читаемость при печати.</p>
+<p>Системные семейства остаются внешними зависимостями. fonts/README.md
+перечисляет группы, источники и категории лицензий; fonts/manifest.json
+содержит каждый файл, точную версию, SHA-256 и флаги встраивания.
+Лицензии и контрольные суммы находятся в каталогах семейств.
+Устанавливайте только необходимые начертания во избежание дублирования
+вариативных и статических. Оригинальный Hack отсутствует; локальный
+вариант отличается.</p>
+<p>Если поиск семейства в XeLaTeX не удаётся, явно выбирайте файл. Для
+арабского или других сложных письменностей проверяйте реальное
+формирование глифов и направление письма, не только наличие символов.
+Встроенные подмножества сохраняют нормальное отображение без установки
+шрифтов получателем.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

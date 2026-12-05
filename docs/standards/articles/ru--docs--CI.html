@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Автоматические проверки стандартов | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/CI.md</p><p class="lang"><a lang="en" href="../articles/docs--CI.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--CI.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--CI.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--CI.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--CI.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--CI.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--CI.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Автоматические проверки стандартов</h1><p>Workflow запускается при push и pull request в main, а также вручную.
+Имеет только права чтения репозитория, не публикует артефакты и ничего
+не развёртывает.</p>
+<p>Проверки:</p>
+<ul>
+<li>16 идентификаторов стандартов, пять профилей PDF, отсутствие
+внутренних и модифицированных шрифтов.</li>
+<li>180 отслеживаемых файлов шрифтов сверяются с реестром и SHA-256;
+проверяются уведомления семейств.</li>
+<li>UTF-8 Markdown разбирается Pandoc, проверяются относительные
+файловые ссылки (не внешние URL и не якоря).</li>
+<li>Синтаксис Bash и smoke-тесты CLI: пять профилей PDF, встраивание
+шрифтов, старый синтаксис, отказ при перезаписи и неверном профиле.</li>
+</ul>
+<p>Ubuntu CI использует Liberation Sans, Liberation Serif и TeX Gyre
+Pagella во временной копии вместо лицензированных системных Arial, Times
+New Roman и Palatino. JetBrains Mono остаётся встроенным и неизменным.
+Официальные профили Git не изменяются. CI не сертифицирует точную
+типографику, PDF/A, доступность или юридическое соответствие; проверяйте
+итоговые документы на утверждённых системах.</p>
+<p>Локальная проверка:</p>
+<pre><code>python3 tests/check_repository.py
+bash tests/smoke.sh</code></pre>
+<p>Проверка совместимых Linux-профилей (зависимости указаны в
+workflow):</p>
+<pre><code>bash tests/ci-linux.sh</code></pre>
+<p>Результаты доступны во вкладке GitHub Actions. Ошибка требует анализа
+до релиза; workflow не меняет правила веток.</p>
+<p>Тест жизненного цикла установщика проверяет установку, обновление,
+статус, удаление, отказ перезаписывать чужие команды и генерацию PDF из
+установленного CLI по пути с пробелами.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

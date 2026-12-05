@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>n0hup // RELAY | Standards &amp; Conventions | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / README.md</p><p class="lang"><a lang="en" href="../articles/README.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--README.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/README.html">Deutsch (EN)</a> <a lang="nl" href="../articles/README.html">Nederlands (EN)</a> <a lang="be" href="../articles/README.html">Беларуская (EN)</a> <a lang="az" href="../articles/README.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/README.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>n0hup // RELAY | Standards &amp; Conventions</h1><figure>
+<img src="../files/assets--repository-banner.svg"
+alt="n0hup // RELAY | Standards &amp; Conventions" />
+<figcaption aria-hidden="true">n0hup // RELAY | Standards &amp;
+Conventions</figcaption>
+</figure>
+<h1 id="n0hup-relay-standards-conventions">n0hup // RELAY | Standards
+&amp; Conventions</h1>
+<p><strong>Версия 1.1 · Публичный кандидат релиза</strong></p>
+<p>Единая система фирменной идентичности, открытых интернет-конвенций,
+технической документации и воспроизводимой публикации PDF.
+Сопровождается IT Service International.</p>
+<h2 id="кратко">Кратко</h2>
+<table>
+<thead>
+<tr>
+<th>Стандарты</th>
+<th>Библиотека шрифтов</th>
+<th>Профили PDF</th>
+<th>CLI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16</td>
+<td>12 семейств / 180 файлов</td>
+<td>5</td>
+<td><code>relay-doc</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="начало-работы">Начало работы</h2>
+<ul>
+<li><a href="../articles/ru--BRAND-BOOK.html">Брендбук (Markdown)</a> · <a
+href="../files/docs--pdf--RELAY-Brand-Book-v1.1.pdf">Брендбук (PDF)</a></li>
+<li><a href="../articles/ru--fonts--README.html">Каталог шрифтов и лицензии</a> · <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/fonts/manifest.json">Реестр шрифтов</a></li>
+<li><a href="../articles/ru--docs--RELAYDOC.html">Руководство CLI</a> · <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/templates/document.md">Шаблон документа</a></li>
+<li><a href="../articles/ru--docs--WORKFLOW.html">Процесс подготовки документов</a> · <a
+href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html">Руководство по типографике</a> · <a
+href="../files/docs--pdf--RELAY-Font-Catalog-v1.1.pdf">Каталог шрифтов PDF</a> · <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/REFERENCES.md">Ссылки RFC</a></li>
+<li><a href="../articles/ru--RELEASE-CHECKLIST.html">Контрольный список релиза</a> · <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/REPOSITORY-NOTICE.md">Уведомление о распространении</a></li>
+</ul>
+<h2 id="палитра-бренда">Палитра бренда</h2>
+<figure>
+<img src="../files/assets--palette.svg" alt="Цветовая палитра бренда" />
+<figcaption aria-hidden="true">Цветовая палитра бренда</figcaption>
+</figure>
+<h2 id="установка">Установка</h2>
+<p>См. <a href="../articles/ru--docs--INSTALL.html">установку, обновление и удаление</a>.
+Из доверенной копии: <code>./install.sh install</code> (без sudo).</p>
+<h2 id="быстрый-старт">Быстрый старт</h2>
+<p>Требуются Pandoc, XeLaTeX и texlua. Glow необязателен для просмотра
+Markdown.</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span></code></pre></div>
+<p>Генератор проверяет встраивание шрифтов до публикации и не
+перезаписывает существующие файлы.</p>
+<h2 id="профили-документов">Профили документов</h2>
+<table>
+<thead>
+<tr>
+<th>Профиль</th>
+<th>Просмотр PDF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business</td>
+<td><a href="https://github.com/IT-Service-International/relay-standards/blob/main/examples/pdf-jetbrains/business.pdf">business.pdf</a></td>
+</tr>
+<tr>
+<td>Technical</td>
+<td><a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/examples/pdf-jetbrains/technical.pdf">technical.pdf</a></td>
+</tr>
+<tr>
+<td>Legal</td>
+<td><a href="https://github.com/IT-Service-International/relay-standards/blob/main/examples/pdf-jetbrains/legal.pdf">legal.pdf</a></td>
+</tr>
+<tr>
+<td>Editorial</td>
+<td><a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/examples/pdf-jetbrains/editorial.pdf">editorial.pdf</a></td>
+</tr>
+<tr>
+<td>Terminal</td>
+<td><a href="https://github.com/IT-Service-International/relay-standards/blob/main/examples/pdf-jetbrains/terminal.pdf">terminal.pdf</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="реестр-стандартов">Реестр стандартов</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Стандарт</th>
+<th>Версия</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSC-001</td>
+<td><a href="../articles/ru--standards--RSC-001-brand-identity.html">Фирменная
+идентичность</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-002</td>
+<td><a href="../articles/ru--standards--RSC-002-email-messaging.html">Электронная почта и
+сообщения</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-003</td>
+<td><a href="../articles/ru--standards--RSC-003-netiquette-conduct.html">Сетевой этикет и
+поведение</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-004</td>
+<td><a href="../articles/ru--standards--RSC-004-typography-colors.html">Типографика и
+цвета</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-005</td>
+<td><a
+href="../articles/ru--standards--RSC-005-internationalization.html">Интернационализация</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-006</td>
+<td><a href="../articles/ru--standards--RSC-006-date-time-logging.html">Дата, время и
+журналы</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-007</td>
+<td><a href="../articles/ru--standards--RSC-007-technical-documentation.html">Техническая
+документация</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-008</td>
+<td><a href="../articles/ru--standards--RSC-008-content-media-formats.html">Форматы
+содержимого и медиа</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-009</td>
+<td><a href="../articles/ru--standards--RSC-009-naming-conventions.html">Правила
+именования</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-010</td>
+<td><a
+href="../articles/ru--standards--RSC-010-versioning-release-management.html">Версионирование
+и управление релизами</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-011</td>
+<td><a href="../articles/ru--standards--RSC-011-markdown-authoring.html">Стандарт
+подготовки Markdown</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-012</td>
+<td><a
+href="../articles/ru--standards--RSC-012-document-typography-layout.html">Типографика и
+оформление документов</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-013</td>
+<td><a href="../articles/ru--standards--RSC-013-pdf-publishing.html">Стандарт публикации
+PDF</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-014</td>
+<td><a href="../articles/ru--standards--RSC-014-document-templates-profiles.html">Шаблоны и
+профили документов</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-015</td>
+<td><a
+href="../articles/ru--standards--RSC-015-document-naming-classification.html">Именование и
+классификация документов</a></td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>RSC-016</td>
+<td><a href="../articles/ru--standards--RSC-016-font-library-licensing.html">Библиотека
+шрифтов и лицензирование</a></td>
+<td>1.1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="лицензирование">Лицензирование</h2>
+<p>Оригинальное ПО: MIT · Документация: CC BY 4.0 · Бренд: права
+сохранены. См. <a href="../articles/ru--LICENSING.html">матрицу лицензий</a> и <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/LICENSE">лицензию ПО</a>.</p>
+<h2 id="портал-документации">Портал документации</h2>
+<p><a href="../articles/ru--docs--PORTAL.html">Инструкция портала</a> · <a
+href="https://github.com/IT-Service-International/relay-standards/blob/main/portal/index.html">Исходник каталога</a>. Публичный сайт:
+https://n0hup.nl/docs/standards/. Русские переводы доступны для всего
+каталога; нормативным остаётся английский оригинал.</p>
+<h2 id="непрерывная-интеграция">Непрерывная интеграция</h2>
+<p>См. <a href="../articles/ru--docs--CI.html">проверки CI и локальные тесты</a>.</p>
+<h2 id="управление">Управление</h2>
+<p>Репозиторий является публичным кандидатом, не финальным
+производственным релизом. ПО и оригинальная документация используют
+соответствующие открытые лицензии; права на бренд сохранены. См. <a
+href="../articles/ru--LICENSING.html">LICENSING.md</a>. Сторонние шрифты сохраняют
+исходные лицензии. Smoke-тесты macOS пройдены; полная совместимость
+Linux и Windows и визуальная проверка PDF ещё не подтверждены. Не
+храните здесь конфиденциальные документы и документы клиентов.</p>
+<p>Сопровождается <strong>IT-Service-International</strong>.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

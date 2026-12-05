@@ -8,11 +8,41 @@
 <style>
 :root{color-scheme:dark;--bg:#0a110c;--fg:#b6d2bb;--green:#8cf5a4;--muted:#97b39c;--line:#274831}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 "Courier New",monospace}main,nav,footer{max-width:1000px;margin:auto;padding:24px}nav{display:flex;flex-wrap:wrap;gap:12px 28px;border-bottom:1px solid var(--line);font-size:.9rem}a{color:var(--green);text-underline-offset:4px}a:hover{color:white}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:5px}header{padding:30px 0 42px;border-bottom:1px solid var(--line)}.prompt,.motto{color:var(--green)}.eyebrow{font-size:.875rem;color:var(--muted);letter-spacing:.09em}h1{font-size:clamp(2.5rem,9vw,5rem);color:var(--green);line-height:1.1;margin:20px 0}h2{font-size:1.3rem;color:var(--green);line-height:1.4}h3{font-size:1rem;color:var(--green)}.lead{max-width:680px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}.panel{padding:26px;border:1px solid var(--line);background:#0d1911}.panel h2{margin-top:0}.tag{color:var(--muted);font-size:.875rem}.command{display:block;padding:18px;background:#050b07;border:1px solid #52765b;color:var(--green);overflow-wrap:anywhere;white-space:pre-wrap;font-size:1rem}button{font:inherit;padding:9px 16px;border:1px solid var(--green);background:transparent;color:var(--green);cursor:pointer}button:hover{background:#173522}dl{display:grid;grid-template-columns:100px 1fr;gap:8px 16px}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}section{margin:38px 0}li{margin:10px 0}.note{border-left:3px solid var(--green);padding:12px 20px;background:#102017}.muted{color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:24px}.status{min-height:1.8em;font-size:.875rem}.skip{position:absolute;left:-9999px}.skip:focus{position:static}.fingerprint{font-size:.875rem;overflow-wrap:anywhere}summary{cursor:pointer;color:var(--green)}@media(max-width:700px){.grid{grid-template-columns:1fr}main,nav,footer{padding:18px}.panel{padding:20px}dl{grid-template-columns:85px 1fr}}@media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}}
 </style>
-</head>
+<link rel="stylesheet" href="/assets/i18n.css?v=2.2.4"><script defer src="/assets/i18n.js?v=2.2.4"></script><link rel="stylesheet" href="/assets/relay-nav-v2.css?v=2.2.4"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav aria-label="Main"><a href="https://n0hup.nl/">n0hup.nl</a><a href="#connect">CONNECT</a><a href="#fidonet">FIDONET</a><a href="https://n0hup.nl/tools/">NETWORK TOOLS</a></nav>
-<main id="main"><header><p class="prompt">n0hup@relay:~$ connect</p><p class="eyebrow">BULLETIN BOARD SYSTEM / FIDONET NODE</p><h1>n0hup // RELAY<span class="cursor" aria-hidden="true">_</span></h1><p class="motto">Connection lost. Mission continues.</p><p class="lead">A terminal connection to the BBS. A node in the FidoNet network. Independent communication, carried forward.</p></header>
+<nav class="top relay-nav" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;:&quot;teb814be3ca3b&quot;}">
+<a href="/"><span data-i18n="t36e65c39f83b">HOME</span></a>
+<a href="/services.html"><span data-i18n="t019c527ea981">SERVICES</span></a>
+<a href="/solutions/index.html"><span data-i18n="tdf75caa1aa0c">SOLUTIONS</span></a>
+<a href="/team.html"><span data-i18n="tf404d4ef5343">TEAM</span></a>
+<a href="/toolkit.html"><span data-i18n="te44c5e40a1f5">TOOLKIT</span></a>
+<a href="/docs/standards/"><span data-i18n="standards_nav">STANDARDS</span></a>
+<a href="/notes/"><span data-i18n="t7bfab6c61f77">NOTES</span></a>
+<details class="nav-more"><summary><span data-i18n="nav_more">MORE</span></summary><div class="nav-more-panel"><a href="/tailored.html"><span data-i18n="tca2f4dff4123">TAILORED</span></a>
+<a href="/engagement.html"><span data-i18n="t866398370269">ENGAGEMENT</span></a>
+<a href="/operator.html"><span data-i18n="tb4da21734593">OPERATOR</span></a>
+<a href="/manifesto.html"><span data-i18n="t5807cd87a3b0">MANIFESTO</span></a>
+<a href="/logs/relay.log"><span data-i18n="t77e86824b1bc">LOG</span></a>
+<a href="/bbs/" aria-current="page"><span data-i18n="nav_bbs">BBS</span></a>
+<a href="https://codeberg.org/n0hup"><span data-i18n="nav_codeberg">CODEBERG</span></a></div></details>
+<details class="relay-language-menu" hidden data-language-menu>
+<summary dir="ltr">EN ▾</summary>
+<div class="relay-language" hidden data-language-controls role="group" aria-label="Language">
+<button type="button" data-language="en" lang="en" dir="ltr" aria-label="English" aria-pressed="false">English</button>
+<button type="button" data-language="ru" lang="ru" dir="ltr" aria-label="Русский" aria-pressed="false">Русский</button>
+<button type="button" data-language="de" lang="de" dir="ltr" aria-label="Deutsch" aria-pressed="false">Deutsch</button>
+<button type="button" data-language="nl" lang="nl" dir="ltr" aria-label="Nederlands" aria-pressed="false">Nederlands</button>
+<button type="button" data-language="be" lang="be" dir="ltr" aria-label="Беларуская" aria-pressed="false">Беларуская</button>
+<button type="button" data-language="az" lang="az" dir="ltr" aria-label="Azərbaycanca" aria-pressed="false">Azərbaycanca</button>
+<button type="button" data-language="ar" lang="ar" dir="ltr" aria-label="العربية" aria-pressed="false">العربية</button>
+<p class="relay-language-status" data-language-status role="status" aria-live="polite"></p>
+</div>
+</details>
+<a href="/tools/"><span data-i18n="nav_network_tools">NETWORK TOOLS</span></a>
+<a href="/desktop/"><span data-i18n="desktop_nav">DESKTOP</span></a>
+</nav>
+<main id="main" lang="en" dir="ltr"><header><p class="prompt">n0hup@relay:~$ connect</p><p class="eyebrow">BULLETIN BOARD SYSTEM / FIDONET NODE</p><h1>n0hup // RELAY<span class="cursor" aria-hidden="true">_</span></h1><p class="motto">Connection lost. Mission continues.</p><p class="lead">A terminal connection to the BBS. A node in the FidoNet network. Independent communication, carried forward.</p></header>
 <div class="grid">
 <section class="panel" id="connect"><p class="tag">FOR BBS VISITORS</p><h2>Connect over SSH</h2><p>Open a terminal on macOS, Linux or Windows with OpenSSH, then run:</p><code class="command" id="ssh-command">ssh -tt -p 2223 guest@bbs.n0hup.nl</code><button id="copy" type="button" hidden>Copy SSH command</button><p class="status" id="copy-status" role="status"></p><dl><dt>Host</dt><dd>bbs.n0hup.nl</dd><dt>Port</dt><dd>2223 / TCP</dd><dt>Protocol</dt><dd>SSH · IPv4 / IPv6</dd><dt>SSH user</dt><dd>guest</dd></dl><p class="muted">The SSH gateway opens the BBS, not a Unix shell. Follow the BBS login prompts after connecting.</p></section>
 <section class="panel" id="fidonet"><p class="tag">FOR FIDONET SYSTEM OPERATORS</p><h2>FidoNet node</h2><code class="command">2:280/2090</code><dl><dt>System</dt><dd>n0hup // RELAY</dd><dt>Location</dt><dd>Amsterdam</dd><dt>Sysop</dt><dd>Alexander Pavluchenko</dd><dt>Mailer</dt><dd>BinkP</dd><dt>Host</dt><dd>bbs.n0hup.nl</dd><dt>Port</dt><dd>24554 / TCP</dd></dl><p class="muted">BinkP is for mailer-to-mailer FidoNet transfers. To arrange a link or point connection, contact the sysop first.</p><a href="mailto:relay@n0hup.nl">relay@n0hup.nl</a></section>

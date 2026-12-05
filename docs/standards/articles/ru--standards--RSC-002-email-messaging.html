@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Электронная почта и сообщения | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / standards/RSC-002-email-messaging.md</p><p class="lang"><a lang="en" href="../articles/standards--RSC-002-email-messaging.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--standards--RSC-002-email-messaging.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/standards--RSC-002-email-messaging.html">Deutsch (EN)</a> <a lang="nl" href="../articles/standards--RSC-002-email-messaging.html">Nederlands (EN)</a> <a lang="be" href="../articles/standards--RSC-002-email-messaging.html">Беларуская (EN)</a> <a lang="az" href="../articles/standards--RSC-002-email-messaging.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/standards--RSC-002-email-messaging.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Электронная почта и сообщения</h1><h1 id="оформление">Оформление</h1>
+<p>Для новых HTML-писем РЕКОМЕНДУЕТСЯ (SHOULD) Arial 11 pt, #202124. Для
+ответов и пересылки РЕКОМЕНДУЕТСЯ Arial 11 pt, #34495E. Строка бренда:
+Courier New 10 pt, #526B57.</p>
+<p>Каждая подпись RELAY ОБЯЗАТЕЛЬНО начинается после пустой строки с
+двух дефисов ASCII и ровно одного пробела, затем перевод строки.
+Следующая строка: Best regards,. В обычном тексте сохраняйте конечный
+пробел.</p>
+<pre class="text"><code>Confirmed. Please proceed.
+
+--&#32;
+Best regards,
+[Operator name]
+n0hup // RELAY
+n0hup.nl
+Connection lost. Mission continues.</code></pre>
+<p>В ответах ДОПУСКАЕТСЯ (MAY) краткая подпись с именем оператора и
+n0hup // RELAY. Используйте содержательные темы и сохраняйте From, Date,
+To и Subject в официальной переписке. В технических обсуждениях
+цитируйте только относящийся к делу фрагмент знаком &gt;, для следующих
+уровней используйте &gt;&gt; и &gt;&gt;&gt;. Полные записи храните
+отдельно.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Настройка Outlook для Mac</th>
+<th>Рекомендация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Показывать CC</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>Показывать BCC</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Автоматически добавлять себя</td>
+<td>Do not add</td>
+</tr>
+<tr>
+<td>Отдельное окно редактирования</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>Отмена отправки</td>
+<td>10 секунд, если поддерживается</td>
+</tr>
+<tr>
+<td>Отступ исходного письма</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Использовать исходный формат</td>
+<td>OFF, когда это уместно</td>
+</tr>
+<tr>
+<td>Ответ только на выделенное</td>
+<td>OFF</td>
+</tr>
+<tr>
+<td>Закрывать исходное после отправки</td>
+<td>ON</td>
+</tr>
+<tr>
+<td>Атрибуция</td>
+<td>From, Date, To, Subject</td>
+</tr>
+<tr>
+<td>Аккаунт рассылки</td>
+<td>Проверяйте нужный аккаунт; Eurodesign только для работы
+Eurodesign</td>
+</tr>
+</tbody>
+</table>
+<p>Для обычного текста РЕКОМЕНДУЕТСЯ длина строки 72 символа; в
+Format=Flowed при генерации РЕКОМЕНДУЕТСЯ не более 78 символов, включая
+знаки цитирования и пробелы. Не переносите вручную прозу HTML.
+Сохраняйте фиксированный формат кода и ASCII-диаграмм. Проверяйте
+отображение в светлом и тёмном режиме.</p>
+<p>Почтовые ящики: relay@n0hup.nl (общие вопросы); engage@n0hup.nl
+(клиенты и договоры); talent@n0hup.nl (подбор персонала).</p>
+<p>Темы автоматических сообщений: [RELAY][CATEGORY] Description;
+категории INCIDENT, MAINTENANCE, RELEASE, SECURITY, RECOVERY или REPORT.
+Почтовая библиотека должна сохранять Message-ID, In-Reply-To и
+References.</p>
+<p>Ссылки: RFC 3676, RFC 5322. Разделитель подписи является общепринятой
+текстовой конвенцией; пустая строка и размещение прощания - правила
+RELAY.</p>
+<h2 id="история-изменений">История изменений</h2>
+<table>
+<thead>
+<tr>
+<th>Версия</th>
+<th>Дата</th>
+<th>Изменение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>Исходная базовая версия</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Консолидированный кандидат релиза</td>
+</tr>
+</tbody>
+</table>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

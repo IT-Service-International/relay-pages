@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--RELAYDOC.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--RELAYDOC.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--RELAYDOC.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--RELAYDOC.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--RELAYDOC.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc - локальный CLI для публикации Markdown. Он сохраняет
+значения профилей RSC и использует комплектный JetBrains Mono по пути к
+файлу. Шрифтовые ресурсы PDF проверяются до публикации.</p>
+<p>Из корня RSC:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>Старый синтаксис без render поддерживается. –fallback-mono явно
+выбирает Menlo. Генератор не перезаписывает существующие PDF. Preview
+использует Glow с постраничным просмотром; open открывает macOS Preview
+/ стандартный PDF-просмотрщик или xdg-open в Linux.</p>
+<h2 id="запуск-из-любого-каталога">Запуск из любого каталога</h2>
+<p>Программе необходимы соседние профили, шрифты, шаблоны и проверяющая
+утилита. Не копируйте только исполняемый файл. Храните полный
+дистрибутив RSC по стабильному пути. Добавьте bin в PATH, например в
+~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>Подставьте фактический путь и перезапустите оболочку. Или используйте
+полный путь. Дистрибутив не изменяет системные файлы.</p>
+<h2 id="зависимости">Зависимости</h2>
+<p>macOS: Pandoc, TeX Live с XeLaTeX и texlua, Glow (только просмотр).
+Установите недостающие инструменты через Homebrew, например brew install
+pandoc glow; brew install –cask mactex (либо BasicTeX и необходимые
+пакеты LaTeX). Linux: аналогичные пакеты дистрибутива; установите
+лицензированные основные шрифты или используйте совместимые локальные
+шрифты в проверенном профиле. Проверяйте через doctor; проверка
+инструментов не доказывает наличие шрифтов.</p>
+<h2 id="ограничения">Ограничения</h2>
+<p>Генератор использует пять базовых профилей. Расширенная библиотека
+предназначена для редакционных, интерфейсных, многоязычных и будущих
+профилей; наличие шрифта не меняет профиль автоматически. Сложные
+письменности требуют языковых настроек и визуальной проверки. Проверка
+ресурсов не является полным валидатором PDF/A. Внешние PDF проверяйте
+независимыми инструментами, например pdffonts, и квалифицированной
+валидацией при необходимости.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

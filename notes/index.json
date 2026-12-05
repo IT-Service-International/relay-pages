@@ -1,6 +1,11 @@
 {
-  "version": "2.2.2",
+  "version": "2.2.4",
   "notes": [
+    {
+      "name": "standards-2.2.4.html",
+      "title": "Standards / Release 2.2.4",
+      "url": "standards-2.2.4.html"
+    },
     {
       "name": "desktop.txt",
       "title": "Desktop / Release 2.2.0",

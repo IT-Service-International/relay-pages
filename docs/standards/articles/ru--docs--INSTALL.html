@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Установка relay-doc | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/docs--INSTALL.html">Deutsch (EN)</a> <a lang="nl" href="../articles/docs--INSTALL.html">Nederlands (EN)</a> <a lang="be" href="../articles/docs--INSTALL.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--INSTALL.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--INSTALL.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Установка relay-doc</h1><h2 id="требования">Требования</h2>
+<p>Python 3, Bash, Pandoc, XeLaTeX, texlua. Glow необязателен (просмотр
+Markdown). Установщик копирует проект локально, включая свободные
+шрифты, профили, документацию и лицензии. Он не загружает зависимости и
+не меняет настройки оболочки.</p>
+<p>macOS (Homebrew, если отсутствуют инструменты):</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install python pandoc glow</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install <span class="at">--cask</span> mactex</span></code></pre></div>
+<p>Ubuntu 24.04 (необязательные переносимые профили):</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get update</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install python3 pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern fonts-liberation fonts-texgyre fontconfig</span></code></pre></div>
+<p>Команды системных пакетов отделены от пользовательского установщика.
+Используйте лицензированные исходные офисные шрифты, если это требует
+политика документов.</p>
+<h2 id="установка">Установка</h2>
+<p>Клонируйте репозиторий через Git; для закрытого репозитория нужна
+авторизация GitHub.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/IT-Service-International/relay-standards.git</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> relay-standards</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install</span></code></pre></div>
+<p>В Linux, если Arial, Times New Roman и Palatino отсутствуют:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install <span class="at">--portable-fonts</span></span></code></pre></div>
+<p>Переносимый режим меняет только установленную копию на Liberation
+Sans, Liberation Serif и TeX Gyre Pagella. Это совместимость, а не
+точное соответствие корпоративной типографике. JetBrains Mono включён в
+комплект.</p>
+<p>Добавьте локальный bin в PATH текущей оболочки:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$HOME</span><span class="st">/.local/bin:</span><span class="va">$PATH</span><span class="st">&quot;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> doctor</span></code></pre></div>
+<p>Для постоянной настройки добавьте строку export в файл запуска
+оболочки (например ~/.zshrc или ~/.bashrc). Установщик не редактирует
+его.</p>
+<h2 id="обновление-статус-удаление">Обновление, статус, удаление</h2>
+<p>Из каталога клонированного репозитория:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull <span class="at">--ff-only</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> update</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> status</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> uninstall</span></code></pre></div>
+<p>Обновление сохраняет режим шрифтов; для переключения явно используйте
+–portable-fonts или –original-fonts. Для отдельной установки указывайте
+–prefix /path/to/user-owned-directory в каждой команде жизненного
+цикла.</p>
+<p>По умолчанию установка использует ~/.local/share/relay-doc и
+~/.local/bin/relay-doc. Чужая установка или команда не перезаписывается.
+Удаление затрагивает только управляемую установку и команду, не
+документы и не системные шрифты. Храните личные файлы вне управляемого
+каталога. Клон репозитория остаётся отдельно.</p>
+<p>Для проверки установщика тег релиза не требуется; установка main
+использует текущего кандидата. Будущие подписанные или утверждённые
+релизы можно установить из выбранного тега.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>

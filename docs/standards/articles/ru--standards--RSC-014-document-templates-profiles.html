@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Шаблоны и профили документов | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index-ru.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Главная</a><a href="../index-ru.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Репозиторий</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Релиз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ru.html">Каталог</a> / standards/RSC-014-document-templates-profiles.md</p><p class="lang"><a lang="en" href="../articles/standards--RSC-014-document-templates-profiles.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--standards--RSC-014-document-templates-profiles.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/standards--RSC-014-document-templates-profiles.html">Deutsch (EN)</a> <a lang="nl" href="../articles/standards--RSC-014-document-templates-profiles.html">Nederlands (EN)</a> <a lang="be" href="../articles/standards--RSC-014-document-templates-profiles.html">Беларуская (EN)</a> <a lang="az" href="../articles/standards--RSC-014-document-templates-profiles.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/standards--RSC-014-document-templates-profiles.html">العربية (EN)</a></p><p class="muted">Перевод для ознакомления; нормативным остаётся английский оригинал.</p><h1>Шаблоны и профили документов</h1><h1 id="профили">Профили</h1>
+<ul>
+<li>business: письма, предложения, коммерческие отчёты.</li>
+<li>technical: руководства, эксплуатационные инструкции, технические
+заметки, отчёты об инцидентах.</li>
+<li>legal: договоры и официальные юридические документы.</li>
+<li>editorial: манифесты, эссе, аналитика.</li>
+<li>terminal: бюллетени статуса и публикации для CLI.</li>
+</ul>
+<p>Профили находятся в profiles/*.yaml. Общий макет LaTeX:
+templates/layout.tex. Начните с templates/document.md. По умолчанию
+используйте светлый печатный документ. Тёмный терминальный вариант и
+отдельные обложки остаются будущими улучшениями.</p>
+<p>Пример: bin/relay-doc examples/sample.md –profile technical –output
+sample.pdf.</p>
+<h2 id="история-изменений">История изменений</h2>
+<table>
+<thead>
+<tr>
+<th>Версия</th>
+<th>Дата</th>
+<th>Изменение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>Исходная базовая версия</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Консолидированный кандидат релиза</td>
+</tr>
+</tbody>
+</table>
+<h2 id="инструменты-v1.1">Инструменты v1.1</h2>
+<p>См. docs/RELAYDOC.md для команд CLI, docs/WORKFLOW.md для
+редактирования и просмотра, fonts/README.md для полного каталога
+шрифтов.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ru--LICENSING.html">Лицензии</a></footer><script src="../search.js" defer></script></body></html>
