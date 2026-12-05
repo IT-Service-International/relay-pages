@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="be" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кіраўніцтва па выбары шрыфтоў RELAY v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Да змесціва</a><header><div class="header-inner"><a class="brand" href="../index-be.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Галоўная</a><a href="../index-be.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Рэпазіторый</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Рэліз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-be.html">Каталог</a> / docs/TYPOGRAPHY-GUIDE.md</p><p class="lang"><a lang="en" href="../articles/docs--TYPOGRAPHY-GUIDE.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--TYPOGRAPHY-GUIDE.html">العربية (EN)</a></p><p class="muted">Пераклад для азнаямлення; нарматыўнай застаецца англійская версія.</p><p><a class="button" href="../files/docs--pdf--localized--be--docs--TYPOGRAPHY-GUIDE.pdf">PDF (BE)</a></p><h1>Кіраўніцтва па выбары шрыфтоў RELAY v1.1</h1><h3 id="выбар-шрыфту">Выбар шрыфту</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Дакумент або паверхня</th>
+<th>Зацверджаны стандарт</th>
+<th>Адкрытая альтэрнатыва / ужыванне</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Кліенцкая справаздача, прапанова, рахунак, акт</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 або IBM Plex Sans для будучага пераноснага
+профілю</td>
+</tr>
+<tr>
+<td>Тэхнічная нататка, працэдура, runbook</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>Кантракт, NDA, прававое паведамленне</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 або Noto Serif пасля праверкі</td>
+</tr>
+<tr>
+<td>Доўгі артыкул, маніфест</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4, IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI і тэрмінал</td>
+<td>JetBrains Mono 10 pt PDF, 12-14 pt інтэрактыўна</td>
+<td>IBM Plex Mono, Menlo</td>
+</tr>
+<tr>
+<td>Сайт, навігацыя праграмы</td>
+<td>Існы монашырынны дызайн RELAY</td>
+<td>Inter для чытальнага UI, IBM Plex Sans для тэхнічных панэляў</td>
+</tr>
+<tr>
+<td>Шчыльная табліца або пазнакі</td>
+<td>Асноўны шрыфт</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>Матэматыка</td>
+<td>Сумяшчальны TeX-шрыфт</td>
+<td>IBM Plex Math з належным рухавіком</td>
+</tr>
+<tr>
+<td>Лацінка, грэчаскі, кірыліца</td>
+<td>Правераны для пісьменнасці</td>
+<td>Noto Sans або Noto Serif</td>
+</tr>
+<tr>
+<td>Арабская і RTL</td>
+<td>Моўна-адчувальны макет</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>Паштовы подпіс</td>
+<td>Courier New 10 pt</td>
+<td>Захоўваць канвенцыю простага тэксту</td>
+</tr>
+<tr>
+<td>Лакальныя тэрмінальныя значкі</td>
+<td>JetBrains Mono або правераны сістэмны</td>
+<td>Hack Nerd Font толькі лакальна да аўдыту</td>
+</tr>
+</tbody>
+</table>
+<p>Альтэрнатывы - рэкамендацыі, не аўтаматычныя профілі CLI. Правяраць
+метрыкі, пераносы, ахоп гліфаў, памеры і ўбудоўванне. Не змешваць
+незвязаныя шрыфты для дэкору. Звычайны для тэксту, тлусты для іерархіі,
+курсіў для акцэнту, монашырынны для каманд. Чытэльнасць пры тыповых
+друкарскіх памерах.</p>
+<p>Сістэмныя сямействы застаюцца знешнімі залежнасцямі. fonts/README.md
+пералічвае лакальныя сямействы, крыніцы і ліцэнзіі; fonts/manifest.json
+запісвае кожны файл, версію, SHA-256 і параметры ўбудоўвання. Ліцэнзіі і
+сумы ў папках сямействаў. Усталёўваць толькі патрэбныя варыянты, каб
+пазбягаць дублікатаў статычных і зменных шрыфтоў. Арыгінальны Hack
+недаступны; лакальная версія іншая.</p>
+<p>Яўны выбар файла ў XeLaTeX пры няўдалым пошуку сямейства. Для
+арабскай і складаных пісьменнасцей правяраць рэальнае фармаванне і RTL,
+не толькі наяўнасць гліфаў. Убудаваныя падмноствы захоўваюць выгляд без
+усталёўкі ў атрымальніка.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/be--LICENSING.html">Ліцэнзіі</a></footer><script src="../search.js" defer></script></body></html>

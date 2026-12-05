@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="be" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Да змесціва</a><header><div class="header-inner"><a class="brand" href="../index-be.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Галоўная</a><a href="../index-be.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Рэпазіторый</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Рэліз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-be.html">Каталог</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--RELAYDOC.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--RELAYDOC.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--RELAYDOC.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/docs--RELAYDOC.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--RELAYDOC.html">العربية (EN)</a></p><p class="muted">Пераклад для азнаямлення; нарматыўнай застаецца англійская версія.</p><p><a class="button" href="../files/docs--pdf--localized--be--docs--RELAYDOC.pdf">PDF (BE)</a></p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc - лакальны CLI для публікацыі Markdown. Захоўвае параметры
+профіляў RSC і выкарыстоўвае JetBrains Mono з камплекта па шляхах
+файлаў. Шрыфтавыя рэсурсы PDF правяраюцца перад публікацыяй.</p>
+<p>З каранёвай папкі RSC:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>Стары выклік без render падтрымліваецца. –fallback-mono для яўнага
+выбару Menlo. Рэндэрэр не перазапісвае існыя PDF. preview выкарыстоўвае
+Glow з pager; open - macOS Preview/стандартны праглядальнік або xdg-open
+у Linux.</p>
+<h3 id="усталёўка-для-працы-з-любога-месца">Усталёўка для працы з любога
+месца</h3>
+<p>Патрэбны суседнія профілі, шрыфты, шаблоны і правяральнік. Не
+капіяваць толькі выканальны файл. Захоўваць поўны камплект RSC у
+стабільным месцы. Дадаць bin у PATH, напрыклад у ~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>Адаптаваць да сапраўднага шляху. Перазагрузіць абалонку або
+карыстацца поўным шляхам. Сістэмныя файлы не мяняюцца.</p>
+<h3 id="залежнасці">Залежнасці</h3>
+<p>macOS: Pandoc, TeX Live з XeLaTeX і texlua, Glow (толькі прагляд).
+Homebrew для адсутных інструментаў, напрыклад brew install pandoc glow;
+brew install –cask mactex (або BasicTeX з патрэбнымі пакетамі). Linux:
+адпаведныя пакеты; ліцэнзаваныя асноўныя шрыфты або сумяшчальныя
+лакальныя праз правераны профіль. Праверыць doctor; праверка інструмента
+не гарантуе шрыфты.</p>
+<h3 id="межы">Межы</h3>
+<p>Рэндэрэр выкарыстоўвае пяць базавых профіляў. Шырокая бібліятэка
+прызначана для рэдакцыйных, інтэрфейсных, шматмоўных і будучых профіляў;
+уключэнне не мяняе профіль аўтаматычна. Складаныя пісьменнасці
+патрабуюць моўных налад і візуальнай праверкі. Праверка шрыфтоў
+датычыцца згенераваных PDF, не з’яўляецца поўным валідатарам PDF/A. Для
+знешніх PDF выкарыстоўваць незалежныя інструменты, напрыклад pdffonts, і
+кваліфікаваную праверку пры патрэбе.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/be--LICENSING.html">Ліцэнзіі</a></footer><script src="../search.js" defer></script></body></html>

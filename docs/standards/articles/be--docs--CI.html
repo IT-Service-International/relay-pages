@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="be" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CI стандартаў | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Да змесціва</a><header><div class="header-inner"><a class="brand" href="../index-be.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Галоўная</a><a href="../index-be.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Рэпазіторый</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Рэліз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-be.html">Каталог</a> / docs/CI.md</p><p class="lang"><a lang="en" href="../articles/docs--CI.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--CI.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--CI.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--CI.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--CI.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/docs--CI.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--CI.html">العربية (EN)</a></p><p class="muted">Пераклад для азнаямлення; нарматыўнай застаецца англійская версія.</p><p><a class="button" href="../files/docs--pdf--localized--be--docs--CI.pdf">PDF (BE)</a></p><h1>CI стандартаў</h1><p>Workflow запускаецца пры push і pull request у main і ўручную. Мае
+толькі правы чытання рэпазіторыя, не публікуе артэфакты і не разгортвае
+нічога.</p>
+<p>Праверкі: - 16 ідэнтыфікатараў, пяць PDF-профіляў, адсутнасць
+унутраных і мадыфікаваных шрыфтоў. - 180 файлаў шрыфтоў супраць
+маніфеста і SHA-256; паведамленні для кожнага сямейства. - UTF-8
+Markdown апрацоўваецца Pandoc, правяраюцца адносныя спасылкі (не знешнія
+URL або якары). - Сінтаксіс Bash і smoke-тэсты CLI: пяць профіляў,
+убудоўванне шрыфтоў, стары выклік, адмова перазапісу і няправільнага
+профілю.</p>
+<p>Ubuntu CI выкарыстоўвае Liberation Sans, Liberation Serif і TeX Gyre
+Pagella ў часовай копіі замест ліцэнзаваных Arial, Times New Roman і
+Palatino. JetBrains Mono нязменны. Афіцыйныя профілі Git не мяняюцца. CI
+не пацвярджае дакладную тыпаграфіку, PDF/A, даступнасць або прававую
+адпаведнасць; канчатковыя дакументы правяраць на зацверджаных
+сістэмах.</p>
+<p>Лакальная праверка:</p>
+<pre><code>python3 tests/check_repository.py
+bash tests/smoke.sh</code></pre>
+<p>Linux-сумяшчальная праверка (залежнасці з workflow):</p>
+<pre><code>bash tests/ci-linux.sh</code></pre>
+<p>Вынікі ў GitHub Actions. Даследаваць няўдачы перад рэлізам; workflow
+не мяняе правілы галін.</p>
+<p>Тэст жыццёвага цыклу правярае ўсталёўку, абнаўленне, статус,
+выдаленне, бяспечную адмову чужых launcher і генерацыю PDF з
+усталяванага CLI у шляху з прабеламі.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/be--LICENSING.html">Ліцэнзіі</a></footer><script src="../search.js" defer></script></body></html>

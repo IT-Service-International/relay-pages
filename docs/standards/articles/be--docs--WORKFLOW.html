@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="be" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Працэс падрыхтоўкі дакументаў RELAY v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Да змесціва</a><header><div class="header-inner"><a class="brand" href="../index-be.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Галоўная</a><a href="../index-be.html">Каталог</a><a href="https://github.com/IT-Service-International/relay-standards">Рэпазіторый</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Рэліз</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-be.html">Каталог</a> / docs/WORKFLOW.md</p><p class="lang"><a lang="en" href="../articles/docs--WORKFLOW.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--WORKFLOW.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--WORKFLOW.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--WORKFLOW.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--WORKFLOW.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/docs--WORKFLOW.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--WORKFLOW.html">العربية (EN)</a></p><p class="muted">Пераклад для азнаямлення; нарматыўнай застаецца англійская версія.</p><p><a class="button" href="../files/docs--pdf--localized--be--docs--WORKFLOW.pdf">PDF (BE)</a></p><h1>Працэс падрыхтоўкі дакументаў RELAY v1.1</h1><ol type="1">
+<li>Выбраць тып і профіль (business, technical, legal, editorial,
+terminal).</li>
+<li>Скапіяваць templates/document.md або дазволены ўнутраны арыгінал.
+Прызначыць ID, версію, статус і дату.</li>
+<li>Рэдагаваць UTF-8 Markdown праз vi/Vim або Zed.</li>
+<li>Прагляд: relay-doc preview document.md (патрэбны Glow).</li>
+<li>Рэндэрынг: relay-doc render document.md –profile business –output
+document.pdf.</li>
+<li>Праверыць макет, разрывы старонак, табліцы, спасылкі, гліфы і
+подпісы. Выканаць relay-doc check document.pdf.</li>
+<li>Праверыць змесціва, атрымаць узгадненні і пераканацца ў адсутнасці
+запаўняльнікаў і адчувальных метаданых.</li>
+<li>Апублікаваць PDF; захаваць крыніцу, рэсурсы, версію і зацверджаную
+копію.</li>
+</ol>
+<h3 id="vim">Vim</h3>
+<p>Адкрыць vi document.md. У камандным рэжыме :syntax on, :set
+filetype=markdown, :set wrap і :set linebreak. Неабавязковая
+канфігурацыя ~/.vimrc:</p>
+<pre class="vim"><code>syntax on
+filetype plugin indent on
+autocmd FileType markdown setlocal wrap linebreak
+nnoremap &lt;F5&gt; :w&lt;CR&gt;:execute &#39;!glow -p &#39; . shellescape(expand(&#39;%:p&#39;))&lt;CR&gt;</code></pre>
+<p>F5 захоўвае і паказвае Markdown у Glow. Праверыць у сваёй версіі Vim.
+Прагляд у браўзеры/PDF асобны ад тэрмінальнага. Усталёўка: brew install
+glow.</p>
+<h3 id="кантрольны-спіс-рэлізу">Кантрольны спіс рэлізу</h3>
+<ul>
+<li>Прачытаць RSC-001 да RSC-016; праверыць BRAND-BOOK.md.</li>
+<li>Праверыць пяць PDF-профіляў і ўсе праверкі шрыфтоў.</li>
+<li>Захаваць арыгінальныя паведамленні, кантрольныя сумы і
+атрыбуцыю.</li>
+<li>Выключыць internal/, лакальныя мадыфікаваныя шрыфты і адчувальныя
+даныя.</li>
+<li>Праверыць ліцэнзіі кода і дакументацыі перад публікацыяй; ліцэнзіі
+шрыфтоў не распаўсюджваюцца на код.</li>
+<li>Пазначаць зацверджаны рэліз тэгам толькі пасля праверкі; не
+публікаваць аўтаматычна.</li>
+</ul>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/be--LICENSING.html">Ліцэнзіі</a></footer><script src="../search.js" defer></script></body></html>
