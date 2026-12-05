@@ -1962,6 +1962,8 @@
     "standards_nl_note_title": "Standards / Release 2.2.7",
     "standards_nl_note_intro": "English, Russian, German and Dutch catalogues contain 27 documents each, with 108 PDF editions. Three language editions remain pending.",
     "standards_be_note_title": "Standards / Release 2.2.8",
-    "standards_be_note_intro": "English, Russian, German, Dutch and Belarusian catalogues contain 27 documents each, with 135 PDF editions. Two language editions remain pending."
+    "standards_be_note_intro": "English, Russian, German, Dutch and Belarusian catalogues contain 27 documents each, with 135 PDF editions. Two language editions remain pending.",
+    "standards_ar_note_title": "Standards / Release 2.2.9",
+    "standards_ar_note_intro": "All 16 Arabic standards are published with right-to-left PDFs. Total: 151 PDF editions. Arabic guides and Azerbaijani translations remain pending."
   }
 }
