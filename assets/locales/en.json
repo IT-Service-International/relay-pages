@@ -1966,6 +1966,8 @@
     "standards_ar_note_title": "Standards / Release 2.2.9",
     "standards_ar_note_intro": "All 16 Arabic standards are published with right-to-left PDFs. Total: 151 PDF editions. Arabic guides and Azerbaijani translations remain pending.",
     "standards_all_note_title": "Standards / Release 2.3.0",
-    "standards_all_note_intro": "All seven language editions are complete: 27 documents per language, 189 PDF editions. Arabic uses right-to-left layout. Editorial and full visual review remain pending."
+    "standards_all_note_intro": "All seven language editions are complete: 27 documents per language, 189 PDF editions. Arabic uses right-to-left layout. Editorial and full visual review remain pending.",
+    "standards_stable_note_title": "RSC v1.1.0 / Stable Release",
+    "standards_stable_note_intro": "The owner approved RSC v1.1.0 on 2026-12-06. All seven language editions and 189 PDFs are available. The stable release is mirrored on GitHub and Codeberg."
   }
 }

@@ -1966,6 +1966,8 @@
     "standards_ar_note_title": "Normen / Release 2.2.9",
     "standards_ar_note_intro": "Alle 16 Arabische normen met RTL-PDF gepubliceerd. Totaal 151 PDF-versies. Arabische handleidingen en Azerbeidzjaanse vertalingen ontbreken nog.",
     "standards_all_note_title": "Normen / Release 2.3.0",
-    "standards_all_note_intro": "Alle zeven taalversies bevatten elk 27 documenten, in totaal 189 PDF-versies. Arabisch gebruikt RTL. Redactionele en volledige visuele controle staan nog open."
+    "standards_all_note_intro": "Alle zeven taalversies bevatten elk 27 documenten, in totaal 189 PDF-versies. Arabisch gebruikt RTL. Redactionele en volledige visuele controle staan nog open.",
+    "standards_stable_note_title": "RSC v1.1.0 / Stabiele release",
+    "standards_stable_note_intro": "De eigenaar keurde RSC v1.1.0 op 2026-12-06 goed. Zeven taalversies en 189 PDFs zijn beschikbaar. GitHub en Codeberg zijn gesynchroniseerd."
   }
 }

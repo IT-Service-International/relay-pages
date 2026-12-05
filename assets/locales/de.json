@@ -1966,6 +1966,8 @@
     "standards_ar_note_title": "Standards / Version 2.2.9",
     "standards_ar_note_intro": "Alle 16 arabischen Standards mit RTL-PDFs veröffentlicht. Insgesamt 151 PDFs. Arabische Leitfäden und aserbaidschanische Übersetzungen stehen aus.",
     "standards_all_note_title": "Standards / Version 2.3.0",
-    "standards_all_note_intro": "Alle sieben Sprachfassungen enthalten je 27 Dokumente, insgesamt 189 PDFs. Arabisch nutzt RTL. Redaktionelle und vollständige visuelle Prüfung stehen noch aus."
+    "standards_all_note_intro": "Alle sieben Sprachfassungen enthalten je 27 Dokumente, insgesamt 189 PDFs. Arabisch nutzt RTL. Redaktionelle und vollständige visuelle Prüfung stehen noch aus.",
+    "standards_stable_note_title": "RSC v1.1.0 / Stabile Version",
+    "standards_stable_note_intro": "Der Eigentümer genehmigte RSC v1.1.0 am 2026-12-06. Sieben Sprachfassungen und 189 PDFs sind verfügbar. GitHub und Codeberg sind synchronisiert."
   }
 }

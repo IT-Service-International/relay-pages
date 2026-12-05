@@ -1966,6 +1966,8 @@
     "standards_ar_note_title": "Standartlar / Buraxılış 2.2.9",
     "standards_ar_note_intro": "16 ərəb standartı RTL PDF ilə dərc edilib. Cəmi 151 PDF. Ərəb təlimatları və Azərbaycan dilinə tərcümələr qalır.",
     "standards_all_note_title": "Standartlar / Buraxılış 2.3.0",
-    "standards_all_note_intro": "Yeddi dilin hər birində 27 sənəd, cəmi 189 PDF mövcuddur. Ərəb dili RTL istifadə edir. Redaksiya və tam vizual yoxlama gözlənilir."
+    "standards_all_note_intro": "Yeddi dilin hər birində 27 sənəd, cəmi 189 PDF mövcuddur. Ərəb dili RTL istifadə edir. Redaksiya və tam vizual yoxlama gözlənilir.",
+    "standards_stable_note_title": "RSC v1.1.0 / Sabit buraxılış",
+    "standards_stable_note_intro": "Sahib RSC v1.1.0 versiyasını 2026-12-06 tarixində təsdiqləyib. Yeddi dil və 189 PDF mövcuddur. GitHub və Codeberg sinxronlaşdırılıb."
   }
 }
