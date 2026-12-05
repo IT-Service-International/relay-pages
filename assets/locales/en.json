@@ -1958,6 +1958,8 @@
     "standards_pdf_note_title": "Standards / Release 2.2.5",
     "standards_pdf_note_intro": "PDF editions for all 27 English and 27 Russian documents, plus all 16 German standards. Remaining translations are marked EN.",
     "standards_de_note_title": "Standards / Release 2.2.6",
-    "standards_de_note_intro": "The complete English, Russian and German catalogues now contain 27 documents each, including 81 PDF editions. Four language editions remain pending."
+    "standards_de_note_intro": "The complete English, Russian and German catalogues now contain 27 documents each, including 81 PDF editions. Four language editions remain pending.",
+    "standards_nl_note_title": "Standards / Release 2.2.7",
+    "standards_nl_note_intro": "English, Russian, German and Dutch catalogues contain 27 documents each, with 108 PDF editions. Three language editions remain pending."
   }
 }

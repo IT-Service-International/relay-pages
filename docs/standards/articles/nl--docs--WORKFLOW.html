@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY Documentworkflow v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Naar inhoud</a><header><div class="header-inner"><a class="brand" href="../index-nl.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Home</a><a href="../index-nl.html">Catalogus</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-nl.html">Catalogus</a> / docs/WORKFLOW.md</p><p class="lang"><a lang="en" href="../articles/docs--WORKFLOW.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--WORKFLOW.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--WORKFLOW.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--WORKFLOW.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/docs--WORKFLOW.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--WORKFLOW.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--WORKFLOW.html">العربية (EN)</a></p><p class="muted">Vertaling ter informatie; de Engelse versie is normatief.</p><p><a class="button" href="../files/docs--pdf--localized--nl--docs--WORKFLOW.pdf">PDF (NL)</a></p><h1>RELAY Documentworkflow v1.1</h1><ol type="1">
+<li>Kies documenttype en profiel (business, technical, legal, editorial,
+terminal).</li>
+<li>Kopieer templates/document.md of een geautoriseerd intern origineel.
+Ken document-ID, versie, status en datum toe.</li>
+<li>Bewerk UTF-8 Markdown in vi/Vim of Zed.</li>
+<li>Voorvertoning: relay-doc preview document.md (Glow moet
+geïnstalleerd zijn).</li>
+<li>Renderen: relay-doc render document.md –profile business –output
+document.pdf.</li>
+<li>Controleer lay-out, pagina-einden, tabellen, links, glyphs en
+handtekeningen. Voer relay-doc check document.pdf uit.</li>
+<li>Controleer inhoud, verkrijg vereiste goedkeuringen en controleer dat
+geen tijdelijke aanduidingen of gevoelige metadata overblijven.</li>
+<li>Publiceer de PDF; bewaar bron, assets, versie en goedgekeurde
+kopie.</li>
+</ol>
+<h3 id="vim">Vim</h3>
+<p>Open met vi document.md. Gebruik in opdrachtmodus :syntax on, :set
+filetype=markdown, :set wrap en :set linebreak. Optionele
+~/.vimrc-configuratie:</p>
+<pre class="vim"><code>syntax on
+filetype plugin indent on
+autocmd FileType markdown setlocal wrap linebreak
+nnoremap &lt;F5&gt; :w&lt;CR&gt;:execute &#39;!glow -p &#39; . shellescape(expand(&#39;%:p&#39;))&lt;CR&gt;</code></pre>
+<p>F5 slaat op en toont Markdown in Glow. Test op je Vim-versie.
+Browser-/PDF-voorvertoning staat los van terminalweergave. Installatie:
+brew install glow.</p>
+<h3 id="releasechecklist">Releasechecklist</h3>
+<ul>
+<li>Lees RSC-001 tot RSC-016; controleer BRAND-BOOK.md.</li>
+<li>Valideer vijf PDF-profielen en alle lettertypecontroles.</li>
+<li>Behoud originele vermeldingen, controlesommen en
+naamsvermelding.</li>
+<li>Sluit internal/, lokale aangepaste lettertypen en gevoelige gegevens
+uit.</li>
+<li>Controleer licenties van code/documentatie vóór publicatie; neem
+niet aan dat lettertypelicenties projectcode omvatten.</li>
+<li>Tag de goedgekeurde release pas na beoordeling; publiceer niet
+automatisch.</li>
+</ul>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/nl--LICENSING.html">Licenties</a></footer><script src="../search.js" defer></script></body></html>

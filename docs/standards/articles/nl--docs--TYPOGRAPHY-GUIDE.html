@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="nl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY Gids voor lettertypekeuze v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Naar inhoud</a><header><div class="header-inner"><a class="brand" href="../index-nl.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Home</a><a href="../index-nl.html">Catalogus</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-nl.html">Catalogus</a> / docs/TYPOGRAPHY-GUIDE.md</p><p class="lang"><a lang="en" href="../articles/docs--TYPOGRAPHY-GUIDE.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--TYPOGRAPHY-GUIDE.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--TYPOGRAPHY-GUIDE.html">العربية (EN)</a></p><p class="muted">Vertaling ter informatie; de Engelse versie is normatief.</p><p><a class="button" href="../files/docs--pdf--localized--nl--docs--TYPOGRAPHY-GUIDE.pdf">PDF (NL)</a></p><h1>RELAY Gids voor lettertypekeuze v1.1</h1><h3 id="kies-het-juiste-lettertype">Kies het juiste lettertype</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Document of oppervlak</th>
+<th>Goedgekeurde standaard</th>
+<th>Open alternatief / toepassing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Klantenrapport, voorstel, factuur, acceptatie</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 of IBM Plex Sans voor toekomstig draagbaar
+profiel</td>
+</tr>
+<tr>
+<td>Technische notitie, procedure, runbook</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>Contract, NDA, juridische kennisgeving</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 of Noto Serif na beoordeling</td>
+</tr>
+<tr>
+<td>Lang artikel, manifest</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4, IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI en terminaluitvoer</td>
+<td>JetBrains Mono 10 pt PDF, 12-14 pt interactief</td>
+<td>IBM Plex Mono, Menlo</td>
+</tr>
+<tr>
+<td>Website, appnavigatie</td>
+<td>Bestaand RELAY-monospaceontwerp</td>
+<td>Inter voor leesbare UI, IBM Plex Sans voor technische
+dashboards</td>
+</tr>
+<tr>
+<td>Dichte tabel of labels</td>
+<td>Standaard hoofdlettertype</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>Wiskunde</td>
+<td>Compatibel TeX-wiskundelettertype</td>
+<td>IBM Plex Math met passende engine</td>
+</tr>
+<tr>
+<td>Meertalig Latijn/Grieks/Cyrillisch</td>
+<td>Getest voor schrift</td>
+<td>Noto Sans of Noto Serif</td>
+</tr>
+<tr>
+<td>Arabisch en RTL</td>
+<td>Taalbewuste lay-out vereist</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>E-mailhandtekening</td>
+<td>Courier New 10 pt</td>
+<td>Behoud conventionele platteteksthandtekening</td>
+</tr>
+<tr>
+<td>Lokale terminalpictogrammen</td>
+<td>JetBrains Mono of geverifieerd systeemlettertype</td>
+<td>Hack Nerd Font alleen lokaal tot licentieaudit</td>
+</tr>
+</tbody>
+</table>
+<p>Alternatieven zijn keuzehulp, geen geïmplementeerde automatische
+CLI-profielen. Controleer metrics, regelafbreking, glyphdekking,
+bestandsgrootte en PDF-insluiting vóór invoering. Meng geen
+ongerelateerde lettertypen ter decoratie. Gebruik normaal voor
+hoofdtekst, vet voor hiërarchie, cursief voor nadruk en monospace voor
+opdrachten. Houd typografie leesbaar bij gebruikelijke drukgroottes.</p>
+<p>Systeemfamilies blijven externe afhankelijkheden. Catalogus
+fonts/README.md vermeldt lokale families, bron en licentieclassificatie;
+fonts/manifest.json registreert ieder bestand, exacte versie, SHA-256 en
+insluitingsflags. Individuele licenties en controlesommen staan in
+familiemappen. Installeer alleen benodigde varianten om dubbele
+variabele/statische families te vermijden. Origineel Hack is niet
+beschikbaar; lokale variant verschilt.</p>
+<p>Gebruik expliciete bestandsselectie in XeLaTeX wanneer
+familiezoekactie mislukt. Test bij Arabisch of andere complexe schriften
+werkelijke glyphvorming en rechts-naar-links-lay-out, niet enkel
+glyphaanwezigheid. Ingesloten subsets behouden normale weergave zonder
+installatie bij ontvangers.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/nl--LICENSING.html">Licenties</a></footer><script src="../search.js" defer></script></body></html>

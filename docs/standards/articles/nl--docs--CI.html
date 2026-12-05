@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="nl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CI voor standaarden | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Naar inhoud</a><header><div class="header-inner"><a class="brand" href="../index-nl.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Home</a><a href="../index-nl.html">Catalogus</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-nl.html">Catalogus</a> / docs/CI.md</p><p class="lang"><a lang="en" href="../articles/docs--CI.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--CI.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--CI.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--CI.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/docs--CI.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--CI.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--CI.html">العربية (EN)</a></p><p class="muted">Vertaling ter informatie; de Engelse versie is normatief.</p><p><a class="button" href="../files/docs--pdf--localized--nl--docs--CI.pdf">PDF (NL)</a></p><h1>CI voor standaarden</h1><p>De workflow draait bij pushes en pull requests gericht op main en bij
+handmatige start. Hij heeft alleen leesrechten op het repository en
+publiceert of deployt niets.</p>
+<p>Controles: - 16 standaard-ID’s, vijf PDF-profielen, geen interne of
+aangepaste lettertypen. - 180 gevolgde lettertypebestanden vergeleken
+met manifest en SHA-256-controlesommen; vermeldingen per familie. -
+UTF-8 Markdown geparseerd door Pandoc, relatieve bestandslinks
+gecontroleerd (geen externe URL’s of ankers). - Bash-syntaxis en
+CLI-smoketests, inclusief vijf PDF-profielen, verificatie van
+insluiting, oude aanroep, weigering van overschrijven en ongeldige
+profielen.</p>
+<p>Ubuntu-CI gebruikt in een tijdelijke kopie Liberation Sans,
+Liberation Serif en TeX Gyre Pagella in plaats van gelicentieerde
+systeemlettertypen Arial, Times New Roman en Palatino. JetBrains Mono
+blijft gebundeld en ongewijzigd. De officiële profielen in Git
+veranderen niet. CI certificeert geen exacte typografie, PDF/A,
+toegankelijkheid of juridische conformiteit; controleer einddocumenten
+op goedgekeurde systemen.</p>
+<p>Lokale native controle:</p>
+<pre><code>python3 tests/check_repository.py
+bash tests/smoke.sh</code></pre>
+<p>Linux-compatibele profielcontrole (afhankelijkheden uit workflow
+vereist):</p>
+<pre><code>bash tests/ci-linux.sh</code></pre>
+<p>Het tabblad GitHub Actions toont resultaten. Onderzoek mislukte
+controles vóór release; branchregels veranderen niet door deze
+workflow.</p>
+<p>De installatielifecycle-test controleert ook installeren, bijwerken,
+status, verwijderen, veilige weigering van niet-gerelateerde launchers
+en PDF-generatie vanuit de geïnstalleerde CLI in een pad met
+spaties.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/nl--LICENSING.html">Licenties</a></footer><script src="../search.js" defer></script></body></html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="nl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>relay-doc installeren | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Naar inhoud</a><header><div class="header-inner"><a class="brand" href="../index-nl.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Home</a><a href="../index-nl.html">Catalogus</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-nl.html">Catalogus</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--INSTALL.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--INSTALL.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/docs--INSTALL.html">Беларуская (EN)</a> <a lang="az" href="../articles/docs--INSTALL.html">Azərbaycan dili (EN)</a> <a lang="ar" href="../articles/docs--INSTALL.html">العربية (EN)</a></p><p class="muted">Vertaling ter informatie; de Engelse versie is normatief.</p><p><a class="button" href="../files/docs--pdf--localized--nl--docs--INSTALL.pdf">PDF (NL)</a></p><h1>relay-doc installeren</h1><h3 id="vereisten">Vereisten</h3>
+<p>Python 3, Bash, Pandoc, XeLaTeX, texlua. Glow is optioneel
+(Markdown-voorvertoning). Het installatieprogramma kopieert het project
+lokaal inclusief open lettertypen, profielen, documentatie en
+licentievermeldingen. Het downloadt geen afhankelijkheden en wijzigt
+geen shellconfiguratie.</p>
+<p>macOS (Homebrew, indien hulpmiddelen ontbreken):</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install python pandoc glow</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install <span class="at">--cask</span> mactex</span></code></pre></div>
+<p>Ubuntu 24.04 (optionele draagbare profielen):</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get update</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install python3 pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern fonts-liberation fonts-texgyre fontconfig</span></code></pre></div>
+<p>De optionele systeempakketopdrachten staan los van het lokale
+gebruikersinstallatieprogramma. Gebruik gelicentieerde originele
+Office-lettertypen als documentbeleid dit vereist.</p>
+<h3 id="installeren">Installeren</h3>
+<p>Kloon het repository met Git; toegang tot privé-repositories vereist
+GitHub-autorisatie.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/IT-Service-International/relay-standards.git</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> relay-standards</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install</span></code></pre></div>
+<p>Op Linux, als Arial, Times New Roman en Palatino niet beschikbaar
+zijn:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install <span class="at">--portable-fonts</span></span></code></pre></div>
+<p>Draagbare modus wijzigt alleen de geïnstalleerde kopie naar
+Liberation Sans, Liberation Serif en TeX Gyre Pagella. Dit is een
+compatibiliteitsoptie, geen exacte bedrijfstypografie. JetBrains Mono
+blijft inbegrepen.</p>
+<p>Voeg de lokale gebruikersmap bin toe aan PATH in de huidige
+shell:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$HOME</span><span class="st">/.local/bin:</span><span class="va">$PATH</span><span class="st">&quot;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> doctor</span></code></pre></div>
+<p>Voor permanente PATH-configuratie voeg de exportregel toe aan het
+shellstartbestand (bijv. ~/.zshrc of ~/.bashrc). Het
+installatieprogramma bewerkt dit niet.</p>
+<h3 id="bijwerken-status-en-verwijderen">Bijwerken, status en
+verwijderen</h3>
+<p>Vanuit het gekloonde repository:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull <span class="at">--ff-only</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> update</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> status</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> uninstall</span></code></pre></div>
+<p>Bijwerken behoudt de lettertypemodus; gebruik –portable-fonts of
+–original-fonts expliciet om te wisselen. Gebruik voor een geïsoleerde
+of aangepaste installatie –prefix /path/to/user-owned-directory bij elke
+lifecycle-opdracht.</p>
+<p>Standaard gebruikt installatie ~/.local/share/relay-doc en
+~/.local/bin/relay-doc. Bestaande niet-gerelateerde installaties of
+launchers worden niet overschreven. Verwijderen wist alleen de beheerde
+installatie en launcher, niet documenten of systeemlettertypen. Bewaar
+persoonlijke bestanden buiten de beheerde map. Het gekloonde repository
+blijft afzonderlijk.</p>
+<p>Geen releasetag nodig om dit installatieprogramma te testen;
+installatie vanaf main gebruikt de huidige beoordelingskandidaat.
+Toekomstige ondertekende/goedgekeurde releases kunnen vanaf een
+uitgecheckte releasetag worden geïnstalleerd.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/nl--LICENSING.html">Licenties</a></footer><script src="../search.js" defer></script></body></html>

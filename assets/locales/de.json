@@ -1958,6 +1958,8 @@
     "standards_pdf_note_title": "Standards / Version 2.2.5",
     "standards_pdf_note_intro": "PDF-Ausgaben für alle 27 englischen und 27 russischen Dokumente sowie 16 deutsche Standards. Fehlende Übersetzungen sind mit EN gekennzeichnet.",
     "standards_de_note_title": "Standards / Version 2.2.6",
-    "standards_de_note_intro": "Englische, russische und deutsche Kataloge sind mit jeweils 27 Dokumenten und insgesamt 81 PDFs vollständig. Vier Sprachfassungen stehen noch aus."
+    "standards_de_note_intro": "Englische, russische und deutsche Kataloge sind mit jeweils 27 Dokumenten und insgesamt 81 PDFs vollständig. Vier Sprachfassungen stehen noch aus.",
+    "standards_nl_note_title": "Standards / Version 2.2.7",
+    "standards_nl_note_intro": "Englische, russische, deutsche und niederländische Kataloge enthalten jeweils 27 Dokumente und insgesamt 108 PDFs. Drei Sprachfassungen stehen aus."
   }
 }
