@@ -1,7 +1,12 @@
-# pages
+# n0hup // RELAY | Personal Unix Homepage
 
+**Connection lost. Mission continues.**
 
-RELAY / n0hup — Personal Unix Homepage
+Personal Unix homepage and project hub for RELAY / n0hup.
+
+[Live website](https://n0hup.codeberg.page/) · [RELAY Engineering](https://n0hup.codeberg.page/services.html)
+
+> Maintained by IT Service International.
 
 ## Release discipline
 
