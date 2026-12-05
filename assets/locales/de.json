@@ -1964,6 +1964,8 @@
     "standards_be_note_title": "Standards / Version 2.2.8",
     "standards_be_note_intro": "Englische, russische, deutsche, niederländische und belarussische Kataloge enthalten jeweils 27 Dokumente und insgesamt 135 PDFs. Zwei Sprachfassungen stehen aus.",
     "standards_ar_note_title": "Standards / Version 2.2.9",
-    "standards_ar_note_intro": "Alle 16 arabischen Standards mit RTL-PDFs veröffentlicht. Insgesamt 151 PDFs. Arabische Leitfäden und aserbaidschanische Übersetzungen stehen aus."
+    "standards_ar_note_intro": "Alle 16 arabischen Standards mit RTL-PDFs veröffentlicht. Insgesamt 151 PDFs. Arabische Leitfäden und aserbaidschanische Übersetzungen stehen aus.",
+    "standards_all_note_title": "Standards / Version 2.3.0",
+    "standards_all_note_intro": "Alle sieben Sprachfassungen enthalten je 27 Dokumente, insgesamt 189 PDFs. Arabisch nutzt RTL. Redaktionelle und vollständige visuelle Prüfung stehen noch aus."
   }
 }

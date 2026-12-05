@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="az" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Məzmuna keç</a><header><div class="header-inner"><a class="brand" href="../index-az.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Ana səhifə</a><a href="../index-az.html">Kataloq</a><a href="https://github.com/IT-Service-International/relay-standards">Repozitori</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Buraxılış</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-az.html">Kataloq</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--RELAYDOC.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--RELAYDOC.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--RELAYDOC.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--docs--RELAYDOC.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--docs--RELAYDOC.html" data-language-choice="ar">العربية</a></p><p class="muted">Məlumat üçün tərcümə; ingilis versiyası normativdir.</p><p><a class="button" href="../files/docs--pdf--localized--az--docs--RELAYDOC.pdf">PDF (AZ)</a></p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc lokal Markdown nəşr CLI-sidir. RSC profil parametrlərini
+saxlayır və daxil edilmiş JetBrains Mono-nu fayl yolu ilə istifadə edir.
+PDF şrift resursları nəşrdən əvvəl yoxlanılır.</p>
+<p>RSC kökündən:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>render olmadan köhnə çağırış dəstəklənir. Menlo ehtiyatı üçün
+–fallback-mono. Render mövcud PDF-i əvəz etmir. preview Glow və pager,
+open macOS Preview/standart PDF baxıcısı və ya Linux xdg-open istifadə
+edir.</p>
+<h3 id="istənilən-yerdən-istifadə">İstənilən yerdən istifadə</h3>
+<p>Proqrama qonşu profillər, şriftlər, şablonlar və yoxlayıcı lazımdır.
+Tək icra faylını köçürməyin. Tam RSC paketini sabit yolda saxlayın. bin
+qovluğunu PATH-ə əlavə edin, məsələn ~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>Həqiqi quraşdırma yoluna uyğunlaşdırın. Shell-i yenidən yükləyin və
+ya tam yoldan istifadə edin. Paket sistem fayllarını dəyişmir.</p>
+<h3 id="asılılıqlar">Asılılıqlar</h3>
+<p>macOS: Pandoc, XeLaTeX və texlua ilə TeX Live, Glow (yalnız önbaxış).
+Çatışmayan alətləri Homebrew ilə quraşdırın: brew install pandoc glow;
+brew install –cask mactex (və ya tələb olunan paketlərlə BasicTeX).
+Linux: ekvivalent paketlər; lisenziyalı əsas şriftlər və ya yoxlanmış
+profil vasitəsilə uyğun lokal şriftlər. doctor ilə yoxlayın; alət
+yoxlaması şrift mövcudluğunu sübut etmir.</p>
+<h3 id="məhdudiyyətlər">Məhdudiyyətlər</h3>
+<p>Cari render beş baza profilindən istifadə edir. Geniş kitabxana
+redaksiya, interfeys, çoxdilli və gələcək profillər üçündür; daxil etmə
+profili avtomatik dəyişmir. Mürəkkəb yazılar dil parametrləri və vizual
+yoxlama tələb edir. Şrift resursu yoxlaması yaradılmış PDF-lər üçündür,
+tam PDF/A validatoru deyil. Xarici PDF üçün pdffonts və lazım olduqda
+ixtisaslı yoxlama istifadə edin.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/az--LICENSING.html">Lisenziyalar</a></footer><script src="../search.js" defer></script></body></html>

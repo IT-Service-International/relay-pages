@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">انتقل إلى المحتوى</a><header><div class="header-inner"><a class="brand" href="../index-ar.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">الرئيسية</a><a href="../index-ar.html">الدليل</a><a href="https://github.com/IT-Service-International/relay-standards">المستودع</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">الإصدار</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ar.html">الدليل</a> / docs/RELAYDOC.md</p><p class="lang"><a lang="en" href="../articles/docs--RELAYDOC.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--RELAYDOC.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--RELAYDOC.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--RELAYDOC.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--RELAYDOC.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--docs--RELAYDOC.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--docs--RELAYDOC.html" data-language-choice="ar">العربية</a></p><p class="muted">ترجمة للإطلاع؛ النسخة الإنجليزية هي المرجع المعياري.</p><p><a class="button" href="../files/docs--pdf--localized--ar--docs--RELAYDOC.pdf">PDF (AR)</a></p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><p>RelayDoc أداة CLI محلية لنشر Markdown. تحافظ على إعدادات RSC وتستخدم
+JetBrains Mono المضمن عبر مسارات الملفات. تُفحص موارد خطوط PDF قبل
+النشر.</p>
+<p>من جذر RSC:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>يبقى الاستدعاء القديم دون render مدعوماً. استخدم –fallback-mono
+لاختيار Menlo صراحة. لا يكتب المصير فوق ملفات PDF الموجودة. preview
+يستخدم Glow مع عارض صفحات؛ open يستخدم Preview أو عارض PDF الافتراضي في
+macOS أو xdg-open في Linux.</p>
+<h3 id="التثبيت-للعمل-من-أي-مكان">التثبيت للعمل من أي مكان</h3>
+<p>يحتاج البرنامج ملفات التعريف والخطوط والقوالب وأداة التحقق المجاورة.
+لا تنسخ الملف التنفيذي وحده. احتفظ بتوزيعة RSC كاملة في مسار ثابت. أضف
+مجلد bin إلى PATH، مثلاً في ~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>عدل المسار إلى موقع التثبيت الفعلي. أعد تحميل الصدفة أو استخدم المسار
+الكامل. لا تعدل التوزيعة ملفات النظام.</p>
+<h3 id="التبعيات">التبعيات</h3>
+<p>macOS: Pandoc وTeX Live مع XeLaTeX وtexlua وGlow (للمعاينة فقط). ثبت
+الأدوات الناقصة عبر Homebrew، مثلاً brew install pandoc glow؛ brew
+install –cask mactex (أو BasicTeX مع حزم LaTeX المطلوبة). Linux: الحزم
+المقابلة؛ استخدم الخطوط المرخصة أو الخطوط المحلية المتوافقة عبر ملف
+تعريف مراجع. افحص بواسطة doctor؛ لا يثبت فحص الأدوات توفر الخطوط.</p>
+<h3 id="الحدود">الحدود</h3>
+<p>المصير الحالي يستخدم ملفات التعريف الأساسية الخمسة. مكتبة الخطوط
+الأوسع مخصصة للتحرير والواجهات واللغات وملفات التعريف المستقبلية؛ لا
+يغير إدراج خط ملف التعريف تلقائياً. تتطلب الكتابات المعقدة إعدادات اللغة
+والتحقق البصري. فحص موارد الخطوط لملفات PDF المولدة وليس مدقق PDF/A
+شاملاً. استخدم للأخرى أدوات مستقلة مثل pdffonts والتحقق المتخصص عند
+الحاجة.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ar--LICENSING.html">التراخيص</a></footer><script src="../search.js" defer></script></body></html>

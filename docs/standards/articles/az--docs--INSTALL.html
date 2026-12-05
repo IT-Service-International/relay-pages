@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="az" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>relay-doc quraşdırılması | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Məzmuna keç</a><header><div class="header-inner"><a class="brand" href="../index-az.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Ana səhifə</a><a href="../index-az.html">Kataloq</a><a href="https://github.com/IT-Service-International/relay-standards">Repozitori</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Buraxılış</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-az.html">Kataloq</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--INSTALL.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--INSTALL.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--INSTALL.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--docs--INSTALL.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--docs--INSTALL.html" data-language-choice="ar">العربية</a></p><p class="muted">Məlumat üçün tərcümə; ingilis versiyası normativdir.</p><p><a class="button" href="../files/docs--pdf--localized--az--docs--INSTALL.pdf">PDF (AZ)</a></p><h1>relay-doc quraşdırılması</h1><h3 id="tələblər">Tələblər</h3>
+<p>Python 3, Bash, Pandoc, XeLaTeX, texlua. Glow seçmədir (Markdown
+önbaxış). Quraşdırıcı açıq şriftlər, profillər, sənədlər və lisenziya
+bildirişləri ilə layihəni lokal köçürür. Asılılıqları endirmir və shell
+konfiqurasiyasını dəyişmir.</p>
+<p>macOS (alətlər yoxdursa Homebrew):</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install python pandoc glow</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install <span class="at">--cask</span> mactex</span></code></pre></div>
+<p>Ubuntu 24.04 (seçmə portativ profillər):</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get update</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install python3 pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern fonts-liberation fonts-texgyre fontconfig</span></code></pre></div>
+<p>Sistem paket əmrləri lokal istifadəçi quraşdırıcısından ayrıdır.
+Sənəd siyasəti tələb edərsə lisenziyalı orijinal Office şriftləri
+istifadə edin.</p>
+<h3 id="quraşdırma">Quraşdırma</h3>
+<p>Repo-nu Git ilə klonlayın; şəxsi repo GitHub səlahiyyəti tələb
+edir.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/IT-Service-International/relay-standards.git</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> relay-standards</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install</span></code></pre></div>
+<p>Linux-da Arial, Times New Roman və Palatino olmadıqda:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install <span class="at">--portable-fonts</span></span></code></pre></div>
+<p>Portativ rejim yalnız quraşdırılmış nüsxəni Liberation Sans,
+Liberation Serif və TeX Gyre Pagella-ya dəyişir. Bu uyğunluq seçimidir,
+dəqiq korporativ tipoqrafiya deyil. JetBrains Mono daxil qalır.</p>
+<p>Cari shell-də lokal bin-i PATH-ə əlavə edin:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$HOME</span><span class="st">/.local/bin:</span><span class="va">$PATH</span><span class="st">&quot;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> doctor</span></code></pre></div>
+<p>Daimi PATH üçün export sətrini shell başlanğıc faylına (məsələn
+~/.zshrc və ya ~/.bashrc) əlavə edin. Quraşdırıcı onu dəyişmir.</p>
+<h3 id="yeniləmə-status-və-silinmə">Yeniləmə, status və silinmə</h3>
+<p>Klonlanmış repo-dan:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull <span class="at">--ff-only</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> update</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> status</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> uninstall</span></code></pre></div>
+<p>Yeniləmə seçilmiş şrift rejimini saxlayır; dəyişmək üçün
+–portable-fonts və ya –original-fonts. İzolyasiya və ya xüsusi
+quraşdırma üçün hər əmrdə –prefix /path/to/user-owned-directory
+verin.</p>
+<p>Standart olaraq ~/.local/share/relay-doc və ~/.local/bin/relay-doc.
+Əlaqəsiz quraşdırma və launcher əvəz olunmur. Silinmə yalnız idarə
+olunan quraşdırma və launcher-i silir, sənədləri və sistem şriftlərini
+yox. Şəxsi faylları idarə olunan qovluqdan kənar saxlayın. Repo klonu
+ayrıdır.</p>
+<p>Quraşdırıcını yoxlamaq üçün tag lazım deyil; main cari namizədi
+quraşdırır. Gələcək imzalanmış/təsdiqlənmiş buraxılışlar müvafiq tag-dan
+quraşdırıla bilər.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/az--LICENSING.html">Lisenziyalar</a></footer><script src="../search.js" defer></script></body></html>

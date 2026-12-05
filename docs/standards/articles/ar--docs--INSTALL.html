@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تثبيت relay-doc | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">انتقل إلى المحتوى</a><header><div class="header-inner"><a class="brand" href="../index-ar.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">الرئيسية</a><a href="../index-ar.html">الدليل</a><a href="https://github.com/IT-Service-International/relay-standards">المستودع</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">الإصدار</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ar.html">الدليل</a> / docs/INSTALL.md</p><p class="lang"><a lang="en" href="../articles/docs--INSTALL.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--INSTALL.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--INSTALL.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--INSTALL.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--INSTALL.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--docs--INSTALL.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--docs--INSTALL.html" data-language-choice="ar">العربية</a></p><p class="muted">ترجمة للإطلاع؛ النسخة الإنجليزية هي المرجع المعياري.</p><p><a class="button" href="../files/docs--pdf--localized--ar--docs--INSTALL.pdf">PDF (AR)</a></p><h1>تثبيت relay-doc</h1><h3 id="المتطلبات">المتطلبات</h3>
+<p>Python 3 وBash وPandoc وXeLaTeX وtexlua. Glow اختياري للمعاينة. ينسخ
+المثبت المشروع محلياً بما فيه الخطوط المفتوحة وملفات التعريف والوثائق
+وإشعارات الترخيص. لا ينزل التبعيات ولا يغير إعدادات الصدفة.</p>
+<p>macOS (Homebrew عند غياب الأدوات):</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install python pandoc glow</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install <span class="at">--cask</span> mactex</span></code></pre></div>
+<p>Ubuntu 24.04 (ملفات تعريف محمولة اختيارية):</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get update</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install python3 pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern fonts-liberation fonts-texgyre fontconfig</span></code></pre></div>
+<p>أوامر حزم النظام منفصلة عن مثبت المستخدم المحلي. استخدم خطوط Office
+الأصلية المرخصة إذا تطلبت سياسة الوثائق ذلك.</p>
+<h3 id="التثبيت">التثبيت</h3>
+<p>استنسخ المستودع عبر Git؛ الوصول إلى المستودعات الخاصة يتطلب تخويل
+GitHub.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/IT-Service-International/relay-standards.git</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> relay-standards</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install</span></code></pre></div>
+<p>في Linux عند غياب Arial وTimes New Roman وPalatino:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> install <span class="at">--portable-fonts</span></span></code></pre></div>
+<p>يغير الوضع المحمول النسخة المثبتة فقط إلى Liberation Sans وLiberation
+Serif وTeX Gyre Pagella. هذا خيار توافق وليس تطابقاً دقيقاً للطباعة
+المؤسسية. يبقى JetBrains Mono مضمناً.</p>
+<p>أضف مجلد bin المحلي للمستخدم إلى PATH في الصدفة الحالية:</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PATH</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$HOME</span><span class="st">/.local/bin:</span><span class="va">$PATH</span><span class="st">&quot;</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">relay-doc</span> doctor</span></code></pre></div>
+<p>لإعداد دائم أضف سطر export إلى ملف بدء الصدفة (مثل ~/.zshrc أو
+~/.bashrc). لا يعدله المثبت.</p>
+<h3 id="التحديث-والحالة-والإزالة">التحديث والحالة والإزالة</h3>
+<p>من المستودع المستنسخ:</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull <span class="at">--ff-only</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> update</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> status</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./install.sh</span> uninstall</span></code></pre></div>
+<p>يحفظ التحديث وضع الخطوط؛ استخدم –portable-fonts أو –original-fonts
+صراحة للتبديل. للتثبيت المعزول أو المخصص مرر –prefix
+/path/to/user-owned-directory في كل أمر.</p>
+<p>افتراضياً ~/.local/share/relay-doc و~/.local/bin/relay-doc. لا يستبدل
+تثبيتاً أو مشغلاً غير مرتبط. تزيل الإزالة التثبيت والمشغل المدارين فقط، لا
+وثائقك أو خطوط النظام. احفظ الملفات الشخصية خارج المجلد المدار. يبقى
+استنساخ المستودع مستقلاً.</p>
+<p>لا يلزم وسم إصدار لاختبار المثبت؛ تثبيت main يستخدم مرشح المراجعة
+الحالي. يمكن تثبيت الإصدارات المستقبلية الموقعة أو المعتمدة من وسم
+الإصدار.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ar--LICENSING.html">التراخيص</a></footer><script src="../search.js" defer></script></body></html>

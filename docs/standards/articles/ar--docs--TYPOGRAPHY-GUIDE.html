@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دليل اختيار خطوط RELAY v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">انتقل إلى المحتوى</a><header><div class="header-inner"><a class="brand" href="../index-ar.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">الرئيسية</a><a href="../index-ar.html">الدليل</a><a href="https://github.com/IT-Service-International/relay-standards">المستودع</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">الإصدار</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-ar.html">الدليل</a> / docs/TYPOGRAPHY-GUIDE.md</p><p class="lang"><a lang="en" href="../articles/docs--TYPOGRAPHY-GUIDE.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--docs--TYPOGRAPHY-GUIDE.html" data-language-choice="ar">العربية</a></p><p class="muted">ترجمة للإطلاع؛ النسخة الإنجليزية هي المرجع المعياري.</p><p><a class="button" href="../files/docs--pdf--localized--ar--docs--TYPOGRAPHY-GUIDE.pdf">PDF (AR)</a></p><h1>دليل اختيار خطوط RELAY v1.1</h1><h3 id="اختيار-الخط">اختيار الخط</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>الوثيقة أو السطح</th>
+<th>الافتراضي المعتمد</th>
+<th>البديل المفتوح / الاستخدام</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تقرير العميل، المقترح، الفاتورة، القبول</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 أو IBM Plex Sans لملف محمول مستقبلي</td>
+</tr>
+<tr>
+<td>ملاحظة تقنية، إجراء، دليل تشغيل</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>عقد، NDA، إشعار قانوني</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 أو Noto Serif بعد المراجعة</td>
+</tr>
+<tr>
+<td>مقال طويل، بيان</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4، IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI والطرفية</td>
+<td>JetBrains Mono 10 pt PDF، 12-14 pt تفاعلي</td>
+<td>IBM Plex Mono، Menlo</td>
+</tr>
+<tr>
+<td>الموقع والتنقل</td>
+<td>تصميم RELAY أحادي المسافة الحالي</td>
+<td>Inter للواجهة المقروءة وIBM Plex Sans للوحات التقنية</td>
+</tr>
+<tr>
+<td>جدول كثيف أو تسميات</td>
+<td>خط النص الافتراضي</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>الرياضيات</td>
+<td>خط TeX رياضي متوافق</td>
+<td>IBM Plex Math مع محرك مناسب</td>
+</tr>
+<tr>
+<td>اللاتينية واليونانية والسيريلية</td>
+<td>خط مختبر للكتابة</td>
+<td>Noto Sans أو Noto Serif</td>
+</tr>
+<tr>
+<td>العربية وRTL</td>
+<td>تخطيط يراعي اللغة</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>توقيع البريد</td>
+<td>Courier New 10 pt</td>
+<td>حفظ عرف التوقيع النصي</td>
+</tr>
+<tr>
+<td>رموز الطرفية المحلية</td>
+<td>JetBrains Mono أو خط نظام متحقق منه</td>
+<td>Hack Nerd Font محلي فقط إلى مراجعة الترخيص</td>
+</tr>
+</tbody>
+</table>
+<p>البدائل إرشادات للاختيار وليست ملفات تعريف CLI آلية. راجع المقاييس
+والتفاف الأسطر وتغطية المحارف والحجم وتضمين PDF قبل الاعتماد. لا تخلط
+خطوطاً غير مرتبطة للزخرفة. استخدم العادي للنص والعريض للتسلسل والمائل
+للتأكيد وأحادي المسافة للأوامر. حافظ على القراءة بأحجام الطباعة
+المعتادة.</p>
+<p>تبقى عائلات النظام تبعيات خارجية. يسرد fonts/README.md العائلات
+المحلية والمصادر والتراخيص؛ يسجل fonts/manifest.json كل ملف ونسخته
+وSHA-256 وأعلام التضمين. التراخيص والمجاميع في مجلدات العائلات. ثبت
+الأوجه اللازمة فقط لتجنب تكرار الثابت والمتغير. Hack الأصلي غير متاح؛
+النسخة المحلية مختلفة.</p>
+<p>استخدم اختيار الملف الصريح في XeLaTeX عند فشل البحث عن العائلة.
+للعربية والكتابات المعقدة اختبر التشكيل الحقيقي والتخطيط من اليمين إلى
+اليسار، لا وجود المحارف فقط. تحفظ الأجزاء المضمنة العرض دون تثبيت الخط
+لدى المستلم.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/ar--LICENSING.html">التراخيص</a></footer><script src="../search.js" defer></script></body></html>

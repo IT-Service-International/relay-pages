@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="az" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elektron poçt və mesajlaşma | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Məzmuna keç</a><header><div class="header-inner"><a class="brand" href="../index-az.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="https://n0hup.nl/">Ana səhifə</a><a href="../index-az.html">Kataloq</a><a href="https://github.com/IT-Service-International/relay-standards">Repozitori</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Buraxılış</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index-az.html">Kataloq</a> / standards/RSC-002-email-messaging.md</p><p class="lang"><a lang="en" href="../articles/standards--RSC-002-email-messaging.html" data-language-choice="en">English</a> <a lang="ru" href="../articles/ru--standards--RSC-002-email-messaging.html" data-language-choice="ru">Русский</a> <a lang="de" href="../articles/de--standards--RSC-002-email-messaging.html" data-language-choice="de">Deutsch</a> <a lang="nl" href="../articles/nl--standards--RSC-002-email-messaging.html" data-language-choice="nl">Nederlands</a> <a lang="be" href="../articles/be--standards--RSC-002-email-messaging.html" data-language-choice="be">Беларуская</a> <a lang="az" href="../articles/az--standards--RSC-002-email-messaging.html" data-language-choice="az">Azərbaycan dili</a> <a lang="ar" href="../articles/ar--standards--RSC-002-email-messaging.html" data-language-choice="ar">العربية</a></p><p class="muted">Məlumat üçün tərcümə; ingilis versiyası normativdir.</p><p><a class="button" href="../files/docs--pdf--localized--az--standards--RSC-002-email-messaging.pdf">PDF (AZ)</a></p><h1>Elektron poçt və mesajlaşma</h1><h2 id="tərtibat">Tərtibat</h2>
+<p>Yeni HTML mesajları üçün Arial 11 pt, #202124 TÖVSİYƏ OLUNUR
+(SHOULD). Cavablar və yönləndirmələr: Arial 11 pt, #34495E. Brend sətri:
+Courier New 10 pt, #526B57.</p>
+<p>Hər RELAY imzası boş sətirdən sonra iki ASCII defisi və dəqiq bir
+boşluqla başlamalı, sonra yeni sətir gəlməlidir. Növbəti sətir Best
+regards, olmalıdır. Sadə mətndə son boşluğu qoruyun.</p>
+<pre class="text"><code>Confirmed. Please proceed.
+
+--&#32;
+Best regards,
+[Operator name]
+n0hup // RELAY
+n0hup.nl
+Connection lost. Mission continues.</code></pre>
+<p>Cavablarda operator adı və n0hup // RELAY ilə qısa imzaya İCAZƏ
+VERİLİR (MAY). Mənalı mövzu seçin və rəsmi yazışmada From, Date, To və
+Subject saxlayın. Texniki müzakirələrdə yalnız aid olan hissəni &gt; ilə
+sitat gətirin; dərin səviyyələr &gt;&gt; və &gt;&gt;&gt;. Tam qeydləri
+ayrıca saxlayın.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Mac üçün Outlook parametri</th>
+<th>Tövsiyə</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CC göstərilsin</td>
+<td>AKTİV</td>
+</tr>
+<tr>
+<td>BCC göstərilsin</td>
+<td>QEYRİ-AKTİV</td>
+</tr>
+<tr>
+<td>Özünü avtomatik əlavə et</td>
+<td>Əlavə etmə</td>
+</tr>
+<tr>
+<td>Ayrı yazı pəncərəsi</td>
+<td>AKTİV</td>
+</tr>
+<tr>
+<td>Göndərişi geri qaytar</td>
+<td>Dəstəklənirsə 10 saniyə</td>
+</tr>
+<tr>
+<td>Orijinalı girintilə</td>
+<td>QEYRİ-AKTİV</td>
+</tr>
+<tr>
+<td>Orijinal format</td>
+<td>Uyğundursa QEYRİ-AKTİV</td>
+</tr>
+<tr>
+<td>Yalnız seçilmiş mətnə cavab</td>
+<td>QEYRİ-AKTİV</td>
+</tr>
+<tr>
+<td>Göndərdikdən sonra orijinalı bağla</td>
+<td>AKTİV</td>
+</tr>
+<tr>
+<td>Atribusiya</td>
+<td>From, Date, To, Subject</td>
+</tr>
+<tr>
+<td>Poçt birləşdirmə hesabı</td>
+<td>Nəzərdə tutulan hesabı yoxla; Eurodesign yalnız Eurodesign işi
+üçün</td>
+</tr>
+</tbody>
+</table>
+<p>Sadə mətn üçün 72 simvol hədəflənir; Format=Flowed sitat işarələri və
+boşluqlar daxil 78 simvoldan artıq olmamalıdır. HTML mətnini əl ilə
+bölməyin. Kod və ASCII sxemlərin sabit tərtibatını qoruyun. Açıq və tünd
+poçt görünüşünü yoxlayın.</p>
+<p>Poçt qutuları: relay@n0hup.nl (ümumi); engage@n0hup.nl
+(müştəri/müqavilə); talent@n0hup.nl (işə qəbul).</p>
+<p>Avtomatik mövzular: [RELAY][CATEGORY] Description, INCIDENT,
+MAINTENANCE, RELEASE, SECURITY, RECOVERY və ya REPORT. Poçt
+kitabxanasında Message-ID, In-Reply-To və References saxlanmalıdır.</p>
+<p>İstinadlar: RFC 3676, RFC 5322. İmza ayırıcısı sadə mətn
+konvensiyasıdır; boş sətir və salamlaşmanın yerləşməsi RELAY-a
+məxsusdur.</p>
+<h3 id="dəyişiklik-tarixçəsi">Dəyişiklik tarixçəsi</h3>
+<table>
+<thead>
+<tr>
+<th>Versiya</th>
+<th>Tarix</th>
+<th>Dəyişiklik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>İlkin baza</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Birləşdirilmiş buraxılış namizədi</td>
+</tr>
+</tbody>
+</table>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/az--LICENSING.html">Lisenziyalar</a></footer><script src="../search.js" defer></script></body></html>
