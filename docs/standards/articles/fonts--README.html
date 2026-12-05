@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY Font Library v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / fonts/README.md</p><h1>RELAY Font Library v1.1</h1><h1 id="relay-font-library-v1.1">RELAY Font Library v1.1</h1>
+<p>This repository includes 12 OFL family groups (180 font files). Hack
+Nerd Font is documented for compatibility but excluded. The manifest
+records font versions and SHA-256. Open fonts are unmodified; retain
+license/copyright notices. System fonts are not bundled.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Family</th>
+<th>Category</th>
+<th>Use and selection</th>
+<th>License / distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JetBrains Mono</td>
+<td>Monospace</td>
+<td>Primary code, CLI, terminal PDFs; clear programming glyphs</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>IBM Plex Mono</td>
+<td>Monospace</td>
+<td>Alternative technical reports and logs</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>IBM Plex Sans</td>
+<td>Sans</td>
+<td>Engineering documentation, headings, UI</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>IBM Plex Serif</td>
+<td>Serif</td>
+<td>Technical essays and analytical publications</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>IBM Plex Sans Condensed</td>
+<td>Sans condensed</td>
+<td>Dense tables, labels; not long body copy</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>IBM Plex Math</td>
+<td>Math</td>
+<td>Mathematical notation; use with a compatible math engine</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Inter</td>
+<td>Sans</td>
+<td>Website, dashboards, UI and presentation labels</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Source Sans 3</td>
+<td>Sans</td>
+<td>Open alternative for business reports and letters</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Source Serif 4</td>
+<td>Serif</td>
+<td>Open alternative for editorial and legal text</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Noto Sans</td>
+<td>Sans</td>
+<td>Multilingual Latin, Greek, Cyrillic; verify script coverage</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Noto Serif</td>
+<td>Serif</td>
+<td>Multilingual editorial and formal documents</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Noto Sans Arabic</td>
+<td>Arabic</td>
+<td>Right-to-left Arabic; requires shaping and direction settings</td>
+<td>OFL 1.1</td>
+</tr>
+<tr>
+<td>Hack Nerd Font</td>
+<td>Monospace</td>
+<td>Local BBS/terminal icons; patched variant, not original Hack</td>
+<td>Local only pending glyph-license review</td>
+</tr>
+</tbody>
+</table>
+<h2 id="system-fonts-not-included">System fonts (not included)</h2>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Recommended role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arial</td>
+<td>Business and technical body, email</td>
+</tr>
+<tr>
+<td>Times New Roman</td>
+<td>Legal</td>
+</tr>
+<tr>
+<td>Palatino</td>
+<td>Editorial</td>
+</tr>
+<tr>
+<td>Courier New</td>
+<td>Signature/legacy brand</td>
+</tr>
+<tr>
+<td>Menlo</td>
+<td>Optional explicit terminal fallback</td>
+</tr>
+<tr>
+<td>Georgia</td>
+<td>Optional editorial alternative</td>
+</tr>
+</tbody>
+</table>
+<p>Install system fonts from a licensed OS or Office installation; no
+redistribution rights are assumed. Original Hack is not included. The
+installed Nerd variant is excluded from the public candidate. The Noto
+Arabic license notice was reconstructed from the official copyright and
+local standard OFL text; verify against upstream at release review. OFL
+does not require changing the license of documents created with the
+fonts.</p>
+<h2 id="using-fonts">Using fonts</h2>
+<p>Bundled JetBrains Mono is used directly without a system install.
+Other open fonts are catalog assets, not automatic profile defaults. For
+desktop apps use Font Book (select the needed static or variable face,
+not both), or the included installer which skips existing files. Run
+./fonts/install-macos.sh from the root only on a machine where
+installation is desired. For JetBrains Mono alone: brew install –cask
+font-jetbrains-mono. Restart apps and check duplicate fonts.</p>
+<p>Verify files with the per-family SHA256SUMS. The manifest records
+per-file license, source URL, family/version, embedding flags ; this is
+not a live installation check. For scripts outside the bundled coverage,
+obtain licensed matching fonts and test shaping.</p>
+<h2 id="pdf-embedding">PDF embedding</h2>
+<p>Normal publication uses subset embedding. RelayDoc verifies embedded
+font resources automatically and stops if the check fails. The recipient
+does not need the installed fonts. Never override a license embedding
+restriction. PDF/A and accessibility require separate validation. See
+RSC-016 and https://openfontlicense.org/ofl-faq/.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

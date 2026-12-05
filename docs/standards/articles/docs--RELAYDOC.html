@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RelayDoc v1.1 | n0hup // DOCS | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / docs/RELAYDOC.md</p><h1>RelayDoc v1.1 | n0hup // DOCS</h1><h1 id="relaydoc-v1.1-n0hup-docs">RelayDoc v1.1 | n0hup // DOCS</h1>
+<p>RelayDoc is a local Markdown publishing CLI. It preserves the RSC
+profile defaults and uses bundled JetBrains Mono by file path. PDF font
+resources are checked before publication.</p>
+<p>From the RSC root:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--help</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> <span class="at">--version</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> doctor</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> profiles</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> fonts</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> preview examples/sample.md</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> render examples/sample.md <span class="at">--profile</span> technical <span class="at">--output</span> sample.pdf</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> check sample.pdf</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="ex">./bin/relay-doc</span> open sample.pdf</span></code></pre></div>
+<p>The old invocation without render is still supported. Use
+–fallback-mono for an explicit Menlo fallback. The renderer never
+overwrites existing PDFs. Preview uses Glow with a pager; open uses
+macOS Preview/default PDF viewer or xdg-open on Linux.</p>
+<h2 id="installation-from-anywhere">Installation from anywhere</h2>
+<p>The program needs its adjacent profiles, fonts, templates and
+verifier. Do not copy just the executable. Keep the complete RSC
+distribution at a stable path. Add its bin directory to PATH, for
+example in ~/.zshrc:</p>
+<pre><code>export PATH=&quot;$HOME/Documents/RELAY/RSC-v1.1/bin:$PATH&quot;</code></pre>
+<p>Adjust to the real installation location. Reload the shell.
+Alternatively use the full path. No system files are modified by this
+distribution.</p>
+<h2 id="dependencies">Dependencies</h2>
+<p>macOS: Pandoc, TeX Live with XeLaTeX and texlua, Glow (preview only).
+Install missing tools with Homebrew, e.g. brew install pandoc glow; brew
+install –cask mactex (or BasicTeX plus required LaTeX packages). Linux:
+equivalent distribution packages; install licensed body fonts or use
+compatible local fonts through a reviewed profile. Check with doctor; a
+tool check does not prove font availability.</p>
+<h2 id="boundaries">Boundaries</h2>
+<p>The current renderer uses the five baseline profiles. The broader
+font library is for editorial, interface, multilingual and future
+profile use; inclusion does not automatically change a profile. Complex
+scripts need appropriate language settings and visual verification. The
+font-resource check is for generated PDFs, not a comprehensive PDF/A
+validator. For external PDFs use independent tooling such as pdffonts
+and qualified validation as needed.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

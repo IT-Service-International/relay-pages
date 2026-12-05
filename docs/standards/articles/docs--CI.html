@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Standards CI | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / docs/CI.md</p><h1>Standards CI</h1><h1 id="standards-ci">Standards CI</h1>
+<p>The workflow runs on pushes and pull requests targeting main, and
+manual dispatch. It has read-only repository permissions and does not
+publish artifacts or deploy anything.</p>
+<p>Checks: - 16 standard identifiers, five PDF profiles, no internal or
+patched font assets. - 180 tracked font files matched to the manifest
+and SHA-256 checksums; per-family notices. - UTF-8 Markdown parsed by
+Pandoc, and relative file links checked (not external URLs or anchors).
+- Bash syntax and CLI smoke tests, including five PDF profiles, embedded
+font verification, legacy invocation, overwrite rejection and invalid
+profile rejection.</p>
+<p>Ubuntu CI uses Liberation Sans, Liberation Serif and TeX Gyre Pagella
+in a disposable copy instead of licensed/system Arial, Times New Roman
+and Palatino. JetBrains Mono remains bundled and unchanged. The official
+profiles in Git are not modified. CI does not certify exact typography,
+PDF/A, accessibility or legal conformity; review final documents on
+approved systems.</p>
+<p>Local native check:</p>
+<pre><code>python3 tests/check_repository.py
+bash tests/smoke.sh</code></pre>
+<p>Linux-compatible profile check (requires dependencies listed in the
+workflow):</p>
+<pre><code>bash tests/ci-linux.sh</code></pre>
+<p>GitHub Actions tab shows results. A failed check requires
+investigation before release; branch rules are not changed by this
+workflow.</p>
+<p>The installer lifecycle test also checks install, update, status,
+uninstall, safe refusal of unrelated launchers, and PDF generation from
+the installed CLI in a path containing spaces.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

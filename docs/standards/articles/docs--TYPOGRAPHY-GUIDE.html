@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY typography selection guide v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / docs/TYPOGRAPHY-GUIDE.md</p><h1>RELAY typography selection guide v1.1</h1><h1 id="relay-typography-selection-guide-v1.1">RELAY typography
+selection guide v1.1</h1>
+<h2 id="choose-the-right-font">Choose the right font</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Document or surface</th>
+<th>Approved default</th>
+<th>Open alternative / use case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Client report, proposal, invoice, acceptance</td>
+<td>Arial 11 pt</td>
+<td>Source Sans 3 or IBM Plex Sans for a future portable profile</td>
+</tr>
+<tr>
+<td>Technical note, procedure, runbook</td>
+<td>Arial 11 pt + JetBrains Mono 10 pt</td>
+<td>IBM Plex Sans + IBM Plex Mono</td>
+</tr>
+<tr>
+<td>Contract, NDA, legal notice</td>
+<td>Times New Roman 12 pt</td>
+<td>Source Serif 4 or Noto Serif after review</td>
+</tr>
+<tr>
+<td>Long-form article, manifesto</td>
+<td>Palatino 12 pt</td>
+<td>Source Serif 4, IBM Plex Serif</td>
+</tr>
+<tr>
+<td>CLI and terminal output</td>
+<td>JetBrains Mono 10 pt PDF, 12-14 pt interactive</td>
+<td>IBM Plex Mono, Menlo</td>
+</tr>
+<tr>
+<td>Website, application navigation</td>
+<td>Existing RELAY monospace design</td>
+<td>Inter for readable UI, IBM Plex Sans for technical dashboards</td>
+</tr>
+<tr>
+<td>Dense table or labels</td>
+<td>Default body font</td>
+<td>IBM Plex Sans Condensed</td>
+</tr>
+<tr>
+<td>Mathematics</td>
+<td>Compatible TeX math font</td>
+<td>IBM Plex Math with an appropriate math engine</td>
+</tr>
+<tr>
+<td>Multilingual Latin/Greek/Cyrillic</td>
+<td>Font tested for the script</td>
+<td>Noto Sans or Noto Serif</td>
+</tr>
+<tr>
+<td>Arabic and RTL</td>
+<td>Language-aware layout required</td>
+<td>Noto Sans Arabic</td>
+</tr>
+<tr>
+<td>Email signature</td>
+<td>Courier New 10 pt</td>
+<td>Preserve conventional plain-text signature</td>
+</tr>
+<tr>
+<td>Local terminal icons</td>
+<td>JetBrains Mono or verified system font</td>
+<td>Hack Nerd Font only for local use pending licensing audit</td>
+</tr>
+</tbody>
+</table>
+<p>The alternatives are selection guidance, not implemented automatic
+CLI profiles. Review metrics, line wrapping, glyph coverage, file sizes
+and PDF embedding before adopting them. Do not mix unrelated typefaces
+for decoration. Use regular for body text, bold for hierarchy, italics
+for emphasis and monospace for commands. Keep typography readable at
+typical print sizes.</p>
+<p>System families remain external dependencies. The catalog at
+fonts/README.md lists every local family group, source and license
+classification; fonts/manifest.json records each font file, exact
+version, SHA-256 and embedding flags. Individual licenses and checksum
+lists reside in the family directories. Install only the faces needed to
+avoid duplicated variable/static families. Original Hack is unavailable;
+the local variant is different.</p>
+<p>Use explicit font file selection in XeLaTeX when family lookup fails.
+For Arabic or other complex scripts, test actual shaping and
+right-to-left layout, not merely glyph presence. Embedded subsets
+preserve normal rendering without requiring recipients to install
+fonts.</p>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

@@ -1943,6 +1943,7 @@
     "desktop_notice": "التنزيلات مستضافة على GitHub. طُوّرت المنتجات بمساعدة الذكاء الاصطناعي تحت إشراف بشري، وهي مجانية وتُقدّم كما هي. لا ترسل السمات وشاشة التوقف أي بيانات قياس أو طلبات خارجية.",
     "desktop_note_title": "سطح المكتب / الإصدار 2.2.0",
     "desktop_note_intro": "يقدم RELAY 2.2.0 مجموعة مجانية لسطح المكتب: سمات فاتحة وداكنة لـ Zed وGhostty، وRELAY SLATE لـ VS Code، وإصدارًا تجريبيًا من شفرة SIGNALS المصدرية.",
-    "desktop_open": "[ فتح RELAY DESKTOP ]"
+    "desktop_open": "[ فتح RELAY DESKTOP ]",
+    "standards_nav": "المعايير"
   }
 }

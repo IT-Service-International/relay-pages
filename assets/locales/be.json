@@ -1943,6 +1943,7 @@
     "desktop_notice": "Спампоўкі размешчаны на GitHub. Прадукты распрацаваны з дапамогай ШІ пад кіраўніцтвам чалавека, бясплатныя і прадастаўляюцца як ёсць. Тэмы і застаўка не адпраўляюць тэлеметрыю ці знешнія запыты.",
     "desktop_note_title": "Desktop / Выпуск 2.2.0",
     "desktop_note_intro": "RELAY 2.2.0 прадстаўляе бясплатную калекцыю: светлыя і цёмныя тэмы Zed і Ghostty, RELAY SLATE для VS Code і эксперыментальны зыходны код SIGNALS.",
-    "desktop_open": "[ АДКРЫЦЬ RELAY DESKTOP ]"
+    "desktop_open": "[ АДКРЫЦЬ RELAY DESKTOP ]",
+    "standards_nav": "СТАНДАРТЫ"
   }
 }

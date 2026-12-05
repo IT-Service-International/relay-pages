@@ -1943,6 +1943,7 @@
     "desktop_notice": "Downloads liegen auf GitHub. Die Produkte wurden mit KI-Unterstützung unter menschlicher Leitung entwickelt, sind kostenlos und werden ohne Gewähr bereitgestellt. Themen und Bildschirmschoner senden keine Telemetrie oder externen Anfragen.",
     "desktop_note_title": "Desktop / Version 2.2.0",
     "desktop_note_intro": "RELAY 2.2.0 führt eine kostenlose Desktop-Sammlung ein: helle und dunkle Themen für Zed und Ghostty, RELAY SLATE für VS Code und den experimentellen SIGNALS-Quellcode.",
-    "desktop_open": "[ RELAY DESKTOP ÖFFNEN ]"
+    "desktop_open": "[ RELAY DESKTOP ÖFFNEN ]",
+    "standards_nav": "STANDARDS"
   }
 }

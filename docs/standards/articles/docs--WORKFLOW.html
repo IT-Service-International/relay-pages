@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RELAY document workflow v1.1 | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / docs/WORKFLOW.md</p><h1>RELAY document workflow v1.1</h1><h1 id="relay-document-workflow-v1.1">RELAY document workflow v1.1</h1>
+<ol type="1">
+<li>Choose document type and profile (business, technical, legal,
+editorial, terminal).</li>
+<li>Copy templates/document.md or an authorized internal master. Assign
+document ID, version, status and date.</li>
+<li>Edit UTF-8 Markdown using vi/Vim or Zed.</li>
+<li>Preview: relay-doc preview document.md (Glow must be
+installed).</li>
+<li>Render: relay-doc render document.md –profile business –output
+document.pdf.</li>
+<li>Inspect layout, page breaks, tables, links, glyphs and signature
+blocks. Run relay-doc check document.pdf.</li>
+<li>Review content, obtain required approvals, confirm no placeholders
+or sensitive metadata remain.</li>
+<li>Publish the PDF; retain source, assets, version and approved
+copy.</li>
+</ol>
+<h2 id="vim">Vim</h2>
+<p>Open with vi document.md. In command mode use :syntax on, :set
+filetype=markdown, :set wrap and :set linebreak. For Vim, optional
+~/.vimrc configuration:</p>
+<pre class="vim"><code>syntax on
+filetype plugin indent on
+autocmd FileType markdown setlocal wrap linebreak
+nnoremap &lt;F5&gt; :w&lt;CR&gt;:execute &#39;!glow -p &#39; . shellescape(expand(&#39;%:p&#39;))&lt;CR&gt;</code></pre>
+<p>F5 saves then previews Markdown in Glow. Test on your Vim version.
+Browser/PDF preview is separate from terminal rendering. For
+installation: brew install glow.</p>
+<h2 id="release-checklist">Release checklist</h2>
+<ul>
+<li>Read RSC-001 to RSC-016; review BRAND-BOOK.md.</li>
+<li>Validate 5 PDF profiles and all font checks.</li>
+<li>Preserve original notices, checksums and attribution.</li>
+<li>Exclude internal/, local-only patched fonts and sensitive data.</li>
+<li>Review licenses for code/docs before public publication; do not
+assume font licenses cover project code.</li>
+<li>Tag the approved release only after review; do not publish
+automatically.</li>
+</ul>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

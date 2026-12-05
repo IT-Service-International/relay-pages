@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Publishing Standard | n0hup // RELAY</title><link rel="stylesheet" href="../style.css"></head><body><a class="skip" href="#content">Skip to content</a><header><div class="header-inner"><a class="brand" href="../index.html">n0hup // RELAY</a><span class="version">RSC 1.1 RC</span><nav><a href="../index.html">Catalogue</a><a href="https://github.com/IT-Service-International/relay-standards">Repository</a><a href="https://github.com/IT-Service-International/relay-standards/releases/tag/v1.1.0-rc.1">Release</a></nav></div></header><main id="content"><article><p class="crumb"><a href="../index.html">Catalogue</a> / standards/RSC-013-pdf-publishing.md</p><h1>PDF Publishing Standard</h1><h1 id="pipeline">Pipeline</h1>
+<p>Author in Zed or vi. Convert using Pandoc and XeLaTeX with a profile
+and shared layout. Git tracks sources. PDF is a derived publication, not
+the editing master.</p>
+<p>All externally delivered text PDFs MUST embed licensed font
+resources. The renderer checks generated page and Form font resources
+before publication (RSC-016). Before release check page breaks, page
+numbers, font embedding, glyph coverage, links, tables, code and
+metadata. For multilingual releases verify shaping and fallback. PDF/A
+or accessibility conformance requires a dedicated validated workflow;
+normal XeLaTeX output does not imply conformance.</p>
+<p>Use bin/relay-doc as a local renderer if dependencies are installed.
+It must not overwrite an existing output unless explicitly requested.
+Keep source, template, profile and release version together.</p>
+<h2 id="revision-history">Revision history</h2>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>2026-12-05</td>
+<td>Initial baseline</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>2026-12-05</td>
+<td>Consolidated release candidate</td>
+</tr>
+</tbody>
+</table>
+</article></main><footer>Connection lost. Mission continues. · <a href="../articles/LICENSING.html">Licensing</a></footer><script src="../search.js" defer></script></body></html>

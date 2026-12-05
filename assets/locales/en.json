@@ -1943,6 +1943,7 @@
     "desktop_notice": "Downloads are hosted on GitHub. The products were developed with AI assistance under human direction, are free to use and are provided as-is. No telemetry or external requests are made by the themes or screen saver.",
     "desktop_note_title": "Desktop / Release 2.2.0",
     "desktop_note_intro": "RELAY 2.2.0 introduces a free desktop collection: Zed and Ghostty light and dark themes, RELAY SLATE for VS Code, and the experimental SIGNALS source release.",
-    "desktop_open": "[ OPEN RELAY DESKTOP ]"
+    "desktop_open": "[ OPEN RELAY DESKTOP ]",
+    "standards_nav": "STANDARDS"
   }
 }

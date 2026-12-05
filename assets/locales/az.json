@@ -1943,6 +1943,7 @@
     "desktop_notice": "Yükləmələr GitHub-da yerləşir. Məhsullar insan rəhbərliyi altında süni intellekt dəstəyi ilə hazırlanıb, ödənişsiz və olduğu kimi təqdim edilir. Mövzular və ekran qoruyucusu telemetriya və xarici sorğular göndərmir.",
     "desktop_note_title": "Desktop / Buraxılış 2.2.0",
     "desktop_note_intro": "RELAY 2.2.0 ödənişsiz iş mühiti kolleksiyasını təqdim edir: Zed və Ghostty üçün açıq və tünd mövzular, VS Code üçün RELAY SLATE və eksperimental SIGNALS mənbə kodu.",
-    "desktop_open": "[ RELAY DESKTOP AÇ ]"
+    "desktop_open": "[ RELAY DESKTOP AÇ ]",
+    "standards_nav": "STANDARTLAR"
   }
 }
