@@ -1,0 +1,119 @@
+/* Theme tokens preserve the original dark colours through CSS fallbacks. */
+html[data-theme="light"] {
+  color-scheme: light;
+  --relay-color-0002: #FFFFFF22;
+  --relay-color-0007: #FFFFFF77;
+  --relay-color-050b07: #FFFFFF;
+  --relay-color-070d0a: #FFFFFF;
+  --relay-color-071009: #FFFFFF;
+  --relay-color-07100bdf: #FFFFFFdf;
+  --relay-color-07110a: #FFFFFF;
+  --relay-color-07110b: #FFFFFF;
+  --relay-color-080f0a: #FFFFFF;
+  --relay-color-08100b: #FFFFFF;
+  --relay-color-0a110c: #FFFFFF;
+  --relay-color-0a140e: #FFFFFF;
+  --relay-color-0c1a11: #FFFFFF;
+  --relay-color-0c1a12: #FFFFFF;
+  --relay-color-0d1812: #FFFFFF;
+  --relay-color-0d1911: #FFFFFF;
+  --relay-color-0f1a12: #FFFFFF;
+  --relay-color-101f16: #FFFFFF;
+  --relay-color-102017: #FFFFFF;
+  --relay-color-102018: #FFFFFF;
+  --relay-color-102319: #FFFFFF;
+  --relay-color-102519: #FFFFFF;
+  --relay-color-102b1a: #FFFFFF;
+  --relay-color-111d14: #FFFFFF;
+  --relay-color-14180c: #FFFFFF;
+  --relay-color-173522: #FFFFFF;
+  --relay-color-191b11: #FFFFFF;
+  --relay-color-1a1708: #FFFFFF;
+  --relay-color-1b3523: #FFFFFF;
+  --relay-color-1b3725: #FFFFFF;
+  --relay-color-1e3b29: #D1D5DB;
+  --relay-color-1f3a26: #D1D5DB;
+  --relay-color-203436: #FFFFFF;
+  --relay-color-24452d: #D1D5DB;
+  --relay-color-254332: #D1D5DB;
+  --relay-color-274831: #D1D5DB;
+  --relay-color-2c6e3e: #526B57;
+  --relay-color-31513a: #526B57;
+  --relay-color-315d3b: #D1D5DB;
+  --relay-color-3a6848: #D1D5DB;
+  --relay-color-3b6a49: #D1D5DB;
+  --relay-color-415455: #D1D5DB;
+  --relay-color-4dff7a: #526B57;
+  --relay-color-52765b: #526B57;
+  --relay-color-52785b: #526B57;
+  --relay-color-577c60: #526B57;
+  --relay-color-73927a: #34495E;
+  --relay-color-7de3a0: #526B57;
+  --relay-color-7fae8a: #34495E;
+  --relay-color-83a18d: #34495E;
+  --relay-color-88a58d: #34495E;
+  --relay-color-8cf5a4: #526B57;
+  --relay-color-93ad98: #34495E;
+  --relay-color-97b39c: #202124;
+  --relay-color-9ab5a2: #202124;
+  --relay-color-9fbdac: #202124;
+  --relay-color-a3b9a8: #202124;
+  --relay-color-a4c9a9: #202124;
+  --relay-color-b1c9b8: #202124;
+  --relay-color-b6d2bb: #202124;
+  --relay-color-b8c7c7: #202124;
+  --relay-color-b8d9c1: #202124;
+  --relay-color-c4dfcb: #202124;
+  --relay-color-c9cfb3: #202124;
+  --relay-color-c9f2d2: #202124;
+  --relay-color-d2ceb0: #202124;
+  --relay-color-d5e7d9: #202124;
+  --relay-color-d7b66c: #825500;
+  --relay-color-d9ffe3: #202124;
+  --relay-color-e0f4e4: #202124;
+  --relay-color-e2c578: #825500;
+  --relay-color-e4ffe9: #202124;
+  --relay-color-e69b83: #A32920;
+  --relay-color-e9bb69: #825500;
+  --relay-color-f3e3bf: #825500;
+  --relay-color-ffb6a4: #A32920;
+  --relay-color-ffcc66: #825500;
+  --relay-color-ffd68b: #825500;
+  --relay-color-fff: #202124;
+}
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="light"] a:hover,
+html[data-theme="light"] .commercial [aria-current="page"],
+html[data-theme="light"] .commercial button:hover,
+html[data-theme="light"] .commercial .button:hover,
+html[data-theme="light"] .tools nav a[aria-current] { color: #202124; }
+.relay-theme { display: inline-flex; align-items: center; gap: .4rem; font: inherit; margin-inline-start: auto; }
+.relay-language-menu + .relay-theme { margin-inline-start: 0; }
+.relay-theme select { font: inherit; line-height: 1.5; width: auto; min-height: 44px; max-width: 12rem; margin: 0; padding: .35rem .5rem; border: 1px solid #73927a; border-radius: 0; background: #0a110c; color: #a4c9a9; cursor: pointer; }
+html[data-theme="light"] .relay-theme select { background: #FFFFFF; color: #202124; border-color: #526B57; }
+.relay-theme select:focus-visible { outline: 2px solid #8cf5a4; outline-offset: 3px; }
+html[data-theme="light"] .relay-theme select:focus-visible { outline-color: #526B57; }
+.relay-theme .relay-theme-label { margin: 0; font: inherit; color: inherit; }
+.relay-theme-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 600px) { .relay-theme { gap: .25rem; } }
+@media print { .relay-theme { display: none !important; } }
+
+.relay-preferences { display: inline-flex; align-items: center; gap: .75rem; margin-inline-start: auto; max-width: 100%; direction: ltr; }
+.relay-preferences .relay-language-menu { margin-left: 0; }
+.relay-preferences .relay-theme { margin-inline-start: 0; }
+.relay-theme select { appearance: auto; background-image: none; }
+@media print { .relay-preferences { display: none !important; } }
+/* Keep the full-width navigation inside the RTL viewport. */
+html[dir="rtl"] body > nav.top:has(.relay-preferences) {
+  margin-left: 0;
+  margin-right: calc(50% - 50vw);
+}
+
+.relay-doc-preferences { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-block: 1rem; }
+.relay-doc-preferences .lang { margin: 0; }
+.relay-doc-preferences .relay-theme { margin-inline-start: 0; }
+/* Hide the documentation skip link without extending the RTL scroll area. */
+body:has(.relay-doc-preferences) .skip:not(:focus) {
+  left: 0; top: 0; width: 1px; height: 1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}

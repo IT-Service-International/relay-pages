@@ -1,10 +1,10 @@
 RELAY OPERATING ENVIRONMENT
-Version: 2.3.1
+Version: 2.4.0
 Codename: DESKTOP
 Node: RLY-01
 Platform: Codeberg Pages
 Shell: relay-sh
 Mode: Browser Simulation
 Status: OPERATIONAL
-Release date: 2026-12-05
+Release date: 2026-12-09
 Release notes: https://n0hup.nl/logs/relay.log

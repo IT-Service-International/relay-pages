@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<script src="assets/theme.js?v=2.4.0"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#0a110c" name="theme-color"/>
@@ -24,11 +25,11 @@
 <style>
 :root {
   color-scheme: dark;
-  --bg: #0a110c;
-  --fg: #a4c9a9;
-  --green: #8cf5a4;
-  --muted: #73927a;
-  --border: #274831;
+  --bg: var(--relay-color-0a110c, #0a110c);
+  --fg: var(--relay-color-a4c9a9, #a4c9a9);
+  --green: var(--relay-color-8cf5a4, #8cf5a4);
+  --muted: var(--relay-color-73927a, #73927a);
+  --border: var(--relay-color-274831, #274831);
 }
 * { box-sizing: border-box; }
 body {
@@ -76,7 +77,7 @@ section, header, footer {
   object-fit: cover;
   border-radius: 50%;
   border: 2px solid var(--green);
-  filter: drop-shadow(0 0 12px #2c6e3e);
+  filter: drop-shadow(0 0 12px var(--relay-color-2c6e3e, #2c6e3e));
   margin-top: 20px;
 }
   .site-nav {
@@ -92,8 +93,8 @@ section, header, footer {
 /* RELAY INTERACTIVE TERMINAL */
 
 .terminal-window {
-  background: #050b07;
-  border: 1px solid #315d3b;
+  background: var(--relay-color-050b07, #050b07);
+  border: 1px solid var(--relay-color-315d3b, #315d3b);
   border-radius: 8px;
   box-shadow: 0 0 22px rgba(55, 170, 80, 0.12);
   padding: 16px;
@@ -104,9 +105,9 @@ section, header, footer {
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  color: #8cf5a4;
+  color: var(--relay-color-8cf5a4, #8cf5a4);
   font-size: 12px;
-  border-bottom: 1px solid #274831;
+  border-bottom: 1px solid var(--relay-color-274831, #274831);
   padding-bottom: 12px;
   margin-bottom: 14px;
 }
@@ -121,16 +122,16 @@ section, header, footer {
 
 .terminal-line {
   white-space: pre-wrap;
-  color: #a4c9a9;
+  color: var(--relay-color-a4c9a9, #a4c9a9);
   margin-bottom: 8px;
 }
 
 .terminal-line.command {
-  color: #8cf5a4;
+  color: var(--relay-color-8cf5a4, #8cf5a4);
 }
 
 .terminal-line.error {
-  color: #e69b83;
+  color: var(--relay-color-e69b83, #e69b83);
 }
 
 .terminal-form {
@@ -141,7 +142,7 @@ section, header, footer {
 }
 
 .terminal-form label {
-  color: #8cf5a4;
+  color: var(--relay-color-8cf5a4, #8cf5a4);
   font-size: 13px;
   white-space: nowrap;
 }
@@ -152,26 +153,26 @@ section, header, footer {
   background: transparent;
   border: none;
   outline: none;
-  color: #a4c9a9;
+  color: var(--relay-color-a4c9a9, #a4c9a9);
   font: inherit;
   font-size: 13px;
-  caret-color: #8cf5a4;
+  caret-color: var(--relay-color-8cf5a4, #8cf5a4);
 }
 
 .terminal-form:focus-within {
-  outline: 1px solid #315d3b;
+  outline: 1px solid var(--relay-color-315d3b, #315d3b);
   outline-offset: 5px;
 }
 
 .terminal-hint {
-  color: #73927a;
+  color: var(--relay-color-73927a, #73927a);
   font-size: 11px;
   margin: 14px 0 0;
 }
 
   
 </style>
-<link href="assets/relay.css" rel="stylesheet"/>
+<link href="assets/relay.css?v=2.4.0" rel="stylesheet"/>
 <style>
 /* RELAY shared top menu (inlined from assets/relay-nav.css so the page does not depend on that file) */
 /* RELAY / n0hup — shared top menu.
@@ -186,18 +187,18 @@ body > nav.top {
   margin: 0 0 0 calc(50% - 50vw);   /* full width even inside a max-width body */
   display: flex; flex-wrap: wrap; gap: .2rem 1.2rem;
   padding: .7rem 1.25rem;
-  background: #0a110c;
-  border-bottom: 1px solid #1f3a26;
+  background: var(--relay-color-0a110c, #0a110c);
+  border-bottom: 1px solid var(--relay-color-1f3a26, #1f3a26);
   font: .85rem/1.65 ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
   letter-spacing: normal; text-align: left;
 }
 body > nav.top a {
   margin: 0; padding: 0; font: inherit;
-  color: #7fae8a; text-decoration: none;
+  color: var(--relay-color-7fae8a, #7fae8a); text-decoration: none;
 }
 body > nav.top a:hover,
-body > nav.top a[aria-current="page"] { color: #4dff7a; text-decoration: none; }
-body > nav.top a:focus-visible { outline: 2px solid #4dff7a; outline-offset: 3px; }
+body > nav.top a[aria-current="page"] { color: var(--relay-color-4dff7a, #4dff7a); text-decoration: none; }
+body > nav.top a:focus-visible { outline: 2px solid var(--relay-color-4dff7a, #4dff7a); outline-offset: 3px; }
 
 /* Pages built on relay.css (or similar inline styles) have top padding on the body element;
    remove it so the menu sits flush with the top of the window, like operator.html. */
@@ -206,9 +207,10 @@ body.nav-flush > nav.top { margin-bottom: 2rem; }
 
 @media print { body > nav.top { display: none; } }
 </style>
-<link rel="stylesheet" href="assets/i18n.css?v=full4"/>
-<script defer src="assets/i18n.js?v=2.2.4"></script>
-<link rel="stylesheet" href="/assets/relay-nav-v2.css?v=2.2.4"></head>
+<link rel="stylesheet" href="assets/i18n.css?v=2.4.0"/>
+<script defer src="assets/i18n.js?v=2.4.0"></script>
+<link rel="stylesheet" href="/assets/relay-nav-v2.css?v=2.4.0"><link rel="stylesheet" href="assets/theme.css?v=2.4.0"/>
+</head>
 <body class="nav-flush">
 <nav class="top relay-nav" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;:&quot;teb814be3ca3b&quot;}">
 <a href="/" aria-current="page"><span data-i18n="t36e65c39f83b">HOME</span></a>

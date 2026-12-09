@@ -1968,6 +1968,9 @@
     "standards_all_note_title": "Standards / Version 2.3.0",
     "standards_all_note_intro": "Alle sieben Sprachfassungen enthalten je 27 Dokumente, insgesamt 189 PDFs. Arabisch nutzt RTL. Redaktionelle und vollständige visuelle Prüfung stehen noch aus.",
     "standards_stable_note_title": "RSC v1.1.0 / Stabile Version",
-    "standards_stable_note_intro": "Der Eigentümer genehmigte RSC v1.1.0 am 2026-12-06. Sieben Sprachfassungen und 189 PDFs sind verfügbar. GitHub und Codeberg sind synchronisiert."
+    "standards_stable_note_intro": "Der Eigentümer genehmigte RSC v1.1.0 am 2026-12-06. Sieben Sprachfassungen und 189 PDFs sind verfügbar. GitHub und Codeberg sind synchronisiert.",
+    "theme_release_title": "Designs / Version 2.4.0",
+    "theme_release_intro": "Wählen Sie Automatisch, Hell oder Dunkel neben der Sprachauswahl. Automatisch folgt den Geräteeinstellungen. Ihre gespeicherte Auswahl gilt für die Website und die Dokumentation.",
+    "theme_release_behavior": "Für neue Besucher gilt Automatisch. Hell und Dunkel haben Vorrang vor der Geräteeinstellung. Ohne Browserspeicher gilt die Auswahl nur auf der aktuellen Seite. Ohne JavaScript bleibt die Website dunkel."
   }
 }

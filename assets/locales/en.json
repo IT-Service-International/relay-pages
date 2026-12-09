@@ -1968,6 +1968,9 @@
     "standards_all_note_title": "Standards / Release 2.3.0",
     "standards_all_note_intro": "All seven language editions are complete: 27 documents per language, 189 PDF editions. Arabic uses right-to-left layout. Editorial and full visual review remain pending.",
     "standards_stable_note_title": "RSC v1.1.0 / Stable Release",
-    "standards_stable_note_intro": "The owner approved RSC v1.1.0 on 2026-12-06. All seven language editions and 189 PDFs are available. The stable release is mirrored on GitHub and Codeberg."
+    "standards_stable_note_intro": "The owner approved RSC v1.1.0 on 2026-12-06. All seven language editions and 189 PDFs are available. The stable release is mirrored on GitHub and Codeberg.",
+    "theme_release_title": "Themes / Release 2.4.0",
+    "theme_release_intro": "Choose Auto, Light or Dark beside the language control. Auto follows your device settings. Your saved choice applies across the website and documentation.",
+    "theme_release_behavior": "Auto is the default for new visitors. Light and Dark override the device setting. Without browser storage, your choice lasts for the current page. Without JavaScript, the site remains dark."
   }
 }

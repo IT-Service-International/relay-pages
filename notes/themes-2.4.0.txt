@@ -1,0 +1,6 @@
+RELAY 2.4.0 / THEMES
+2026-12-09
+
+Choose Auto, Light or Dark beside the language control. Auto follows your device settings. Your saved choice applies across the website and documentation.
+
+Auto is the default for new visitors. Light and Dark override the device setting. Without browser storage, your choice lasts for the current page. Without JavaScript, the site remains dark.

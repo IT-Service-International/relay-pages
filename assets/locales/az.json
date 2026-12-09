@@ -1968,6 +1968,9 @@
     "standards_all_note_title": "Standartlar / Buraxılış 2.3.0",
     "standards_all_note_intro": "Yeddi dilin hər birində 27 sənəd, cəmi 189 PDF mövcuddur. Ərəb dili RTL istifadə edir. Redaksiya və tam vizual yoxlama gözlənilir.",
     "standards_stable_note_title": "RSC v1.1.0 / Sabit buraxılış",
-    "standards_stable_note_intro": "Sahib RSC v1.1.0 versiyasını 2026-12-06 tarixində təsdiqləyib. Yeddi dil və 189 PDF mövcuddur. GitHub və Codeberg sinxronlaşdırılıb."
+    "standards_stable_note_intro": "Sahib RSC v1.1.0 versiyasını 2026-12-06 tarixində təsdiqləyib. Yeddi dil və 189 PDF mövcuddur. GitHub və Codeberg sinxronlaşdırılıb.",
+    "theme_release_title": "Mövzular / Versiya 2.4.0",
+    "theme_release_intro": "Dil seçiminin yanında Avtomatik, Açıq və ya Tünd seçin. Avtomatik cihaz parametrlərinə uyğunlaşır. Saxlanmış seçiminiz sayt və sənədlər üçün tətbiq olunur.",
+    "theme_release_behavior": "Yeni ziyarətçilər üçün Avtomatik seçilir. Açıq və Tünd cihaz parametrindən üstündür. Brauzer yaddaşı olmadıqda seçim yalnız cari səhifədə qalır. JavaScript olmadıqda sayt tünd qalır."
   }
 }

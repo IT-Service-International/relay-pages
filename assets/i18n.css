@@ -1,9 +1,9 @@
 /* Shared locale UI and safe full-page RTL. Existing page styling stays intact. */
 .relay-language[hidden] { display: none; }
-.relay-language { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; padding:.75rem; margin:0 0 1.5rem; border:1px solid #31513a; background:#0a110c; color:#b8d9c1; direction:ltr; text-align:start; font:.85rem/1.6 ui-monospace,monospace; }
-.relay-language button { min-width:44px; min-height:44px; margin:0; padding:.4rem .65rem; border:1px solid #577c60; border-radius:0; background:#0a110c; color:#c4dfcb; font:inherit; cursor:pointer; }
-.relay-language button[aria-pressed="true"] { color:#0a110c; background:#4dff7a; border-color:#4dff7a; }
-.relay-language button:focus-visible { outline:2px solid #d9ffe3; outline-offset:3px; }
+.relay-language { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; padding:.75rem; margin:0 0 1.5rem; border:1px solid var(--relay-color-31513a, #31513a); background:var(--relay-color-0a110c, #0a110c); color:var(--relay-color-b8d9c1, #b8d9c1); direction:ltr; text-align:start; font:.85rem/1.6 ui-monospace,monospace; }
+.relay-language button { min-width:44px; min-height:44px; margin:0; padding:.4rem .65rem; border:1px solid var(--relay-color-577c60, #577c60); border-radius:0; background:var(--relay-color-0a110c, #0a110c); color:var(--relay-color-c4dfcb, #c4dfcb); font:inherit; cursor:pointer; }
+.relay-language button[aria-pressed="true"] { color:var(--relay-color-0a110c, #0a110c); background:var(--relay-color-4dff7a, #4dff7a); border-color:var(--relay-color-4dff7a, #4dff7a); }
+.relay-language button:focus-visible { outline:2px solid var(--relay-color-d9ffe3, #d9ffe3); outline-offset:3px; }
 .relay-language-status { flex-basis:100%; margin:.25rem 0 0; overflow-wrap:anywhere; }
 [data-i18n], [data-i18n-fixed] { unicode-bidi:isolate; }
 [data-i18n] { overflow-wrap:anywhere; }
@@ -13,7 +13,7 @@ html[dir="rtl"] body { direction:rtl; }
 html[dir="rtl"] :is(p,h1,h2,h3,h4,li,dt,dd,th,td,label) { text-align:start; }
 html[dir="rtl"] :is(h1,h2,h3,h4,.eyebrow,.kicker,nav.top a) { letter-spacing:normal; }
 html[dir="rtl"] body > nav.top { direction:rtl; text-align:right; }
-html[dir="rtl"] :is(.note,.release-note) { border-left:0; border-right:2px solid #d7b66c; }
+html[dir="rtl"] :is(.note,.release-note) { border-left:0; border-right:2px solid var(--relay-color-d7b66c, #d7b66c); }
 /* Logical page order may mirror, but technical islands never do. */
 pre,code,kbd,samp,.prompt,.consolebar,.terminal-window,.terminal-output,.terminal-form,
 #terminal-input,[data-i18n-ltr] { direction:ltr; unicode-bidi:isolate; text-align:left !important; }
@@ -56,11 +56,11 @@ html[dir="rtl"] body > nav.top:has(.relay-language-menu) {
   list-style: none;
   cursor: pointer;
   padding: 0 .5rem;
-  border: 1px solid #31513a;
+  border: 1px solid var(--relay-color-31513a, #31513a);
   white-space: nowrap;
 }
 .relay-language-menu summary::-webkit-details-marker { display: none; }
-.relay-language-menu summary:focus-visible { outline: 2px solid #d9ffe3; }
+.relay-language-menu summary:focus-visible { outline: 2px solid var(--relay-color-d9ffe3, #d9ffe3); }
 .relay-language-menu .relay-language {
   position: absolute;
   right: 0;
@@ -73,14 +73,14 @@ html[dir="rtl"] body > nav.top:has(.relay-language-menu) {
 .relay-language-menu button { text-align: start; }
 .commercial .relay-language-menu button {
   padding: .4rem .65rem;
-  border-color: #577c60;
-  background: #0a110c;
-  color: #c4dfcb;
+  border-color: var(--relay-color-577c60, #577c60);
+  background: var(--relay-color-0a110c, #0a110c);
+  color: var(--relay-color-c4dfcb, #c4dfcb);
 }
 .commercial .relay-language-menu button[aria-pressed="true"] {
-  color: #0a110c;
-  background: #4dff7a;
-  border-color: #4dff7a;
+  color: var(--relay-color-0a110c, #0a110c);
+  background: var(--relay-color-4dff7a, #4dff7a);
+  border-color: var(--relay-color-4dff7a, #4dff7a);
 }
 
 /* Use Team's content grid and flush navigation on interior pages. */

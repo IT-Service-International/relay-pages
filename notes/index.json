@@ -1,6 +1,11 @@
 {
-  "version": "2.3.1",
+  "version": "2.4.0",
   "notes": [
+    {
+      "name": "themes-2.4.0.txt",
+      "title": "Themes / Release 2.4.0",
+      "url": "themes-2.4.0.txt"
+    },
     {
       "name": "standards-2.3.1.html",
       "title": "RSC v1.1.0 / Stable Release",

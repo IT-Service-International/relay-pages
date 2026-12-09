@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script src="../assets/theme.js?v=2.4.0"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a110c">
@@ -20,7 +21,7 @@
 <meta name="twitter:description" content="CR0N (RLY-07), Systems Engineer, Microsoft Infrastructure at RELAY." data-i18n-attrs="{&quot;content&quot;:&quot;t9c5e0b0d19f8&quot;}">
 <meta name="twitter:image" content="https://n0hup.nl/assets/og-relay.png">
 <meta name="description" content="CR0N (RLY-07), Systems Engineer, Microsoft Infrastructure at RELAY." data-i18n-attrs="{&quot;content&quot;:&quot;t9c5e0b0d19f8&quot;}">
-<link rel="stylesheet" href="../assets/relay-sales.css">
+<link rel="stylesheet" href="../assets/relay-sales.css?v=2.4.0">
 <style>
 /* RELAY shared top menu (inlined from assets/relay-nav.css so the page does not depend on that file) */
 /* RELAY / n0hup — shared top menu.
@@ -35,18 +36,18 @@ body > nav.top {
   margin: 0 0 0 calc(50% - 50vw);   /* full width even inside a max-width body */
   display: flex; flex-wrap: wrap; gap: .2rem 1.2rem;
   padding: .7rem 1.25rem;
-  background: #0a110c;
-  border-bottom: 1px solid #1f3a26;
+  background: var(--relay-color-0a110c, #0a110c);
+  border-bottom: 1px solid var(--relay-color-1f3a26, #1f3a26);
   font: .85rem/1.65 ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
   letter-spacing: normal; text-align: left;
 }
 body > nav.top a {
   margin: 0; padding: 0; font: inherit;
-  color: #7fae8a; text-decoration: none;
+  color: var(--relay-color-7fae8a, #7fae8a); text-decoration: none;
 }
 body > nav.top a:hover,
-body > nav.top a[aria-current="page"] { color: #4dff7a; text-decoration: none; }
-body > nav.top a:focus-visible { outline: 2px solid #4dff7a; outline-offset: 3px; }
+body > nav.top a[aria-current="page"] { color: var(--relay-color-4dff7a, #4dff7a); text-decoration: none; }
+body > nav.top a:focus-visible { outline: 2px solid var(--relay-color-4dff7a, #4dff7a); outline-offset: 3px; }
 
 /* Pages built on relay.css (or similar inline styles) have top padding on the body element;
    remove it so the menu sits flush with the top of the window, like operator.html. */
@@ -55,9 +56,10 @@ body.nav-flush > nav.top { margin-bottom: 2rem; }
 
 @media print { body > nav.top { display: none; } }
 </style>
-<link rel="stylesheet" href="../assets/i18n.css?v=full4"/>
-<script defer src="../assets/i18n.js?v=2.2.4"></script>
-<link rel="stylesheet" href="/assets/relay-nav-v2.css?v=2.2.4"></head>
+<link rel="stylesheet" href="../assets/i18n.css?v=2.4.0"/>
+<script defer src="../assets/i18n.js?v=2.4.0"></script>
+<link rel="stylesheet" href="/assets/relay-nav-v2.css?v=2.4.0"><link rel="stylesheet" href="../assets/theme.css?v=2.4.0"/>
+</head>
 <body class="relay-interior">
 <a class="skip" href="#main"><span data-i18n="tac576a66d456">Skip to content</span></a>
 <nav class="top relay-nav" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;:&quot;teb814be3ca3b&quot;}">

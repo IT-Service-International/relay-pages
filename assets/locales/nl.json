@@ -1968,6 +1968,9 @@
     "standards_all_note_title": "Normen / Release 2.3.0",
     "standards_all_note_intro": "Alle zeven taalversies bevatten elk 27 documenten, in totaal 189 PDF-versies. Arabisch gebruikt RTL. Redactionele en volledige visuele controle staan nog open.",
     "standards_stable_note_title": "RSC v1.1.0 / Stabiele release",
-    "standards_stable_note_intro": "De eigenaar keurde RSC v1.1.0 op 2026-12-06 goed. Zeven taalversies en 189 PDFs zijn beschikbaar. GitHub en Codeberg zijn gesynchroniseerd."
+    "standards_stable_note_intro": "De eigenaar keurde RSC v1.1.0 op 2026-12-06 goed. Zeven taalversies en 189 PDFs zijn beschikbaar. GitHub en Codeberg zijn gesynchroniseerd.",
+    "theme_release_title": "Thema’s / Versie 2.4.0",
+    "theme_release_intro": "Kies Automatisch, Licht of Donker naast de taalkeuze. Automatisch volgt de apparaatinstellingen. Uw opgeslagen keuze geldt voor de website en de documentatie.",
+    "theme_release_behavior": "Nieuwe bezoekers starten met Automatisch. Licht en Donker hebben voorrang op de apparaatinstelling. Zonder browseropslag geldt de keuze alleen op de huidige pagina. Zonder JavaScript blijft de website donker."
   }
 }
