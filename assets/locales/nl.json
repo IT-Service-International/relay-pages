@@ -1973,6 +1973,8 @@
     "theme_release_intro": "Kies Automatisch, Licht of Donker naast de taalkeuze. Automatisch volgt de apparaatinstellingen. Uw opgeslagen keuze geldt voor de website en de documentatie.",
     "theme_release_behavior": "Nieuwe bezoekers starten met Automatisch. Licht en Donker hebben voorrang op de apparaatinstelling. Zonder browseropslag geldt de keuze alleen op de huidige pagina. Zonder JavaScript blijft de website donker.",
     "theme_cache_title": "Themacache / Versie 2.4.1",
-    "theme_cache_intro": "Alle lokale stylesheets gebruiken nu URL’s met een versie, ook voor documentatie en netwerktools. Terugkerende bezoekers ontvangen de bijgewerkte themastijlen."
+    "theme_cache_intro": "Alle lokale stylesheets gebruiken nu URL’s met een versie, ook voor documentatie en netwerktools. Terugkerende bezoekers ontvangen de bijgewerkte themastijlen.",
+    "light_emblem_title": "Licht embleem / Versie 2.4.2",
+    "light_emblem_intro": "Het lichte thema gebruikt nu de goedgekeurde gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het donkere thema behoudt het oorspronkelijke embleem. Automatisch kiest het embleem bij het thema."
   }
 }

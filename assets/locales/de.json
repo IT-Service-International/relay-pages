@@ -1973,6 +1973,8 @@
     "theme_release_intro": "Wählen Sie Automatisch, Hell oder Dunkel neben der Sprachauswahl. Automatisch folgt den Geräteeinstellungen. Ihre gespeicherte Auswahl gilt für die Website und die Dokumentation.",
     "theme_release_behavior": "Für neue Besucher gilt Automatisch. Hell und Dunkel haben Vorrang vor der Geräteeinstellung. Ohne Browserspeicher gilt die Auswahl nur auf der aktuellen Seite. Ohne JavaScript bleibt die Website dunkel.",
     "theme_cache_title": "Design-Cache / Version 2.4.1",
-    "theme_cache_intro": "Alle lokalen Stylesheets verwenden jetzt versionierte URLs, auch für Dokumentation und Netzwerktools. Wiederkehrende Besucher erhalten die aktualisierten Designstile."
+    "theme_cache_intro": "Alle lokalen Stylesheets verwenden jetzt versionierte URLs, auch für Dokumentation und Netzwerktools. Wiederkehrende Besucher erhalten die aktualisierten Designstile.",
+    "light_emblem_title": "Helles Emblem / Version 2.4.2",
+    "light_emblem_intro": "Das helle Design verwendet jetzt das freigegebene Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Das dunkle Design behält das bisherige Emblem. Automatisch wählt das passende Emblem zum Design."
   }
 }

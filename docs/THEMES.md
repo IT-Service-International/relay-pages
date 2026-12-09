@@ -1,6 +1,6 @@
 # Website themes
 
-Release: 2.4.1, 2026-12-09.
+Release: 2.4.2, 2026-12-09.
 
 The website supports Auto, Light and Dark. Auto is the default and follows the device colour scheme. A manual choice overrides the device setting. The browser stores the mode under `relay.theme.v1` in localStorage. Preferences apply to one origin, not across domains or devices.
 
@@ -32,3 +32,7 @@ Do not publish an export that removes the shared theme assets. Integrate these r
 Run `python3 tools/check_site_release.py` before every site release. It checks version agreement, the release log, the Notes index, release-note files, translations, sitemap and theme imports on all public HTML pages.
 
 After pushing, compare the live version, log, Notes index, release note and theme assets with the committed files. Confirm the Codeberg pages branch and the GitHub and GitVerse main mirrors have the same commit. Do not overwrite mirror-only changes or force-push.
+
+## Homepage emblem
+
+The homepage shows assets/avatar-light-2.4.2.png in Light mode and the unchanged assets/avatar.webp in Dark mode. Auto follows the resolved theme. CSS controls visibility, so no separate logo preference is stored. The light image keeps its terminal prompt and uses no glow. Its outer white margin is cropped through background sizing; the source artwork remains unchanged.

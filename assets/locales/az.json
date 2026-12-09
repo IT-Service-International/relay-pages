@@ -1973,6 +1973,8 @@
     "theme_release_intro": "Dil seçiminin yanında Avtomatik, Açıq və ya Tünd seçin. Avtomatik cihaz parametrlərinə uyğunlaşır. Saxlanmış seçiminiz sayt və sənədlər üçün tətbiq olunur.",
     "theme_release_behavior": "Yeni ziyarətçilər üçün Avtomatik seçilir. Açıq və Tünd cihaz parametrindən üstündür. Brauzer yaddaşı olmadıqda seçim yalnız cari səhifədə qalır. JavaScript olmadıqda sayt tünd qalır.",
     "theme_cache_title": "Mövzu keşi / Versiya 2.4.1",
-    "theme_cache_intro": "Sənədlər və şəbəkə alətləri daxil olmaqla bütün yerli üslub faylları indi versiyalı URL-lərdən istifadə edir. Yenidən gələn ziyarətçilər yenilənmiş mövzu üslublarını alırlar."
+    "theme_cache_intro": "Sənədlər və şəbəkə alətləri daxil olmaqla bütün yerli üslub faylları indi versiyalı URL-lərdən istifadə edir. Yenidən gələn ziyarətçilər yenilənmiş mövzu üslublarını alırlar.",
+    "light_emblem_title": "Açıq emblem / Versiya 2.4.2",
+    "light_emblem_intro": "Açıq mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan təsdiqlənmiş qravüradan istifadə edir. Tünd mövzuda əvvəlki emblem saxlanılır. Avtomatik mövzuya uyğun emblemi seçir."
   }
 }

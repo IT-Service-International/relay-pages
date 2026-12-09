@@ -1,6 +1,11 @@
 {
-  "version": "2.4.1",
+  "version": "2.4.2",
   "notes": [
+    {
+      "name": "themes-2.4.2.txt",
+      "title": "Light emblem / Release 2.4.2",
+      "url": "themes-2.4.2.txt"
+    },
     {
       "name": "themes-2.4.1.txt",
       "title": "Theme cache fix / Release 2.4.1",

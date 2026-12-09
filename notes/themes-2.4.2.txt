@@ -1,0 +1,4 @@
+RELAY 2.4.2 / LIGHT EMBLEM
+2026-12-09
+
+The light theme now uses the approved engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The dark theme keeps its original emblem. Auto selects the matching emblem with the theme.

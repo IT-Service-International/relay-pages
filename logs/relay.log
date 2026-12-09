@@ -72,5 +72,7 @@
 
 2026-12-09 | RELEASE| RELAY 2.4.1 - Version all local stylesheet URLs, including documentation and network tools, so returning visitors receive the new theme styles.
 
+2026-12-09 | RELEASE| RELAY 2.4.2 - Add the approved engraved light-theme emblem with terminal prompt; preserve the original dark-theme emblem and switch automatically with the theme.
+
 # STATUS: OPERATIONAL
 # EOF
