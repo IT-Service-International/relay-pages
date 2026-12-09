@@ -1,6 +1,11 @@
 {
-  "version": "2.4.4",
+  "version": "2.4.5",
   "notes": [
+    {
+      "name": "references-2.4.5.txt",
+      "title": "Reference links / Release 2.4.5",
+      "url": "references-2.4.5.txt"
+    },
     {
       "name": "themes-2.4.4.txt",
       "title": "Neon emblem / Release 2.4.4",

@@ -1,5 +1,5 @@
 RELAY OPERATING ENVIRONMENT
-Version: 2.4.4
+Version: 2.4.5
 Codename: DESKTOP
 Node: RLY-01
 Platform: Codeberg Pages

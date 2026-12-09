@@ -1979,6 +1979,8 @@
     "dark_emblem_title": "Donker embleem / Versie 2.4.3",
     "dark_emblem_intro": "Het donkere thema gebruikt nu een scherpe gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het gloei-effect is verwijderd. Het lichte embleem blijft ongewijzigd.",
     "neon_emblem_title": "Neonembleem / Versie 2.4.4",
-    "neon_emblem_intro": "Het donkere embleem heeft nu twee dunne neonringen, verlichte wolken en een zacht verlichte linkerrand van de maan. Het goedgekeurde lichte embleem blijft ongewijzigd."
+    "neon_emblem_intro": "Het donkere embleem heeft nu twee dunne neonringen, verlichte wolken en een zacht verlichte linkerrand van de maan. Het goedgekeurde lichte embleem blijft ongewijzigd.",
+    "reference_links_title": "Verwijzingen naar normen / Versie 2.4.5",
+    "reference_links_intro": "RFC- en interne RSC-verwijzingen linken nu naar de documenten in het portaal en de actuele PDFs. RSC-links volgen de documenttaal."
   }
 }

@@ -1,0 +1,4 @@
+RELAY 2.4.5 / REFERENCE LINKS
+2026-12-09
+
+RFC and internal RSC references now link to their source documents in the documentation portal and current PDF editions. RSC links follow the document language.

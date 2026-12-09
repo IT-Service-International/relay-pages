@@ -1,6 +1,6 @@
 # Website themes
 
-Release: 2.4.4, 2026-12-09.
+Release: 2.4.5, 2026-12-09.
 
 The website supports Auto, Light and Dark. Auto is the default and follows the device colour scheme. A manual choice overrides the device setting. The browser stores the mode under `relay.theme.v1` in localStorage. Preferences apply to one origin, not across domains or devices.
 
@@ -39,4 +39,4 @@ The homepage shows assets/avatar-light-2.4.2.png in Light mode and assets/avatar
 
 ## Approved brand collection
 
-The /brand/v1.0/ catalog contains six original emblems and twelve static or animated RELAY_ compositions. Brand Book and RSC-004 revision 1.2 document theme selection, print use, supplementary illustrations and reduced-motion behavior. The standalone gallery does not use the website navigation or theme selector.
+The /brand/v1.0/ catalog contains six original emblems and twelve static or animated RELAY_ compositions. Brand Book and [RSC-004](https://n0hup.nl/docs/standards/articles/standards--RSC-004-typography-colors.html) revision 1.2 document theme selection, print use, supplementary illustrations and reduced-motion behavior. The standalone gallery does not use the website navigation or theme selector.

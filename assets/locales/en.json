@@ -1979,6 +1979,8 @@
     "dark_emblem_title": "Dark emblem / Release 2.4.3",
     "dark_emblem_intro": "The dark theme now uses a crisp engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The glow is removed. The light emblem is unchanged.",
     "neon_emblem_title": "Neon emblem / Release 2.4.4",
-    "neon_emblem_intro": "The dark emblem now has two thin neon rings, illuminated clouds and a softly lit left edge of the moon. The approved light emblem is unchanged."
+    "neon_emblem_intro": "The dark emblem now has two thin neon rings, illuminated clouds and a softly lit left edge of the moon. The approved light emblem is unchanged.",
+    "reference_links_title": "Reference links / Release 2.4.5",
+    "reference_links_intro": "RFC and internal RSC references now link to their source documents in the documentation portal and current PDF editions. RSC links follow the document language."
   }
 }

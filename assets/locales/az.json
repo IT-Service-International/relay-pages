@@ -1979,6 +1979,8 @@
     "dark_emblem_title": "Tünd emblem / Versiya 2.4.3",
     "dark_emblem_intro": "Tünd mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan aydın qravüradan istifadə edir. Parıltı effekti silinib. Açıq emblem dəyişməyib.",
     "neon_emblem_title": "Neon emblem / Versiya 2.4.4",
-    "neon_emblem_intro": "Tünd emblemdə indi iki nazik neon halqa, işıqlandırılmış buludlar və ayın sol kənarında yumşaq işıq var. Təsdiqlənmiş açıq emblem dəyişməyib."
+    "neon_emblem_intro": "Tünd emblemdə indi iki nazik neon halqa, işıqlandırılmış buludlar və ayın sol kənarında yumşaq işıq var. Təsdiqlənmiş açıq emblem dəyişməyib.",
+    "reference_links_title": "Standart keçidləri / Versiya 2.4.5",
+    "reference_links_intro": "RFC və daxili RSC istinadları indi sənəd portalında və aktual PDF versiyalarında mənbə sənədlərə keçid verir. RSC keçidləri sənədin dilinə uyğundur."
   }
 }

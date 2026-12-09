@@ -1979,6 +1979,8 @@
     "dark_emblem_title": "Dunkles Emblem / Version 2.4.3",
     "dark_emblem_intro": "Das dunkle Design verwendet jetzt ein scharfes Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Der Leuchteffekt wurde entfernt. Das helle Emblem bleibt unverändert.",
     "neon_emblem_title": "Neon-Emblem / Version 2.4.4",
-    "neon_emblem_intro": "Das dunkle Emblem hat jetzt zwei dünne Neonringe, beleuchtete Wolken und einen sanft beleuchteten linken Mondrand. Das freigegebene helle Emblem bleibt unverändert."
+    "neon_emblem_intro": "Das dunkle Emblem hat jetzt zwei dünne Neonringe, beleuchtete Wolken und einen sanft beleuchteten linken Mondrand. Das freigegebene helle Emblem bleibt unverändert.",
+    "reference_links_title": "Standardverweise / Version 2.4.5",
+    "reference_links_intro": "RFC- und interne RSC-Verweise führen nun im Dokumentationsportal und in aktuellen PDFs zu den Quelldokumenten. RSC-Links folgen der Dokumentsprache."
   }
 }
