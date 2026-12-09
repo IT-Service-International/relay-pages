@@ -1,0 +1,4 @@
+RELAY 2.4.3 / DARK EMBLEM
+2026-12-09
+
+The dark theme now uses a crisp engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The glow is removed. The light emblem is unchanged.

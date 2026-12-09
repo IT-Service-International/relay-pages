@@ -1975,6 +1975,8 @@
     "theme_cache_title": "Design-Cache / Version 2.4.1",
     "theme_cache_intro": "Alle lokalen Stylesheets verwenden jetzt versionierte URLs, auch für Dokumentation und Netzwerktools. Wiederkehrende Besucher erhalten die aktualisierten Designstile.",
     "light_emblem_title": "Helles Emblem / Version 2.4.2",
-    "light_emblem_intro": "Das helle Design verwendet jetzt das freigegebene Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Das dunkle Design behält das bisherige Emblem. Automatisch wählt das passende Emblem zum Design."
+    "light_emblem_intro": "Das helle Design verwendet jetzt das freigegebene Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Das dunkle Design behält das bisherige Emblem. Automatisch wählt das passende Emblem zum Design.",
+    "dark_emblem_title": "Dunkles Emblem / Version 2.4.3",
+    "dark_emblem_intro": "Das dunkle Design verwendet jetzt ein scharfes Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Der Leuchteffekt wurde entfernt. Das helle Emblem bleibt unverändert."
   }
 }

@@ -1975,6 +1975,8 @@
     "theme_cache_title": "Mövzu keşi / Versiya 2.4.1",
     "theme_cache_intro": "Sənədlər və şəbəkə alətləri daxil olmaqla bütün yerli üslub faylları indi versiyalı URL-lərdən istifadə edir. Yenidən gələn ziyarətçilər yenilənmiş mövzu üslublarını alırlar.",
     "light_emblem_title": "Açıq emblem / Versiya 2.4.2",
-    "light_emblem_intro": "Açıq mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan təsdiqlənmiş qravüradan istifadə edir. Tünd mövzuda əvvəlki emblem saxlanılır. Avtomatik mövzuya uyğun emblemi seçir."
+    "light_emblem_intro": "Açıq mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan təsdiqlənmiş qravüradan istifadə edir. Tünd mövzuda əvvəlki emblem saxlanılır. Avtomatik mövzuya uyğun emblemi seçir.",
+    "dark_emblem_title": "Tünd emblem / Versiya 2.4.3",
+    "dark_emblem_intro": "Tünd mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan aydın qravüradan istifadə edir. Parıltı effekti silinib. Açıq emblem dəyişməyib."
   }
 }

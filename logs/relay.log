@@ -74,5 +74,7 @@
 
 2026-12-09 | RELEASE| RELAY 2.4.2 - Add the approved engraved light-theme emblem with terminal prompt; preserve the original dark-theme emblem and switch automatically with the theme.
 
+2026-12-09 | RELEASE| RELAY 2.4.3 - Replace the dark-theme emblem with the approved crisp engraving and terminal prompt; remove glow and preserve the light-theme emblem.
+
 # STATUS: OPERATIONAL
 # EOF

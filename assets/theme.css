@@ -129,3 +129,12 @@ html[data-theme="light"] .avatar-light {
   box-shadow: none;
   filter: none;
 }
+
+/* Matching engraved dark emblem, without the former glow. */
+.avatar-dark {
+  background: #0A110C url("avatar-dark-2.4.3.png") center / 134% no-repeat;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: none;
+  filter: none;
+}

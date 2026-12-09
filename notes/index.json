@@ -1,6 +1,11 @@
 {
-  "version": "2.4.2",
+  "version": "2.4.3",
   "notes": [
+    {
+      "name": "themes-2.4.3.txt",
+      "title": "Dark emblem / Release 2.4.3",
+      "url": "themes-2.4.3.txt"
+    },
     {
       "name": "themes-2.4.2.txt",
       "title": "Light emblem / Release 2.4.2",

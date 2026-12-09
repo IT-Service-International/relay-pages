@@ -1975,6 +1975,8 @@
     "theme_cache_title": "Themacache / Versie 2.4.1",
     "theme_cache_intro": "Alle lokale stylesheets gebruiken nu URL’s met een versie, ook voor documentatie en netwerktools. Terugkerende bezoekers ontvangen de bijgewerkte themastijlen.",
     "light_emblem_title": "Licht embleem / Versie 2.4.2",
-    "light_emblem_intro": "Het lichte thema gebruikt nu de goedgekeurde gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het donkere thema behoudt het oorspronkelijke embleem. Automatisch kiest het embleem bij het thema."
+    "light_emblem_intro": "Het lichte thema gebruikt nu de goedgekeurde gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het donkere thema behoudt het oorspronkelijke embleem. Automatisch kiest het embleem bij het thema.",
+    "dark_emblem_title": "Donker embleem / Versie 2.4.3",
+    "dark_emblem_intro": "Het donkere thema gebruikt nu een scherpe gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het gloei-effect is verwijderd. Het lichte embleem blijft ongewijzigd."
   }
 }

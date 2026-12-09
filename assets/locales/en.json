@@ -1975,6 +1975,8 @@
     "theme_cache_title": "Theme cache fix / Release 2.4.1",
     "theme_cache_intro": "All local stylesheets now use versioned URLs, including documentation and network tools. Returning visitors receive the updated theme styles.",
     "light_emblem_title": "Light emblem / Release 2.4.2",
-    "light_emblem_intro": "The light theme now uses the approved engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The dark theme keeps its original emblem. Auto selects the matching emblem with the theme."
+    "light_emblem_intro": "The light theme now uses the approved engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The dark theme keeps its original emblem. Auto selects the matching emblem with the theme.",
+    "dark_emblem_title": "Dark emblem / Release 2.4.3",
+    "dark_emblem_intro": "The dark theme now uses a crisp engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The glow is removed. The light emblem is unchanged."
   }
 }
