@@ -1,6 +1,11 @@
 {
-  "version": "2.4.0",
+  "version": "2.4.1",
   "notes": [
+    {
+      "name": "themes-2.4.1.txt",
+      "title": "Theme cache fix / Release 2.4.1",
+      "url": "themes-2.4.1.txt"
+    },
     {
       "name": "themes-2.4.0.txt",
       "title": "Themes / Release 2.4.0",

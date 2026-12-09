@@ -70,5 +70,7 @@
 2026-12-09 | RELEASE| RELAY 2.4.0 - Auto, Light and Dark themes across the website and documentation; saved preference, device theme tracking, localized controls and mobile RTL fixes.
 2026-12-09 | NOTES  | Theme release note, Notes index, site version, sitemap and maintenance documentation synchronized.
 
+2026-12-09 | RELEASE| RELAY 2.4.1 - Version all local stylesheet URLs, including documentation and network tools, so returning visitors receive the new theme styles.
+
 # STATUS: OPERATIONAL
 # EOF

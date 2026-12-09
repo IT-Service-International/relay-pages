@@ -1,0 +1,4 @@
+RELAY 2.4.1 / THEME CACHE
+2026-12-09
+
+All local stylesheets now use versioned URLs, including documentation and network tools. Returning visitors receive the updated theme styles.

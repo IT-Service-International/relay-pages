@@ -1971,6 +1971,8 @@
     "standards_stable_note_intro": "The owner approved RSC v1.1.0 on 2026-12-06. All seven language editions and 189 PDFs are available. The stable release is mirrored on GitHub and Codeberg.",
     "theme_release_title": "Themes / Release 2.4.0",
     "theme_release_intro": "Choose Auto, Light or Dark beside the language control. Auto follows your device settings. Your saved choice applies across the website and documentation.",
-    "theme_release_behavior": "Auto is the default for new visitors. Light and Dark override the device setting. Without browser storage, your choice lasts for the current page. Without JavaScript, the site remains dark."
+    "theme_release_behavior": "Auto is the default for new visitors. Light and Dark override the device setting. Without browser storage, your choice lasts for the current page. Without JavaScript, the site remains dark.",
+    "theme_cache_title": "Theme cache fix / Release 2.4.1",
+    "theme_cache_intro": "All local stylesheets now use versioned URLs, including documentation and network tools. Returning visitors receive the updated theme styles."
   }
 }

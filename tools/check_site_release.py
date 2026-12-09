@@ -26,6 +26,9 @@ for page in ROOT.rglob('*.html'):
         urls = re.findall(r'(?:src|href)="([^" ]*assets/' + re.escape(asset) + r'(?:\?[^" ]*)?)"', text)
         assert len(urls) == 1, f'{page.relative_to(ROOT)}: expected one {asset} import'
         assert (page.parent / urls[0].split('?')[0]).resolve().is_file(), f'{page}: broken {asset} path'
+    for url in re.findall(r'href="([^" ]+\.css(?:\?[^" ]*)?)"', text):
+        if not url.startswith(('http:', 'https:', '//')):
+            assert '?v=' in url, f'{page}: unversioned stylesheet {url}'
     count += 1
 for lang in ('en', 'ru', 'de', 'nl', 'be', 'az', 'ar'):
     messages = json.loads((ROOT / 'assets/locales' / f'{lang}.json').read_text())['messages']

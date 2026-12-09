@@ -1971,6 +1971,8 @@
     "standards_stable_note_intro": "Sahib RSC v1.1.0 versiyasını 2026-12-06 tarixində təsdiqləyib. Yeddi dil və 189 PDF mövcuddur. GitHub və Codeberg sinxronlaşdırılıb.",
     "theme_release_title": "Mövzular / Versiya 2.4.0",
     "theme_release_intro": "Dil seçiminin yanında Avtomatik, Açıq və ya Tünd seçin. Avtomatik cihaz parametrlərinə uyğunlaşır. Saxlanmış seçiminiz sayt və sənədlər üçün tətbiq olunur.",
-    "theme_release_behavior": "Yeni ziyarətçilər üçün Avtomatik seçilir. Açıq və Tünd cihaz parametrindən üstündür. Brauzer yaddaşı olmadıqda seçim yalnız cari səhifədə qalır. JavaScript olmadıqda sayt tünd qalır."
+    "theme_release_behavior": "Yeni ziyarətçilər üçün Avtomatik seçilir. Açıq və Tünd cihaz parametrindən üstündür. Brauzer yaddaşı olmadıqda seçim yalnız cari səhifədə qalır. JavaScript olmadıqda sayt tünd qalır.",
+    "theme_cache_title": "Mövzu keşi / Versiya 2.4.1",
+    "theme_cache_intro": "Sənədlər və şəbəkə alətləri daxil olmaqla bütün yerli üslub faylları indi versiyalı URL-lərdən istifadə edir. Yenidən gələn ziyarətçilər yenilənmiş mövzu üslublarını alırlar."
   }
 }

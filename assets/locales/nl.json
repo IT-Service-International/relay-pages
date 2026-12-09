@@ -1971,6 +1971,8 @@
     "standards_stable_note_intro": "De eigenaar keurde RSC v1.1.0 op 2026-12-06 goed. Zeven taalversies en 189 PDFs zijn beschikbaar. GitHub en Codeberg zijn gesynchroniseerd.",
     "theme_release_title": "Thema’s / Versie 2.4.0",
     "theme_release_intro": "Kies Automatisch, Licht of Donker naast de taalkeuze. Automatisch volgt de apparaatinstellingen. Uw opgeslagen keuze geldt voor de website en de documentatie.",
-    "theme_release_behavior": "Nieuwe bezoekers starten met Automatisch. Licht en Donker hebben voorrang op de apparaatinstelling. Zonder browseropslag geldt de keuze alleen op de huidige pagina. Zonder JavaScript blijft de website donker."
+    "theme_release_behavior": "Nieuwe bezoekers starten met Automatisch. Licht en Donker hebben voorrang op de apparaatinstelling. Zonder browseropslag geldt de keuze alleen op de huidige pagina. Zonder JavaScript blijft de website donker.",
+    "theme_cache_title": "Themacache / Versie 2.4.1",
+    "theme_cache_intro": "Alle lokale stylesheets gebruiken nu URL’s met een versie, ook voor documentatie en netwerktools. Terugkerende bezoekers ontvangen de bijgewerkte themastijlen."
   }
 }

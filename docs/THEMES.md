@@ -1,6 +1,6 @@
 # Website themes
 
-Release: 2.4.0, 2026-12-09.
+Release: 2.4.1, 2026-12-09.
 
 The website supports Auto, Light and Dark. Auto is the default and follows the device colour scheme. A manual choice overrides the device setting. The browser stores the mode under `relay.theme.v1` in localStorage. Preferences apply to one origin, not across domains or devices.
 
