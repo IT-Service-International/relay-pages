@@ -1977,6 +1977,8 @@
     "light_emblem_title": "Helles Emblem / Version 2.4.2",
     "light_emblem_intro": "Das helle Design verwendet jetzt das freigegebene Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Das dunkle Design behält das bisherige Emblem. Automatisch wählt das passende Emblem zum Design.",
     "dark_emblem_title": "Dunkles Emblem / Version 2.4.3",
-    "dark_emblem_intro": "Das dunkle Design verwendet jetzt ein scharfes Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Der Leuchteffekt wurde entfernt. Das helle Emblem bleibt unverändert."
+    "dark_emblem_intro": "Das dunkle Design verwendet jetzt ein scharfes Antennen- und Mondmotiv mit der Terminalzeile n0hup@relay:~$ _. Der Leuchteffekt wurde entfernt. Das helle Emblem bleibt unverändert.",
+    "neon_emblem_title": "Neon-Emblem / Version 2.4.4",
+    "neon_emblem_intro": "Das dunkle Emblem hat jetzt zwei dünne Neonringe, beleuchtete Wolken und einen sanft beleuchteten linken Mondrand. Das freigegebene helle Emblem bleibt unverändert."
   }
 }

@@ -1977,6 +1977,8 @@
     "light_emblem_title": "Light emblem / Release 2.4.2",
     "light_emblem_intro": "The light theme now uses the approved engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The dark theme keeps its original emblem. Auto selects the matching emblem with the theme.",
     "dark_emblem_title": "Dark emblem / Release 2.4.3",
-    "dark_emblem_intro": "The dark theme now uses a crisp engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The glow is removed. The light emblem is unchanged."
+    "dark_emblem_intro": "The dark theme now uses a crisp engraved antenna and moon emblem with the terminal prompt n0hup@relay:~$ _. The glow is removed. The light emblem is unchanged.",
+    "neon_emblem_title": "Neon emblem / Release 2.4.4",
+    "neon_emblem_intro": "The dark emblem now has two thin neon rings, illuminated clouds and a softly lit left edge of the moon. The approved light emblem is unchanged."
   }
 }

@@ -1,6 +1,6 @@
 # Website themes
 
-Release: 2.4.3, 2026-12-09.
+Release: 2.4.4, 2026-12-09.
 
 The website supports Auto, Light and Dark. Auto is the default and follows the device colour scheme. A manual choice overrides the device setting. The browser stores the mode under `relay.theme.v1` in localStorage. Preferences apply to one origin, not across domains or devices.
 
@@ -35,4 +35,8 @@ After pushing, compare the live version, log, Notes index, release note and them
 
 ## Homepage emblem
 
-The homepage shows assets/avatar-light-2.4.2.png in Light mode and assets/avatar-dark-2.4.3.png in Dark mode. Auto follows the resolved theme. CSS controls visibility, so no separate logo preference is stored. Both images keep their terminal prompts and use no glow. Their outer margins are cropped through background sizing; the source artwork remains unchanged. The former assets/avatar.webp remains available for rollback.
+The homepage shows assets/avatar-light-2.4.2.png in Light mode and assets/avatar-dark-2.4.4.png in Dark mode. Auto follows the resolved theme. CSS controls visibility, so no separate logo preference is stored. Both images keep their terminal prompts. The approved light image is unchanged. The dark image includes two thin neon rings, illuminated clouds and a softly lit left edge of the moon. Its background size is 120%, with a soft edge mask to blend the image background into the page while retaining both rings and the halo. The former assets/avatar.webp remains available for rollback.
+
+## Approved brand collection
+
+The /brand/v1.0/ catalog contains six original emblems and twelve static or animated RELAY_ compositions. Brand Book and RSC-004 revision 1.2 document theme selection, print use, supplementary illustrations and reduced-motion behavior. The standalone gallery does not use the website navigation or theme selector.

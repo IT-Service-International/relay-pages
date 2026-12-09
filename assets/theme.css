@@ -130,11 +130,13 @@ html[data-theme="light"] .avatar-light {
   filter: none;
 }
 
-/* Matching engraved dark emblem, without the former glow. */
+/* Approved neon emblem: leave room for both rings and their halo. */
 .avatar-dark {
-  background: #0A110C url("avatar-dark-2.4.3.png") center / 134% no-repeat;
+  background: #0A110C url("avatar-dark-2.4.4.png") center / 120% no-repeat;
   border: 0;
   border-radius: 50%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 88%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 88%, transparent 100%);
   box-shadow: none;
   filter: none;
 }

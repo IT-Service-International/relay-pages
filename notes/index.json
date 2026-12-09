@@ -1,6 +1,11 @@
 {
-  "version": "2.4.3",
+  "version": "2.4.4",
   "notes": [
+    {
+      "name": "themes-2.4.4.txt",
+      "title": "Neon emblem / Release 2.4.4",
+      "url": "themes-2.4.4.txt"
+    },
     {
       "name": "themes-2.4.3.txt",
       "title": "Dark emblem / Release 2.4.3",

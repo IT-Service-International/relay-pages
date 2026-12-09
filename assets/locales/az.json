@@ -1977,6 +1977,8 @@
     "light_emblem_title": "Açıq emblem / Versiya 2.4.2",
     "light_emblem_intro": "Açıq mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan təsdiqlənmiş qravüradan istifadə edir. Tünd mövzuda əvvəlki emblem saxlanılır. Avtomatik mövzuya uyğun emblemi seçir.",
     "dark_emblem_title": "Tünd emblem / Versiya 2.4.3",
-    "dark_emblem_intro": "Tünd mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan aydın qravüradan istifadə edir. Parıltı effekti silinib. Açıq emblem dəyişməyib."
+    "dark_emblem_intro": "Tünd mövzu indi antenna, ay və n0hup@relay:~$ _ terminal sətri olan aydın qravüradan istifadə edir. Parıltı effekti silinib. Açıq emblem dəyişməyib.",
+    "neon_emblem_title": "Neon emblem / Versiya 2.4.4",
+    "neon_emblem_intro": "Tünd emblemdə indi iki nazik neon halqa, işıqlandırılmış buludlar və ayın sol kənarında yumşaq işıq var. Təsdiqlənmiş açıq emblem dəyişməyib."
   }
 }

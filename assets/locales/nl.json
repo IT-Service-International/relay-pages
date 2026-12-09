@@ -1977,6 +1977,8 @@
     "light_emblem_title": "Licht embleem / Versie 2.4.2",
     "light_emblem_intro": "Het lichte thema gebruikt nu de goedgekeurde gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het donkere thema behoudt het oorspronkelijke embleem. Automatisch kiest het embleem bij het thema.",
     "dark_emblem_title": "Donker embleem / Versie 2.4.3",
-    "dark_emblem_intro": "Het donkere thema gebruikt nu een scherpe gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het gloei-effect is verwijderd. Het lichte embleem blijft ongewijzigd."
+    "dark_emblem_intro": "Het donkere thema gebruikt nu een scherpe gravure van de antenne en de maan met de terminalregel n0hup@relay:~$ _. Het gloei-effect is verwijderd. Het lichte embleem blijft ongewijzigd.",
+    "neon_emblem_title": "Neonembleem / Versie 2.4.4",
+    "neon_emblem_intro": "Het donkere embleem heeft nu twee dunne neonringen, verlichte wolken en een zacht verlichte linkerrand van de maan. Het goedgekeurde lichte embleem blijft ongewijzigd."
   }
 }

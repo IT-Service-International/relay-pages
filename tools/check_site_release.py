@@ -19,7 +19,7 @@ ET.fromstring(xml)
 assert release_page in xml, 'Release page is missing from sitemap'
 count = 0
 for page in ROOT.rglob('*.html'):
-    if '.git' in page.parts or page.name.startswith('yandex_'):
+    if '.git' in page.parts or page.name.startswith('yandex_') or page.relative_to(ROOT).as_posix().startswith('brand/'):
         continue
     text = page.read_text()
     for asset in ('theme.js', 'theme.css'):
